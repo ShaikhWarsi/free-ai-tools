@@ -1182,6 +1182,7 @@ Professional-grade content creation with generous free tiers.
 | [Whisper](https://github.com/openai/whisper) (OpenAI) | Speech-to-Text | Most accurate open-source transcription |
 | [Piper](https://github.com/rhasspy/piper) | Text-to-Speech | High-quality offline audio generation |
 | [ComfyUI](https://comfyui.org) | Image Generation | Node-based interface for Stable Diffusion |
+| [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Local AI Desktop App | Free, open-source (AGPL-3.0) app for macOS, Windows and Linux: offline chat, image generation, Whisper speech-to-text and a local OpenAI-compatible API |
 | [Zed](https://zed.dev) | AI IDE | 50 AI prompts/month, native performance, high speed |
 | [Void IDE](https://voideditor.com/) | Agent-first IDE | Multi-agent frontend/backend/testing | Preview, free tier |
 

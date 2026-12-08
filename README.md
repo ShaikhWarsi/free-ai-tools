@@ -1138,6 +1138,7 @@ Professional-grade content creation with generous free tiers.
 | [NotebookLM](https://notebooklm.google.com) | Research | Free | Audio Overview podcasts, grounded in your documents |
 | [Humata](https://humata.ai) | PDF Analysis | 60 pages/month | Clickable source citations |
 | [QuillBot](https://quillbot.com) | Rewriting | 125 words/time | Fluency & Standard modes |
+| [EndSchool](https://endschool.today) | AI Humanizer | 3 free runs/document | Detection proof with Pangram and GPTZero scores |
 | [DeepL](https://deepl.com) | Translation | Basic Free | Incognito sensitive mode |
 
 ---

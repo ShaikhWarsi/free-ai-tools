@@ -1181,6 +1181,7 @@ Professional-grade content creation with generous free tiers.
 | [Open WebUI](https://openwebui.com) | Local Chat Interface | ChatGPT-like experience running entirely offline with Ollama |
 | [Whisper](https://github.com/openai/whisper) (OpenAI) | Speech-to-Text | Most accurate open-source transcription |
 | [Piper](https://github.com/rhasspy/piper) | Text-to-Speech | High-quality offline audio generation |
+| [Plainsay](https://plainsay.app) | Speech-to-Text (macOS) | MIT-licensed native Apple silicon menu bar dictation using local WhisperKit or NVIDIA Parakeet TDT v3 |
 | [ComfyUI](https://comfyui.org) | Image Generation | Node-based interface for Stable Diffusion |
 | [Zed](https://zed.dev) | AI IDE | 50 AI prompts/month, native performance, high speed |
 | [Void IDE](https://voideditor.com/) | Agent-first IDE | Multi-agent frontend/backend/testing | Preview, free tier |

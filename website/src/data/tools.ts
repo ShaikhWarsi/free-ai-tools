@@ -2072,6 +2072,30 @@ export const tools: Tool[] = [
     useCases: ["Product photos", "Social media visuals", "Photo enhancement", "Style presets"],
     featured: false,
   },
+  {
+    id: "tivrin",
+    name: "Tivrin",
+    category: "agent",
+    shortDescription: "Zero-auth MCP job search, stated pay, and blind shortlists",
+    description: "Tivrin syncs 501,000+ open roles directly from 34,400+ employers' official career pages across 28+ international markets and India, pairing a public Ghost-Shield ledger and H-1B/UK/SG visa sponsor lookup with a 9-tool zero-auth MCP server for Claude, ChatGPT, and Cursor plus 72-hour zero-PII blind shortlists.",
+    website: "https://tivrin.com",
+    github: "https://github.com/Tivrin/tivrin-mcp-server",
+    docs: "https://tivrin.com/connector",
+    pricing: {
+      type: "freemium",
+      freeTier: "9 zero-auth MCP tools + open web job & salary tools",
+      paidTier: "Recruiter unlock & promoted workflow plans",
+      creditCardRequired: false,
+    },
+    tags: ["mcp", "jobs", "career", "hiring", "salary", "visa"],
+    deployment: "api",
+    openSource: true,
+    features: ["Zero-auth Streamable HTTP MCP", "Ghost-Shield transparency ledger", "H-1B/UK/SG visa sponsor lookup", "72h zero-PII blind shortlists"],
+    pros: ["No API keys required for public MCP reads", "100% direct employer ATS links", "Real stated-salary percentiles"],
+    cons: ["OAuth required for saved candidate workspaces"],
+    useCases: ["AI-assisted job search", "Compensation benchmarking", "Blind candidate shortlisting", "Visa sponsor lookup"],
+    featured: false,
+  },
 ];
 
 export function getToolById(id: string): Tool | undefined {

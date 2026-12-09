@@ -1139,6 +1139,7 @@ Professional-grade content creation with generous free tiers.
 | [Humata](https://humata.ai) | PDF Analysis | 60 pages/month | Clickable source citations |
 | [QuillBot](https://quillbot.com) | Rewriting | 125 words/time | Fluency & Standard modes |
 | [DeepL](https://deepl.com) | Translation | Basic Free | Incognito sensitive mode |
+| [Tivrin](https://tivrin.com) | Career & Hiring AI | Open public MCP & web tools | 501k+ direct ATS jobs, Ghost-Shield ledger, visa sponsor lookup & 72h blind shortlists |
 
 ---
 

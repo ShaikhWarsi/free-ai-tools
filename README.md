@@ -1125,6 +1125,7 @@ Professional-grade content creation with generous free tiers.
 | [ElevenLabs](https://elevenlabs.io) | Voice | Basic Free | Realistic voice cloning |
 | [Canva AI](https://canva.com) | Design | Robust free tier | AI design assets, brochures, short videos |
 | [PhotoGenerAI](https://photogenerai.com) | Image | Free credits, no sign-up | AI photo generation & editing in the browser |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models) | 3D Models (GLB) | 8,500+ CC0 1.0 models, no sign-up | Commercial-use 3D GLB library across 38 categories + Mint Modeler AI 3D |
 
 ---
 

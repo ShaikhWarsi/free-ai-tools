@@ -1693,6 +1693,19 @@ Scale beyond free tiers.
 | **Beam.cloud** | Serverless | Per request | Spiky traffic |
 | **Baseten** | Model serving | $30 credits | Production models |
 | **Replicate** | Model hosting | 6 req/min free | Quick deployment |
+| **Floo** | Agent app hosting | 7-day free trial (Pro); Starter $4/mo, Pro $25/mo, usage-based | Agent-built production apps |
+
+#### [Floo](https://getfloo.com)
+
+**Category:** AI Hosting / App Platform
+
+**Limits:** No free tier; 7-day free trial of Pro. Starter ($4/mo): 1 builder, 1 app, hosting, databases and storage, $4 in monthly usage credits. Pro ($25/mo): up to 5 builders, unlimited apps, $25 in monthly usage credits, usage-based rates beyond that.
+
+- Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP (40 tools) and an API
+- Models: model-agnostic, works with your own agent; Pro and above include full platform access, including AI model calls
+- Credit card required for the trial: [verify]
+
+**[Pricing](https://getfloo.com/pricing)** | **Last verified:** 2026-12-09
 
 ### Serverless Inference (Pay-per-use)
 

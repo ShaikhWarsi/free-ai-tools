@@ -1125,6 +1125,7 @@ Professional-grade content creation with generous free tiers.
 | [ElevenLabs](https://elevenlabs.io) | Voice | Basic Free | Realistic voice cloning |
 | [Canva AI](https://canva.com) | Design | Robust free tier | AI design assets, brochures, short videos |
 | [PhotoGenerAI](https://photogenerai.com) | Image | Free credits, no sign-up | AI photo generation & editing in the browser |
+| [FreeAIGenerator](https://freeaigenerator.ai/ai-image-generator/) | Image | 1 image every 30 days, no sign-up | Text-to-image and image-to-image in the browser |
 
 ---
 

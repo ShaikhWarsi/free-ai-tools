@@ -1139,6 +1139,7 @@ Professional-grade content creation with generous free tiers.
 | [Humata](https://humata.ai) | PDF Analysis | 60 pages/month | Clickable source citations |
 | [QuillBot](https://quillbot.com) | Rewriting | 125 words/time | Fluency & Standard modes |
 | [DeepL](https://deepl.com) | Translation | Basic Free | Incognito sensitive mode |
+| [CareerBoom](https://careerboom.ai) | Job Search & Resumes | Free Basic Plan | AI job matching, ATS resumes & cover letters, tracker, browser autofill, hosted MCP |
 
 ---
 

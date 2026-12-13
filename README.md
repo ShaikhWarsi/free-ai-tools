@@ -1133,6 +1133,7 @@ Professional-grade content creation with generous free tiers.
 | Tool | Function | Free Tier Detail | Key Feature |
 |------|----------|------------------|-------------|
 | [Grammarly](https://grammarly.com) | Writing | 100 AI prompts/month | Rewrites and tone detection |
+| [WinkLingo](https://winklingo.com/en/shadowing) | Language Learning | 333M+ YouTube lines, 1.8M+ film clips & free bilingual subtitle extension | Free / Freemium |
 | [LanguageTool](https://languagetool.org) | Grammar | 10,000 characters/text | 25+ languages, open-source |
 | [Fathom](https://fathom.video) | Meetings | Forever Free | Records/transcribes Zoom/Teams, auto-sync to CRM |
 | [NotebookLM](https://notebooklm.google.com) | Research | Free | Audio Overview podcasts, grounded in your documents |

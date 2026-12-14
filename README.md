@@ -1125,6 +1125,7 @@ Professional-grade content creation with generous free tiers.
 | [ElevenLabs](https://elevenlabs.io) | Voice | Basic Free | Realistic voice cloning |
 | [Canva AI](https://canva.com) | Design | Robust free tier | AI design assets, brochures, short videos |
 | [PhotoGenerAI](https://photogenerai.com) | Image | Free credits, no sign-up | AI photo generation & editing in the browser |
+| [Tattoo Stencil Online](https://tattoostencilonline.com) | Stencil / Image | Unlimited local stencil, 1:1 PDF, try-on & 124 flash (no sign-up) | Zero-upload browser tattoo stencil maker, 1/5/10-year skin try-on, 36-font lettering & AI fine-line flash |
 
 ---
 

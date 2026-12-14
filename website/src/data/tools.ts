@@ -2072,6 +2072,30 @@ export const tools: Tool[] = [
     useCases: ["Product photos", "Social media visuals", "Photo enhancement", "Style presets"],
     featured: false,
   },
+  {
+    id: "tattoostencilonline",
+    name: "Tattoo Stencil Online",
+    category: "image",
+    shortDescription: "Zero-upload browser tattoo stencil maker, 1:1 thermal PDF, local skin try-on & AI flash studio",
+    description: "Tattoo Stencil Online converts reference photos into clean thermal-printer outlines locally in the browser with watermark-free PNG and calibrated 1:1 (72.0 pt/in) PDF export with no sign-up required. Includes 124 printable flash designs, a 100% local Virtual Skin Try-On with 1/5/10-year healed ink aging simulation, a 36-font lettering stencil generator (with Date-to-Roman & ITU Morse converters), and optional AI custom fine-line flash generation.",
+    website: "https://tattoostencilonline.com",
+    github: "https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator",
+    logo: "https://tattoostencilonline.com/d2z/icon.e0642de562.svg",
+    pricing: {
+      type: "freemium",
+      freeTier: "Unlimited local stencil extraction, watermark-free PNG & 1:1 single-page thermal PDF, skin try-on, lettering & 124 flash stencils (no sign-up)",
+      paidTier: "One-time AI credit packs & 7-day/30-day passes starting at $4.99",
+      creditCardRequired: false,
+    },
+    tags: ["image", "design", "tattoo", "stencil", "pdf", "free-tier", "no-signup"],
+    deployment: "hybrid",
+    openSource: false,
+    features: ["Photo-to-stencil extraction", "1:1 (72 pt/in) thermal PDF export", "Local Virtual Skin Try-On with ink aging", "36-font lettering stencil studio", "AI fine-line flash generator"],
+    pros: ["100% client-side local processing", "Watermark-free PNG & 1:1 PDF without sign-up", "MIT open-source PDF calibrator companion", "124 built-in printable flash designs"],
+    cons: ["AI custom flash generation requires credits", "Specialized for tattoo stencil & thermal print workflows"],
+    useCases: ["Tattoo stencil transfer preparation", "Thermal printer 1:1 sizing", "Virtual tattoo placement & aging preview", "Custom tattoo lettering stencils"],
+    featured: false,
+  },
 ];
 
 export function getToolById(id: string): Tool | undefined {

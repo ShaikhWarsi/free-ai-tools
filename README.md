@@ -1323,6 +1323,7 @@ Tools for AI agents to control browsers - web scraping, form filling, testing.
 | **Puppeteer** | Chrome automation | Free | Chrome-specific |
 | **Selenium** | Cross-browser | Free | Legacy support |
 | **Scrapy** | Web scraping | Free | Data extraction |
+| **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** | Local Rust MCP + Chrome ext | Free (MIT) | Signed-in Chrome, desktop & PTY automation without focus stealing |
 
 ### AI-Native Browser Tools
 

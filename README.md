@@ -354,6 +354,16 @@ Ready-made combinations for different use cases. Copy-paste these configurations
 - [Mistral Small 3.1 24B](https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct:free)
 - [Full list](https://openrouter.ai/collections/free-models)
 
+
+#### [GrexLabs](https://grexlabs.in)
+
+OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint.
+
+**Limits:** Free unlimited tier | **21 free models** (keyless, no credit card)
+
+- [GrexLabs Free Models](https://api.grexlabs.in/v1/models) ✅
+
+---
 ---
 
 #### [OfoxAI](https://ofox.ai)

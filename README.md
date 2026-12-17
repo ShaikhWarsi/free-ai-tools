@@ -1769,6 +1769,7 @@ No affiliation with any vendor. All trademarks belong to their owners. Informati
 - [inmve/free-ai-coding](https://github.com/inmve/free-ai-coding) (648 ⭐) - Pro-grade AI coding tools comparison
 - [Coding with AI](https://coding-with-ai.dev/) - Practical techniques for coding with LLMs
 - [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) - A curated list of bootstrapped, pre-seed, and angel-funded AI products built by independent founders
+-  [llmfreecredit.com](https://llmfreecredit.com)  - Free LLM API credits across 93 providers: 64 daily-claimable (about $578/mo), 58 with no credit card required, verified daily. Disclosure: I maintain this site.
 
 ### Research Methodology
 

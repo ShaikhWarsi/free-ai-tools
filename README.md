@@ -1323,6 +1323,7 @@ Tools for AI agents to control browsers - web scraping, form filling, testing.
 | **Puppeteer** | Chrome automation | Free | Chrome-specific |
 | **Selenium** | Cross-browser | Free | Legacy support |
 | **Scrapy** | Web scraping | Free | Data extraction |
+| **[StaticBox](https://staticbox.co)** | Managed persistent Chrome (MCP/CDP) | 5-min no-signup guest + 7-day free trial (no card), then $5/mo | Signed-in workflows & staging QA |
 
 ### AI-Native Browser Tools
 

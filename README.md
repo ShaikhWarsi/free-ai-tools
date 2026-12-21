@@ -506,6 +506,7 @@ AI gateway with curated models. Free models may use data for improvement.
 | [Chutes AI](https://chutes.ai) | 4 | Free community GPU-powered | `CHUTES_API_KEY` |
 | [DeepInfra](https://deepinfra.com/login) | 4 | 200 concurrent requests | `DEEPINFRA_API_KEY` |
 | [Replicate](https://replicate.com/account/api-tokens) | 2 | 6 req/min (no payment), up to 3K RPM with payment | `REPLICATE_API_TOKEN` |
+| [X-APIKEY](https://x-apikey.com/free-token) | 24+ | Daily Free Token check-in: 100 req/day, 3M tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash, resets 00:00 UTC+7 | `XAPIKEY_API_KEY` |
 
 ---
 

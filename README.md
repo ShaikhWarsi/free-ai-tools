@@ -477,6 +477,11 @@ AI gateway with curated models. Free models may use data for improvement.
 
 ---
 
+#### [Seb AI](https://sebaioffical.lovable.app)
+- Free models: S1Mini, S1, S1Pro, S2, Coder, S3. Premium: S4, S4.1. Tools/reasoning supported.
+
+---
+
 ### Providers with Trial Credits
 
 | Provider | Credits | Duration | Notes |

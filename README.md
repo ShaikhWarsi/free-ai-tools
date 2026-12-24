@@ -1139,6 +1139,7 @@ Professional-grade content creation with generous free tiers.
 | [Humata](https://humata.ai) | PDF Analysis | 60 pages/month | Clickable source citations |
 | [QuillBot](https://quillbot.com) | Rewriting | 125 words/time | Fluency & Standard modes |
 | [DeepL](https://deepl.com) | Translation | Basic Free | Incognito sensitive mode |
+| [Firecrawl](https://firecrawl.dev) | Web Search, Scrape & Data | Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`) + Free plan (no credit card required) | Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor into clean Markdown or structured data plus data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer) |
 
 ---
 

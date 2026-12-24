@@ -1135,6 +1135,8 @@ Professional-grade content creation with generous free tiers.
 | [Grammarly](https://grammarly.com) | Writing | 100 AI prompts/month | Rewrites and tone detection |
 | [LanguageTool](https://languagetool.org) | Grammar | 10,000 characters/text | 25+ languages, open-source |
 | [Fathom](https://fathom.video) | Meetings | Forever Free | Records/transcribes Zoom/Teams, auto-sync to CRM |
+| [PostEverywhere](https://posteverywhere.ai) | Social Media | Free Tools & Trial | Cross-platform social media scheduling and AI content workflows |
+| [MakeAIVideo](https://makeaivideo.ai) | AI Video | Free Trial | Browser-based AI video generator for short-form and marketing clips |
 | [NotebookLM](https://notebooklm.google.com) | Research | Free | Audio Overview podcasts, grounded in your documents |
 | [Humata](https://humata.ai) | PDF Analysis | 60 pages/month | Clickable source citations |
 | [QuillBot](https://quillbot.com) | Rewriting | 125 words/time | Fluency & Standard modes |

@@ -1125,6 +1125,7 @@ Professional-grade content creation with generous free tiers.
 | [ElevenLabs](https://elevenlabs.io) | Voice | Basic Free | Realistic voice cloning |
 | [Canva AI](https://canva.com) | Design | Robust free tier | AI design assets, brochures, short videos |
 | [PhotoGenerAI](https://photogenerai.com) | Image | Free credits, no sign-up | AI photo generation & editing in the browser |
+| [Marly Studio](https://marly.studio) | Video Clips | 1h/week guest (no sign-up), 3h/week free with Google (no card) | AI stream & VOD clipper turning long videos into captioned 9:16 vertical Shorts at up to 60fps |
 
 ---
 

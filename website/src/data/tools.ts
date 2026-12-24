@@ -2072,6 +2072,33 @@ export const tools: Tool[] = [
     useCases: ["Product photos", "Social media visuals", "Photo enhancement", "Style presets"],
     featured: false,
   },
+  {
+    id: "cue-by-sophon",
+    name: "Cue by Sophon",
+    category: "speech",
+    shortDescription: "Desktop voice workspace with on-device Gemma 4 polishing and 200 free AI credits/day",
+    description: "Cue by Sophon is a macOS (Apple Silicon notarized) and Windows desktop voice workspace that combines voice dictation, meeting capture, and on-device Gemma 4 text polishing (featured in Google DeepMind's Gemmaverse). Includes a permanent Free tier with 200 AI credits/day and no credit card required.",
+    website: "https://heycue.io/",
+    docs: "https://heycue.io/security",
+    pricing: {
+      type: "freemium",
+      freeTier: "200 AI credits/day (permanent Free tier)",
+      paidTier: "Optional paid plans for higher cloud limits",
+      creditCardRequired: false,
+    },
+    models: ["Gemma 4 (on-device)"],
+    limits: {
+      credits: "200 AI credits/day",
+    },
+    tags: ["voice", "dictation", "meetings", "gemma-4", "on-device", "desktop", "free-tier"],
+    deployment: "hybrid",
+    openSource: false,
+    features: ["Voice dictation", "On-device Gemma 4 text polishing", "Meeting notes", "macOS & Windows desktop apps"],
+    pros: ["Permanent free tier (200 AI credits/day)", "No credit card required", "On-device Gemma 4 polishing", "Featured in Google DeepMind Gemmaverse"],
+    cons: ["Closed-source desktop client", "Daily credit cap on free tier"],
+    useCases: ["Voice dictation", "Meeting capture", "Writing & note-taking", "Privacy-aware desktop voice workflows"],
+    featured: false,
+  },
 ];
 
 export function getToolById(id: string): Tool | undefined {

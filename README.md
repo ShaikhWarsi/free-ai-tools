@@ -1150,6 +1150,7 @@ Professional-grade content creation with generous free tiers.
 | [iatroX](https://iatrox.com) | Free | Adaptive Q-Bank, NICE/BNF clinical reference |
 | [DxGPT](https://dxgpt.com) | Free | Diagnostic assistant (500K+ users, 6K doctors) |
 | [OpenEvidence](https://openevidence.com) | Free (US verified) | Evidence-grounded search, ambient note generation |
+| [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | Free (CC BY 4.0) | Hosted zero-auth MCP endpoint (`https://healthvietnam.com/mcp`) for retrieving multilingual health guides or calculating reference metrics (distinct from client-side calculators on [healthvietnam.com/en/tools](https://healthvietnam.com/en/tools)) |
 
 **Legal AI:**
 | Tool | Pricing | Key Value |

@@ -2072,6 +2072,30 @@ export const tools: Tool[] = [
     useCases: ["Product photos", "Social media visuals", "Photo enhancement", "Style presets"],
     featured: false,
   },
+  {
+    id: "firecrawl",
+    name: "Firecrawl",
+    category: "browser",
+    shortDescription: "Web Search, Scrape, MCP, and Firecrawl Alexandria data providers",
+    description: "Open-source web Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor turning websites into clean Markdown or structured data, paired with data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer). Supports hosted Keyless MCP (https://mcp.firecrawl.dev/v2/mcp) and a free plan with no credit card required.",
+    website: "https://firecrawl.dev",
+    github: "https://github.com/firecrawl/firecrawl",
+    docs: "https://docs.firecrawl.dev",
+    pricing: {
+      type: "freemium",
+      freeTier: "Keyless MCP + Free plan",
+      paidTier: "Paid plans available",
+      creditCardRequired: false,
+    },
+    tags: ["web-scraping", "search", "mcp", "markdown", "open-source", "data-providers"],
+    deployment: "hybrid",
+    openSource: true,
+    features: ["Web Search & Scrape", "Clean Markdown & JSON", "Hosted Keyless MCP", "Firecrawl Alexandria data providers", "Self-hostable open-source core"],
+    pros: ["Keyless MCP with no sign-up", "Free plan with no credit card required", "Open-source core", "API, CLI, and MCP"],
+    cons: ["Rate limits on keyless MCP", "Higher usage requires a paid plan"],
+    useCases: ["AI agent web search", "Documentation & research extraction", "Structured data collection", "Site monitoring"],
+    featured: false,
+  },
 ];
 
 export function getToolById(id: string): Tool | undefined {

@@ -494,6 +494,7 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 | [Chutes AI](https://chutes.ai/pricing/) | **Paid** *(free ended)* | Free 200/day Early Access ended Mar 15, 2026 |
 | [OfoxAI](https://ofox.ai) | Active (1 free model) | Unified API gateway for 100+ LLMs; Hong Kong direct access (100–300ms latency). Free model: [GLM-4.7-Flash](https://ofox.ai/models/z-ai/glm-4.7-flash:free) (200K context, 128K output, $0/M input & output) |
 | [Cohere](https://cohere.com/pricing) | **Non-commercial trial** | Trial API keys are evaluation-only; production/commercial use prohibited |
+| [MartLLM](https://martllm.com/llm-api-pricing) | **Paid** (no free credit) | OpenAI- and Anthropic-compatible gateway for chat, image, video, music and speech; prepaid with a $5 minimum top-up. Media-heavy: 287 image and 572 video output models. Keyless `/v1/models` on `api.martllm.com`, and each call is quoted with a `max_cost` ceiling before it runs. Counted Dec 25, 2026. |
 
 ---
 

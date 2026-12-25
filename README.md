@@ -1,49 +1,50 @@
 # Free AI Tools
 
 ![Stars](https://img.shields.io/github/stars/ShaikhWarsi/free-ai-tools?style=social)
-![Last Updated](https://img.shields.io/badge/updated-October%205%2C%202026-brightgreen)
+![Last Updated](https://img.shields.io/badge/updated-December%2024%2C%202026-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
 
 > **Curated list of free LLM APIs, coding copilots, AI IDEs, agents, and infrastructure tools for building real AI applications.**
 
 ### What's Inside
-- ✅ Free GPT-6 / Claude 5.5 / Gemini 3.8API access
-- 🤖 Coding copilots and AI-native IDEs (Cursor, Trae, Windsurf)
-- 💰 Cheapest AI APIs ($0.08-0.50 per 1M tokens)
+- ✅ Verified free tiers separated clearly from **one-time trials**, **BYOK / local tools**, **paid/conditional offers**, and **discontinued services**
+- 🤖 Coding copilots and AI-native IDEs (**Grok Build** (formerly Cursor), **Trae**, **Devin Desktop** (formerly Windsurf), **Qoder**, **Kiro**)
+- 💰 Up-to-date December 2026 API pricing (**GPT-6.3 Astra / 6.2 Sol / 6.1 Terra / 6 Luna**, **Claude Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Haiku 5.5**, **Gemini 4 Carbon / Neon / Hydrogen**, **DeepSeek V4.1 Flash / V4 Pro**, **MiniMax M4 / M3.1 Flash**)
 - 📚 RAG stack tools (vector DBs, embeddings, frameworks)
 - 🎯 Agent frameworks and automation tools
-- 🔒 Local models for privacy (Ollama, Llama, Qwen)
-- 🏗️ Production-ready stack configurations
-- 🆕 Claude Sonnet 5.5, Claude Opus 5.5, Haiku 5.5 — GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna — gemini 3.8 Flash, Gemini 4 Argon — GitHub Copilot AI Credits — Windsurf Max — Trae Ultra — **OpenCode 167k⭐** — **Xiaomi MiMo V2.5 Pro**
+- 🔒 Local models for privacy (**Ollama**, **Gemma 4**, **Qwen3.8**, **Off Grid AI Desktop**)
+- 🏗️ Production-ready stack configurations with realistic costs
+- 🆕 **OpenRouter** (14 live `:free` IDs) — **OpenCode Console & Go** — **Xiaomi MiMo V2.6** — **Kiro** (replacing Amazon Q Developer CLI/IDE) — **Grok Build**
 
 **Goal:** Help developers build AI apps without paying $200/month.
 
-> [!NOTE]  
-> Please don't abuse these services, else we might lose them for everyone.
-> The number becomes 550+ when you add all the models and sub services of all the tools provided.
-> When raising issues or pull requests please dont add your own paid, expensive personal projects.
+> [!NOTE]
+> Please don't abuse these services, or we might lose them for everyone.
+> A "free" app or CLI does not always mean free model inference — always check whether a tool provides a recurring free quota, a one-time trial credit, or requires BYOK (Bring Your Own Key).
+> When raising issues or pull requests, please don't add your own paid, expensive personal projects.
 
-> [!WARNING]  
-> **October 2026 Model Generation Leap:** Major providers have transitioned to next-generation architectures: OpenAI introduced the GPT-6 family (GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna); Anthropic deployed the Claude 5.5 generation (Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5); Google rolled out gemini 3.8 Flash / Flash-Lite as the default workhorse and previewed Gemini 4 Argon. The new baseline for high-throughput coding and daily development is Claude Sonnet 5.5, GPT-6.1 Sol, and gemini 3.8 Flash, while complex multi-hour reasoning and autonomous sandboxing target GPT-6 Astra and Claude Opus 5.5.
->
-> **Pricing & Billing Updates:** Windsurf switched to a quota-based model (Pro $20, Teams $40, new Max $200) on Mar 18. Trae moved to a 5-tier token system (Lite $3, Pro $10, Pro+ $30, Ultra $100) on Feb 24. Qoder's launch promo ended — standard standalone pricing settled at Pro $30/mo (2,000 credits, or CNY 59/mo on Qoder CN All-in-One), Teams $40/seat (3,000 credits). Cursor split Teams into Teams Standard ($40/seat) & Teams Premium ($120/seat), credited $70 third-party usage on Pro+ ($60/mo), and shifted Bugbot to ~$1.00–$1.50/run. GitHub Copilot summer credit promotion ended Sep 1, 2026 (reverting to standard $19 / 1,900 credits for Business and $39 / 3,900 credits for Enterprise). Xiaomi MiMo V2.5 API permanent pricing schedule flattened to $1.00/1M input, $3.00/1M output, and $0.20/1M cached across all context lengths up to 1M tokens.
+> [!WARNING]
+> **December 2026 Freshness Audit Summary (Snapshot: Dec 24, 2026):**
+> - **Major Discontinuations & Removals:** **Sora** (web/app Apr 26, API Sep 24, 2026), **DALL·E 3** (removed from API → replaced by **GPT Image 2.6 Sunburst/Flare**), **Relay.app** (shut down Sep 2026), **Chroma Cloud** (writes disabled Dec 7, reads disabled Dec 22, 2026; local OSS ChromaDB continues), **GitHub Models** (retired Jul 30, 2026), **Roo Code** (sunset May 15, 2026), **Void IDE** (development paused), **Cerebras** (no permanent free tier — now $5/30-day trial credit), **Ideogram** (new accounts browse-only), **Pika** ($0 = 0 monthly credits), **Hugging Face Inference Providers** ($0 monthly free credits), **Chutes** (free Early Access ended Mar 15, 2026), **PlanetScale** (no free tier), **Pollinations API** (API keys + pollen balance required).
+> - **Major Rebrands:** **Cursor → Grok Build** (Nov 30, 2026; combined Grok/X plans), **Windsurf → Devin Desktop** (Codeium folded into Devin plugin lineage), **Amazon Q Developer → Kiro** (Q IDE plugin EOL Apr 30, 2027), **Mistral Le Chat → Vibe**, **OpenCode Zen docs → OpenCode Console**, **Google SGE Labs → Search AI Overviews / AI Mode**, **v0.dev → v0.app**.
+> - **Pricing & Catalog Shifts:** **GPT-6.3 Astra** ($8/$40), **GPT-6.2 Sol** ($2/$10), **GPT-6.1 Terra** ($1/$5), **GPT-6 Luna** ($0.10/$0.50); **Claude Fable 5.2** ($8/$40), **Opus 5.6/5.5** ($4/$20), **Sonnet 5.6/5.5** ($2/$10), **Haiku 5.5** ($0.10/$0.50 ≤100K); **Gemini 4 Argon deprecated Dec 15**, **Carbon** ($4/$20) & **Neon** ($3/$15) paid-only, **Hydrogen** ($1.50/$7.50, free-tier eligible); **DeepSeek V4.1-Flash-1214** & **V4-Pro-0813** (off-peak/peak tiers); **Xiaomi MiMo V2.5 retired Oct 21** → **V2.6 Pro/Flash** with weighted credit pools.
 
 ---
 
 ## 🎯 Why This Repo Exists
 
 Most AI tool lists are:
-- ❌ Outdated (prices/limits from 2023)
+- ❌ Outdated (dead free tiers, retired models, old prices)
 - ❌ Filled with affiliate links and sponsored placements
 - ❌ General-purpose directories with no developer focus
-- ❌ Missing production-critical details (rate limits, commercial use, architecture patterns)
+- ❌ Missing production-critical details (rate limits, commercial rights, billing triggers, BYOK vs hosted)
 
 **This repo focuses only on:**
 - ✅ Tools developers *actually* use in production
-- ✅ Generous free tiers (no "5 requests then paywall")
-- ✅ Production-capable models (SWE-bench verified, not toys)
+- ✅ Clear taxonomy: recurring free quota vs one-time trial vs BYOK/local vs paid vs archived
 - ✅ Real infrastructure (APIs, hosting, vector DBs, not just chatbots)
+- ✅ Direct links to official pricing and rate-limit documentation
 - ✅ Minimal fluff, maximum utility
 
 **Unlike:** `awesome-ai` (general list), `ai-collection` (marketing focus), `toolify` (affiliate-heavy)
@@ -66,91 +67,81 @@ If this repo helped you build something or saved you money:
 
 ## 📅 Updates
 
-**2026-10-05 (5/10/26)**
-- 🚀 **October 2026 Model Generation Leap**: Updated baseline frontier models to the latest production architectures across all tables, IDE profiles, CLI tools, and API pricing matrices:
-  - **OpenAI**: GPT-6 Astra (flagship reasoning), GPT-6.1 Sol ($2.00/$10.00 per 1M, high-efficiency production agent), and GPT-6 Luna ($0.30/$1.20 per 1M lightweight tier).
-  - **Anthropic**: Claude Opus 5.5 ($5/$25, deep reasoning & sandbox security), Claude Sonnet 5.5 ($2/$10, 70.6% Terminal-Bench 4.0, 30% fewer tokens/task), and Claude Haiku 5.5.
-  - **Google**: gemini 3.8 Flash & 3.5 Flash-Lite (sub-100ms high-throughput defaults) and Gemini 4 Argon preview.
-  - Replaced legacy 2025/early-2026 SWE-bench benchmarks in comparison notes with Terminal-Bench 4.0, DeepSWE v1.1, and OSWorld 2.0.
-- 🧹 **Removed Fabricated & Phantom Tool Entries**:
-  - Completely purged non-existent / fictitious repositories: Antigravity (`google-deepmind/antigravity`), MemoryPalace (`milla-jovovich/mempalace`), AWS Kiro (`kiro.dev`), and QuantFlow Pilot (`qf-studio/pilot`).
-  - Removed mock benchmark submission "Big Pickle" from OpenCode Zen and agent stacks.
-  - Restored verified first-party documentation for **[Amazon Q Developer](https://aws.amazon.com/q/developer/)** (50 interactions/month free tier with AWS Builder ID, powered by Bedrock).
-- 🛠️ **Tool-Specific Architectural Corrections**:
-  - **Trae**: Accurately documented ByteDance's native Doubao model family in China alongside official routing to Claude 3.5/3.7 Sonnet and GPT-4o for international developers (removed false claims about DeepSeek replacing Claude).
-  - **Atlassian Rovo Dev CLI**: Removed from free developer stack; clarified that Rovo is an enterprise SaaS add-on requiring an active paid Atlassian Cloud organization.
-- 💰 **Pricing & Expired Promotion Refreshes**:
-  - **GitHub Copilot**: Summer promotion expired Sep 1, 2026; reverted to standard monthly AI Credits (Business: 1,900 credits / $19, Enterprise: 3,900 credits / $39).
-  - **Cursor**: Shifted Bugbot from flat $40/seat to per-run PR review usage pricing (~$1.00–$1.50/run); split Teams into Teams Standard ($40/seat) & Teams Premium ($120/seat with 5x usage pool); clarified Pro+ ($60/mo) includes $70 in third-party model credits.
-  - **Qoder**: Post-promotional standard pricing settled at Pro $30/mo (2,000 credits, or CNY 59/mo on Qoder CN) and Teams $40/seat (3,000 credits).
-  - **Xiaomi MiMo**: Permanent API pricing flattened to $1.00/1M in, $3.00/1M out, and $0.20/1M cache; fixed Max tier credits typo from 82B to 3B Credits (2.5B–3.5B range).
-- 🛑 **Service Sunsets & License Corrections**:
-  - **GitHub Models**: Documented official and permanent retirement on July 30, 2026.
-  - **Cohere**: Marked strictly as ❌ Non-commercial (evaluation only) per Trial API license terms.
-  - **Cerebras**: Unified free tier quota to 1.5M tokens/day across all tables and matrices.
-  - **free-coding-models (FCM)**: Updated live catalog count to 271 models across 25 providers.
-  - Synchronized and validated all website data in `website/src/data/tools.ts` and `website/src/data/stacks.ts`.
-- 🔗 **Anchor Links & Navigation Fixes**:
-  - Replaced dead in-page `#` anchor links for PR review and CLI tools (Bito, Sourcery, ForgeCode, Goose, OhMyPi) with direct links to official repositories and websites.
-  - Corrected invalid URLs for OpenAI image models (pointing to verified DALL-E 3 documentation) and aligned CLI headings to official sites.
-- 🧹 **Purged Leftover Prompt Artifacts**:
-  - Removed all internal prompt artifact references ("ExamAi") across RAG architecture diagrams, scaling strategy tables, and stack configs in both `README.md` and `website/src/data/tools.ts`.
-- ⚖️ **Cross-Table Consistency & Math Corrections**:
-  - Standardized MiniMax model version to **MiniMax M2.5** across all API pricing, use-case recommendations, and OpenCode configurations.
-  - Aligned Recraft free tier quota to verified **30 credits/day** across all tables.
-  - Standardized Sora references to **Sora 3**.
-  - Corrected Leonardo.Ai token generation math to reflect realistic output (~8–15 images from 150 daily tokens).
-- ⚙️ **Provider Categorization & CLI Accuracy**:
-  - Relocated Vercel AI Gateway ($5/mo credit) from Fully Free Providers to Providers with Trial Credits.
-  - Corrected CLI flag typo (`--fiable` → `--reliable`) in free-coding-models usage documentation.
-  - Removed rogue footer promotional link.
+**2026-12-24 (Full Freshness Audit)**
+- 🧹 **Removed Discontinued / No-Longer-Free Services:**
+  - **Sora** (OpenAI discontinued web/app Apr 26, API Sep 24, 2026), **DALL·E 3** (removed from API → replaced with **GPT Image 2.6 Sunburst/Flare**), **Relay.app** (shut down Sep 2026), **Chroma Cloud** (shut down Dec 2026; local Apache 2.0 ChromaDB retained), **GitHub Models** (retired Jul 30, 2026).
+  - **Archived coding tools:** **Roo Code** (sunset May 15, 2026) and **Void IDE** (development paused).
+  - **Moved off active recurring free:** **Cerebras** ($5 trial expiring in 30 days), **Ideogram** (new accounts browse-only), **Pika** ($0 = 0 monthly credits), **Hugging Face Inference Providers** (no free monthly credits), **Chutes** (free tier ended Mar 15, 2026), **PlanetScale** (no free databases), **Pollinations API** (requires API key & pollen balance).
+- 🔄 **Major Product Rebrands & Migrations:**
+  - **Cursor → Grok Build** (Nov 30, 2026; combined Grok/X plans Free $0 / Plus $8 / Premium $30 / Super $100 / Ultra $200 / Teams $30+/user).
+  - **Windsurf → Devin Desktop** (Codeium folded into Devin plugin lineage).
+  - **Amazon Q Developer → Kiro** (correction: Kiro *is* real; AWS announced Q IDE plugin end-of-support Apr 30, 2027).
+  - **Mistral Le Chat → Vibe**; **OpenCode Zen docs → OpenCode Console**; **v0.dev → v0.app**; **Google SGE Labs → Search AI Overviews / AI Mode**; **Piper** updated to maintained `OHF-Voice/piper1-gpl`.
+- 💰 **Model & Pricing Overhaul (Dec 2026 official docs):**
+  - Updated live **OpenRouter** catalog (14 `:free` IDs; BYOK now $25K/mo free of gateway fees then 5%) and **OpenCode Console** catalog (145 IDs, 9 `-free` IDs; correction: `big-pickle` *is* present as zero-priced in the public catalog, though listing alone does not guarantee entitlement).
+  - Updated **Groq** free limits (10 RPM / 100 RPD for GPT-OSS 120B/20B, Qwen3.8-27B, Whisper v3/turbo; 8K TPM / 200K TPD; Whisper 1,800 audio-sec/hr & 7,200/day).
+  - Updated **OpenAI**, **Anthropic**, **Google Gemini**, **DeepSeek**, **MiniMax**, **Xiaomi MiMo V2.6**, **Z.ai**, **Qwen3.8 / Qwen4-Max**, **Gemma 4**, **GitHub Copilot**, **Qoder**, **Trae**, **Warp**, **Modal**, **Browserbase**, **Steel.dev**, **Jina**, **Neon**, **Railway**, **Qdrant**, **Pinecone**, **Weaviate**, and speech/image/video tables.
+- 🛠️ **Structural & Integrity Fixes:**
+  - Fixed malformed table rows in Data Visualization & Analysis and dead TOC anchor (`#cli-tools-with-basic-models`).
+  - Removed unverified cross-benchmark scores (Terminal-Bench 4.0, DeepSWE, CharXiv, CursorBench) and blanket "all models commercial / generated code yours" claims.
+  - Removed dead `cheahjs/free-llm-api-resources` (404) link.
+  - Updated website sync caveat and replaced hardcoded "550+" marketing counts.
 
-**2026-06-25**
-- 🔄 Major model verification and name alignment: Migrated old placeholders to official **Claude Fable 5**, **Claude Opus 4.8**, and **GPT-5.5 (Instant/Thinking/Pro)** architectures.
+**2026-10-05 (5/10/26)** *(historical — see corrections above)*
+- 🚀 October 2026 model refresh (GPT-6 / Claude 5.5 / Gemini 3.8 Flash / Gemini 4 Argon preview).
+- 🧹 Removed several phantom entries. *Historical correction (Dec 2026 audit):* **Kiro** was mislabeled as phantom (it is the real AWS successor to Amazon Q Developer), **Sora 3** was inaccurate (OpenAI discontinued Sora in 2026), and **`big-pickle`** appears in the live OpenCode public catalog as zero-priced (though availability is unverified).
+- 🛑 Documented GitHub Models retirement (July 30, 2026) and Cohere Trial non-commercial restriction.
 
-**2026-06-16**
-- 🆕 Added **OpenCode** (167k⭐ OSS CLI), **Xiaomi MiMo Token Plan** (Chinese coding subscription)
-- 🧹 Removed weak/no-longer-free items from Free LLM providers: Cohere (non-commercial only), GitHub Models (Copilot-required; retired July 30, 2026), SambaNova/Hyperbolic (trial-only), HuggingFace (~$0.10/mo), Vercel ($5/mo), Mistral Codestral, Together AI, iFlow (7-day key), Perplexity API
-- 🔄 Updated Gemini CLI entry: 3.1 Pro is paid-only; 3 Flash is the free tier (1,500 req/day)
-- 🔄 Pricing refresh: Windsurf (Mar 18), Trae (Feb 24), Qoder (Apr 30), GitHub Copilot (Jun 1) billing changes
-- ➕ Added GitHub Copilot Max tier ($100/mo, $200 AI Credits) and Claude Haiku 4.5
-- 🐛 Fixed stale Cursor / Qoder / Windsurf / GitHub Copilot pricing throughout
+**2026-06-25** *(historical)*
+- 🔄 Migrated placeholders to Claude Fable 5, Claude Opus 4.8, and GPT-5.5.
 
-**2026-05-18**
-- ✨ added github PR review tools
+**2026-06-16** *(historical)*
+- 🆕 Added OpenCode and Xiaomi MiMo Token Plan.
+- 🧹 Removed weak/no-longer-free items from Free LLM providers.
+- 🔄 Pricing refresh for Windsurf, Trae, Qoder, GitHub Copilot.
 
-**2026-04-12**
-- ✨ added a website for easy navigation
----
-**2026-04-11**
-- ✨ Initial release
+**2026-05-18** *(historical)*
+- ✨ Added GitHub PR review tools.
+
+**2026-04-12** *(historical)*
+- ✨ Added companion website.
+
+**2026-04-11** *(historical)*
+- ✨ Initial release.
+
 ---
 
 ## Table of Contents
 
 - [Quick Comparison](#quick-comparison)
+- [Recommended Stacks](#️-recommended-stacks)
 - [Free LLM API Providers](#free-llm-api-providers)
-  - [Fully Free Providers](#fully-free-providers)
-  - [Providers with Trial Credits](#providers-with-trial-credits)
+  - [Fully Free & Recurring Free Providers](#fully-free--recurring-free-providers)
+  - [Recurring Monthly Credit Grants](#recurring-monthly-credit-grants)
+  - [Providers with One-Time Trial Credits](#providers-with-one-time-trial-credits)
+  - [Additional, Paid & Unverified API Providers](#additional-paid--unverified-api-providers)
 - [AI-Powered IDEs](#ai-powered-ides)
   - [IDEs with Pro-Grade Models](#ides-with-pro-grade-models)
-  - [IDEs with Basic Models](#ides-with-basic-models)
+  - [IDEs with Basic / Builder Models](#ides-with-basic--builder-models)
+  - [Archived / Sunset IDEs & Extensions](#archived--sunset-ides--extensions)
+  - [General AI Chat Platforms](#general-ai-chat-platforms)
 - [CLI Coding Tools](#cli-coding-tools)
-  - [CLI Tools with Pro-Grade Models](#cli-tools-with-pro-grade-models)
-  - [CLI Tools with Basic Models](#cli-tools-with-basic-models)
+  - [CLI Tools with Pro-Grade / Free-Tier Access](#cli-tools-with-pro-grade--free-tier-access)
+  - [BYOK / Open-Source CLI Tools](#byok--open-source-cli-tools)
 - [API Providers for AI Coding Tools](#api-providers-for-ai-coding-tools)
 - [Paid Tiers Comparison](#paid-tiers-comparison)
 - [Local Models](#local-models)
 - [free-coding-models CLI](#free-coding-models-cli)
+- [Comparison Notes](#comparison-notes)
+- [Education & Student Programs](#education--student-programs)
 - [Additional 2026 AI Tools](#additional-2026-ai-tools)
   - [Agentic Workflow Platforms](#agentic-workflow-platforms)
   - [Data Visualization & Analysis](#data-visualization--analysis)
   - [Creative & Multimedia Tools](#creative--multimedia-tools)
   - [Productivity & Research Tools](#productivity--research-tools)
-  - [Vertical AI](#vertical-ai)
+  - [Vertical AI (Specialized Domains)](#vertical-ai-specialized-domains)
   - [Marketing & SEO Tools](#marketing--seo-tools)
   - [Open Source & Local Tools](#open-source--local-tools)
-- [🏗️ Recommended Stacks](#️-recommended-stacks)
 - [⚡ Realtime & Streaming APIs](#-realtime--streaming-apis)
 - [🎙️ Speech Models](#️-speech-models)
 - [🎨 Image Generation Models](#-image-generation-models)
@@ -158,7 +149,7 @@ If this repo helped you build something or saved you money:
 - [🌐 AI Browser Automation](#-ai-browser-automation)
 - [💾 Cheap Vector DB Hosting](#-cheap-vector-db-hosting)
 - [🏛️ Common AI Architecture Patterns](#️-common-ai-architecture-patterns)
-- [💵 Model Price Comparison](#-model-price-comparison)
+- [💵 Model Price Comparison](#-model-price-comparison-per-1m-tokens)
 - [🎯 Best Models by Use Case](#-best-models-by-use-case)
 - [⏱️ Rate Limit Comparison](#️-rate-limit-comparison)
 - [✅ Commercial Use Summary](#-commercial-use-summary)
@@ -169,6 +160,7 @@ If this repo helped you build something or saved you money:
 - [📐 Structured Output Tools](#-structured-output-tools)
 - [🏷️ Legend](#️-legend)
 - [Contributing](#contributing)
+- [Related Resources](#related-resources)
 - [License](#license)
 
 ---
@@ -177,130 +169,135 @@ If this repo helped you build something or saved you money:
 
 ### Free LLM API Providers Summary
 
-| Provider | Models | Free Tier | Credit Card |
-|----------|--------|-----------|-------------|
-| [NVIDIA NIM](#nvidia-nim) | 46 | 40 req/min | No |
-| [OpenRouter](#openrouter) | 25 | 50/day (1K/day with $10) | No |
-| [Groq](#groq) | 20+ | 1K-14.4K req/day | No |
-| [Google AI Studio](#google-ai-studio) | 9 | 5-500 req/day | No |
-| [Cloudflare Workers AI](#cloudflare-workers-ai) | 47+ | 10K neurons/day | No |
-| [Cerebras](#cerebras) | 4 | 1.5M tokens/day | No |
-| [Mistral La Plateforme](#mistral-la-plateforme) | 10+ | 1B tokens/month | No |
+| Provider | Tier Type | Free Tier / Quota | Credit Card |
+|----------|-----------|-------------------|-------------|
+| [OpenRouter](#openrouter) | Recurring free | 14 `:free` IDs (Dec 24 snapshot) • 20 RPM, 50 RPD shared (1,000 RPD after $10 credits) | No |
+| [Groq](#groq) | Recurring free | 10 RPM / 100 RPD (GPT-OSS 120B/20B, Qwen3.8-27B, Whisper v3/turbo); 8K TPM, 200K TPD | No |
+| [Google AI Studio](#google-ai-studio) | Recurring free (model-specific) | Unpaid quota varies by model & project; **Gemini Hydrogen** free-tier eligible; Carbon/Neon paid-only | No |
+| [NVIDIA NIM](#nvidia-nim) | Prototyping / trial | Up to 5,000 trial credits (account/model-specific); developer prototyping offer | Phone / account |
+| [Cloudflare Workers AI](#cloudflare-workers-ai) | Recurring free | 10,000 neurons/day (standard free allocation; frontier models require Workers Paid or credits) | No (free models) |
+| [Mistral La Plateforme / Vibe](#mistral-la-plateforme--vibe) | Consumer app free (API unconfirmed) | Vibe Free is consumer assistant only; verify API free allowance in dashboard | Check plan |
+| [Cerebras](#providers-with-one-time-trial-credits) | **One-time trial** | **$5 introductory credit (expires 30 days)** — no permanent free tier | Check signup |
+| [OpenCode Console](#opencode-console-formerly-zen) | OpenCode client only | 9 `-free` IDs in Dec 24 catalog (free-tier chat requires OpenCode itself) | No |
 
-### AI-Powered IDEs with Free Pro-Grade Access
+### AI-Powered IDEs with Free Access
 
-| IDE | Pro-grade Models | Free Tier Limit | Credit Card |
-|-----|------------------|-----------------|-------------|
-| [Cursor](#cursor) | Claude Sonnet 5.5 / GPT-6.1 Sol / Custom | Limited free tier (Hobby) | No |
-| [Trae](#trae) | Doubao / Claude 3.5/3.7 / GPT-4o (Region-dependent) | 5,000 auto-completions/month | No |
-| [Windsurf](#windsurf) | Claude Sonnet 5.5 / Opus 5.5, GPT-6.1 Sol | Light quota (daily/weekly) | No |
-| [Qoder](#qoder) | Qwen3.6-Plus, Qwen3-Coder-480B, GPT-6.1 Sol | Unlimited completions + limited chat | No |
+| IDE | Status | Free Tier Limit | Credit Card |
+|-----|--------|-----------------|-------------|
+| [Grok Build (formerly Cursor)](#grok-build-formerly-cursor) | Active (rebranded Nov 30, 2026) | Free $0 tier (combined Grok/X plans; 3rd-party models billed separately) | No |
+| [Trae](#trae) | Active | Free limited usage + 14-day Pro trial (token-based plans) | No |
+| [Devin Desktop (formerly Windsurf)](#devin-desktop-formerly-windsurf) | Active (rebranded) | Free limited quota (desktop/CLI/cloud separate) | No |
+| [Qoder](#qoder) | Active | Free limited completions/basic chat + 14-day trial (300 credits) | No |
 
 ### AI GitHub PR Review Tools
 
 | Tool | Starting Price | Free Tier | Features | Credit Card |
-|------|----------------|-----------|-----------|-------------|
-| [PrixAI](https://www.prixai.xyz) | Free / $10 paid plan | Free trial available | Unlimited reviews Auto-fix PRs, issue planning | No |
-| [Bito](https://bito.ai) | Free / $25 paid plans | Free trial available | AI PR reviews/Unlimited reviews | No |
-| [Sourcery](https://sourcery.ai) | ~$12/month | Free trial available | Code quality reviews | No |
+|------|----------------|-----------|----------|-------------|
+| [Sourcery](https://www.sourcery.ai/pricing) | Usage-based (line-based) | Free for public/open-source repos; 14-day trial for private | Code quality & PR reviews | No (trial/OSS) |
+| [Bito](https://bito.ai/pricing/) | Product-specific pricing | Check current Governor / Architect / Code Review plans | AI PR reviews & code assistance | Check plan |
+| [PrixAI](https://www.prixai.xyz) | Free / $10 paid plan | Free trial available | Unlimited reviews, auto-fix PRs, issue planning | No |
 
-### CLI Coding Tools with Free Pro-Grade Access
+### CLI Coding Tools
 
-| Tool | Pro-grade Models | Free Tier Limit | Credit Card |
-|------|------------------|-----------------|-------------|
-| [Gemini CLI](#gemini-cli) | gemini 3.8 Flash / Flash-Lite | 1,500 req/day | No |
-| [Rovo Dev CLI](#rovo-dev-cli) | Claude Sonnet 5.5, GPT-6.1 Sol | Enterprise Cloud add-on (5M tok/day) | Paid Atlassian Cloud org required |
-| [Warp](#warp) | GPT-6.1 Sol, Claude Sonnet 5.5 | 150 credits/mo (first 2 mo), 75/mo after | No |
-| [GitHub Copilot](#github-copilot) | Claude Sonnet 5.5, GPT-6.1 Sol, GPT-6 Astra | 50 chat + 2K completions/month | No |
-| [Jules](#jules) | gemini 3.8 Flash / Gemini 3 Pro | 15 tasks/day | No |
-| [Amazon Q Developer](#amazon-q-developer) | Claude 3.5 Sonnet (AWS Bedrock) | 50 interactions/month (AWS Builder ID) | No |
-| [OpenCode](#opencode) | 75+ providers (BYOK) + Go bundle | Free (Zen) / Go $10/mo | No |
-| [Xiaomi MiMo](#xiaomi-mimo-token-plan) | MiMo-V2.5-Pro, MiMo-V2.5, MiMo-V2-Omni | Free API credits | No |
-| [ForgeCode](https://github.com/forgecode/forgecode) | 300+ models via OpenRouter | 10K tokens/day | No |
-| [RooCode](#roocode) | Bring your own keys | Unlimited (BYOK) | No |
-| [Goose](https://github.com/block/goose) | Bring your own keys | Unlimited (BYOK) | No |
-| [OhMyPi](https://github.com/can3p/ohmypi) | Bring your own keys | Unlimited (BYOK) | No |
+| Tool | Type | Free Tier / Quota | Credit Card |
+|------|------|-------------------|-------------|
+| [Gemini CLI](#gemini-cli) | Official CLI | 1,000 req/day (Google login Code Assist) • 250/day unpaid API key (Flash only) | No |
+| [Kiro / Amazon Q Developer](#kiro--amazon-q-developer) | Official AWS successor | **Kiro Free: 50 credits/mo** (social / Builder ID); Q IDE plugin EOL Apr 30, 2027 | No |
+| [GitHub Copilot](#github-copilot) | Official CLI/IDE | AI Credits allowance + auto model selection (verified Student plan separate) | No |
+| [Jules](#jules) | Google async agent | 15 tasks/24h (3 concurrent); Gemini 2.5 Pro base listed | No |
+| [OpenCode](#opencode) | OSS CLI + Console | CLI free (BYOK); Console has 9 rotating `-free` IDs; Go $10/mo | No |
+| [Warp](#warp) | AI Terminal | Free $0 (no monthly agent credit; BYOK/PAYG, up to 30 cloud convos) | No |
+| [Rovo Dev CLI](#rovo-dev-cli) | Enterprise add-on | **Not globally free** — Free extra only w/ paid Jira site (350 credits/user/mo); CLI docs require Standard ($20/user/mo) | Paid Atlassian org |
+| [Xiaomi MiMo Token Plan](#xiaomi-mimo-token-plan) | Paid coding bundle | Lite $6/mo (4.1B weighted credits); TTS limited-time free | Yes |
+| [ForgeCode](https://forgecode.dev/pricing/) | BYOK / gateway | BYOK or metered gateway credits (no 10K free tokens/day) | Check provider |
+| [Goose](https://github.com/block/goose) | OSS / BYOK | Free CLI software; provider/model inference billed separately | Provider-dependent |
+| [Aider](https://aider.chat/) | OSS / BYOK | Free CLI software; provider/local hardware costs separate | Provider-dependent |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | OSS / BYOK | Legacy free OAuth ended Apr 15, 2026; BYOK/local or paid Plus/Pro | Provider-dependent |
 
-### What Qualifies as "Pro-Grade"?
+| [OhMyPi](https://github.com/can3p/ohmypi) | BYOK | Unlimited (BYOK) | No |
 
-Models achieving ≥60% on SWE-bench Verified / Pro or leading agentic benchmarks (Terminal-Bench 4.0, DeepSWE v1.1):
+> **Removed from CLI table:** **Roo Code** (sunset May 15, 2026).
 
-| Model | Benchmark / Score | Provider | Status |
-|-------|-------------------|----------|--------|
-| Claude **Opus 5.5** | Flagship Enterprise (~86% SWE) | Anthropic | Flagship Reasoning & Security |
-| **GPT-6 Astra** | Flagship Computer Operator (~85% SWE) | OpenAI | Autonomous Agentic Flagship |
-| **GPT-6.1 Sol** | Matches Astra on DeepSWE v1.1 ($2/$10) | OpenAI | Workhorse Agent |
-| Claude **Sonnet 5.5** | 70.6% Terminal-Bench 4.0 / 55.5% CursorBench 4.0 | Anthropic | High-Speed Agentic Coder |
-| **Gemini 4 Argon** | Frontier Long-Horizon (1M output tokens) | Google | Frontier Reasoning (Preview) |
-| **gemini 3.8 Flash** | 84.2% CharXiv / High-Throughput | Google | Default Fast Workhorse |
-| Qwen3.6-Plus | 71.2% SWE-bench | Alibaba | Premium Open-weight |
+### Current Frontier Model Families (Dec 2026)
 
-> **Note:** `[verify]` indicates scores need verification from official sources. Always check current benchmarks before making decisions.
+Instead of unverified cross-benchmark rankings, here are the current official flagship families and their verified API pricing tiers (full details in [Model Price Comparison](#-model-price-comparison-per-1m-tokens)):
+
+| Family | Flagship / Tiers | Provider | Official Pricing / Status |
+|--------|------------------|----------|---------------------------|
+| **GPT-6** | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | OpenAI | [Official pricing](https://developers.openai.com/api/docs/pricing) |
+| **Claude 5.x** | Fable 5.2, Opus 5.6/5.5, Sonnet 5.6/5.5, Haiku 5.5 | Anthropic | [Official pricing](https://platform.claude.com/docs/en/about-claude/pricing) |
+| **Gemini 4** | Carbon (paid), Neon (paid), Hydrogen (free-tier eligible) | Google | [Official pricing](https://ai.google.dev/gemini-api/docs/pricing) — *Argon deprecated Dec 15, 2026* |
+| **DeepSeek V4.x** | DeepSeek-V4.1-Flash-1214, V4-Pro-0813 | DeepSeek | [Official pricing](https://api-docs.deepseek.com/quick_start/pricing/) |
+| **Qwen** | Qwen4-Max, Qwen3.8-27B (native VL, 1M ctx) | Alibaba | [Official pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| **MiniMax** | M4, M3.1 Flash | MiniMax | [Official docs](https://platform.minimax.io/docs) |
+| **GLM** | GLM-5.4, GLM-5.3, GLM-5.3-Flash | Z.ai | [Official docs](https://docs.z.ai/guides/overview/pricing) |
+| **MiMo** | V2.6 Pro, V2.6 Flash, Pro-UltraSpeed | Xiaomi | [Official docs](https://mimo.mi.com/docs/en-US/price/token-plan) |
 
 ---
 
 ## 🏗️ Recommended Stacks
 
-Ready-made combinations for different use cases. Copy-paste these configurations.
+Ready-made combinations for different use cases. Costs reflect December 2026 pricing; local stacks require your own hardware/electricity.
 
-### 🟢 Fully Free Coding Stack (No Credit Card)
+### 🟢 Zero-Subscription Coding Stack (No Credit Card)
 
 | Layer | Tool | Why |
 |-------|------|-----|
-| **IDE** | Cursor Hobby / Qoder | Limited completions + Claude Sonnet 5.5 / GPT-6.1 Sol chat |
-| **CLI** | Gemini CLI (3.5 Flash) / OpenCode Zen | 1,500 req/day Flash, free open-source models |
-| **API** | OpenRouter + Groq | 50 req/day + 14.4K req/day combo |
-| **Local** | Ollama + Qwen3.6-Plus | Unlimited offline |
-| **Automation** | n8n Self-hosted | Unlimited workflows |
-| **Vector DB** | ChromaDB / LanceDB | Free local storage |
+| **IDE** | Grok Build Free / Qoder Free / Devin Desktop Free | Limited free allowances + autocomplete |
+| **CLI** | Gemini CLI (Google login) / OpenCode Console | 1,000 req/day Code Assist; 9 rotating `-free` Console IDs |
+| **API** | OpenRouter (`:free` subset) + Groq | 50 RPD shared + 100 RPD/model on Groq free tier |
+| **Local** | Ollama + Gemma 4 / Qwen3.8-27B (hardware-dependent) | Offline with no API fee |
+| **Automation** | n8n Community (self-hosted) | Sustainable Use License; pay only own hosting/LLM |
+| **Vector DB** | ChromaDB (local Apache 2.0) / LanceDB (local OSS) | Local storage — *Chroma Cloud shut down Dec 2026* |
 
-**Total Cost: $0/month**
+**Subscription Cost: $0/month** *(subject to free-tier quotas, retention terms, and local hardware)*
 
 ---
 
-### ⚡ Fastest Stack (Low Latency)
+### ⚡ Low-Latency Stack
 
-| Layer | Tool | Speed |
+| Layer | Tool | Notes |
 |-------|------|-------|
-| **Inference** | Groq / Cerebras | 2,000 tokens/sec (Cerebras) |
-| **Coding** | Qwen3.6-Plus via Groq | 1,000 req/day (71.2% SWE) |
-| **Agent** | OpenCode Zen | MiniMax M2.5 (80.2%), DeepSeek V4 |
-| **Cache** | DeepSeek V4 | $0.30/$0.50 per 1M, 90% cache discount |
-| **Edge** | Cloudflare Workers AI | Global CDN |
+| **Inference** | Groq (free tier) or Cerebras ($5/30-day trial) | Model-specific speeds; check live RPM/TPM caps |
+| **Agent Gateway** | OpenCode Console (`-free` IDs) | Rotating free models; retention terms apply |
+| **Low-Cost Paid API** | DeepSeek V4.1 Flash | Off-peak $0.15/$0.60 per 1M ($0.003 cached) |
+| **Edge** | Cloudflare Workers AI | 10K neurons/day standard free allocation |
 
-**Best for:** Real-time apps, trading bots, live coding assistants
+**Best for:** Prototypes, real-time apps, low-latency assistants
 
 ---
 
-### 💰 Cheapest Pro Stack (<$10/month)
+### 💰 Low-Budget Pro Stack (Pick Alternatives)
+
+Do **not** stack every paid plan below expecting <$10/mo — pick **one** IDE/CLI subscription plus optional one-time deposits:
 
 | Layer | Tool | Cost |
 |-------|------|------|
-| **IDE** | Trae Lite | $3/mo ($5 basic usage + bonus) |
-| **IDE** | Trae Pro | $10/mo ($20 basic usage + bonus, SOLO mode) |
-| **API** | OpenRouter $10 | 1K req/day + BYOK 1M/month free |
-| **CLI** | OpenCode | Free (BYOK) or Go $10/mo |
-| **CLI** | Xiaomi MiMo Lite | $6/mo (60M credits, ~120 tasks) |
-| **CLI** | Gemini CLI | gemini 3.8 Flash / Flash-Lite |
-| **Local** | Ollama | Free |
-| **Embeddings** | Jina AI | Free tier |
+| **IDE (Option A)** | Trae Lite / Pro | $3/mo (Lite) or $10/mo (Pro) |
+| **IDE (Option B)** | Grok Build Plus / Devin Desktop Pro / Qoder Lite | $8/mo / $20/mo / $10/mo |
+| **CLI (Option A)** | OpenCode Go | $10/mo (model-specific monthly allowances) |
+| **CLI (Option B)** | Xiaomi MiMo Lite | $6/mo (4.1B weighted credits) |
+| **API Boost (One-time)** | OpenRouter $10 credit deposit | Unlocks 1,000 RPD on `:free` models (operationally $9 after fees) |
+| **Free Companion CLI** | Gemini CLI | 1,000 req/day via Google login |
+| **Local** | Ollama | Free software (hardware/electricity extra) |
+| **Embeddings** | Jina AI API key | 10M tokens **one-time** shared across Jina APIs |
 
-**Total Cost: ~$10/month for pro-grade everything**
+**Example Minimal Paid Total:** Trae Pro ($10/mo) **or** OpenCode Go ($10/mo) + optional one-time $10 OpenRouter deposit.
 
 ---
 
 ### 🔒 Local Privacy Stack (100% Offline)
 
-| Layer | Tool | Privacy |
-|-------|------|---------|
-| **Models** | Ollama + Llama 3.3 / Qwen3-Coder | Runs locally |
-| **IDE** | Continue.dev + VS Code | BYO local models |
+| Layer | Tool | Privacy / License Note |
+|-------|------|------------------------|
+| **Models** | Ollama + Gemma 4 (Apache 2.0) / Qwen open weights | Verify license & VRAM per model card |
+| **IDE** | Continue + VS Code | Free OSS; connect local Ollama |
 | **CLI** | Aider + local Ollama | Git-integrated, offline |
-| **Chat UI** | Open WebUI | Self-hosted ChatGPT alternative |
-| **Vector DB** | ChromaDB / LanceDB | Local embeddings storage |
-| **Speech** | Whisper (local) | Offline transcription |
+| **Chat UI** | Open WebUI | Disable external services; note Open WebUI branding license |
+| **Vector DB** | ChromaDB (Apache 2.0) / LanceDB (local OSS) | Local embeddings storage |
+| **Speech** | Whisper (local, MIT) | Offline transcription |
 
-**Best for:** Healthcare, legal, finance - any sensitive data
+**Note:** Local execution reduces external API exposure, but compliance (e.g., HIPAA/GDPR) requires independent security and legal validation.
 
 ---
 
@@ -308,14 +305,11 @@ Ready-made combinations for different use cases. Copy-paste these configurations
 
 | Component | Tool | Role |
 |-----------|------|------|
-| **Orchestrator** | n8n / Gumloop | Workflow automation |
-| **Reasoning** | DeepSeek R1 / DeepSeek V4 | Complex decision making |
-| **Execution** | Qwen3.6-Plus | Code generation |
-| **Memory** | ChromaDB / Supabase Vector | Long-term context |
-| **Embeddings** | Jina Embeddings v3 (1M tokens/day free) | Semantic search |
-| **Monitoring** | LangSmith | Trace agent steps |
-
-**Best for:** Autonomous research assistants, code review bots, data processing pipelines
+| **Orchestrator** | n8n (self-hosted) / Gumloop (5K credits/mo free) | Workflow automation |
+| **Reasoning / Coding** | DeepSeek V4.1 Flash / V4 Pro or Claude Sonnet 5.6 | Multi-step planning & code |
+| **Memory** | ChromaDB (local) / Supabase Vector (free tier) | Long-term context |
+| **Embeddings** | Jina Embeddings (10M one-time) or local BGE-M3 | Semantic search |
+| **Monitoring** | LangSmith | 1 seat & 5K base traces/month free |
 
 ---
 
@@ -324,188 +318,182 @@ Ready-made combinations for different use cases. Copy-paste these configurations
 | Component | Tool | Purpose |
 |-----------|------|---------|
 | **Framework** | LlamaIndex / LangChain | RAG orchestration |
-| **Vector DB** | ChromaDB / Weaviate / Supabase | Document storage |
-| **Embeddings** | E5-Mistral-7B (best accuracy) | Text vectorization |
-| **Chunking** | LlamaIndex | Smart document splitting |
-| **Reranking** | Cohere Rerank | Improve retrieval accuracy |
-| **LLM** | Claude Sonnet 5.5 / GPT-6.1 Sol | Answer generation |
-| **Eval** | RAGAS | Measure RAG performance |
-
-**Best for:** Document QA, legal document analysis, knowledge bases
+| **Vector DB** | ChromaDB (local) / Weaviate (1 free DB) / Supabase Vector | Document storage |
+| **Embeddings** | Local BGE-large-en-v1.5 / BGE-M3 or Nomic Embed v1.5 | Text vectorization |
+| **Chunking** | LlamaIndex (LlamaParse: 10K monthly free credits) | Document splitting |
+| **Reranking** | Cohere Rerank *(trial key = non-commercial eval only)* | Retrieval accuracy |
+| **LLM** | Claude Sonnet 5.6 / GPT-6.2 Sol / Gemini Hydrogen | Answer generation |
+| **Eval** | RAGAS | Retrieval evaluation (judge LLM calls cost separately) |
 
 ---
 
 ## Free LLM API Providers
 
-### Fully Free Providers
+### Fully Free & Recurring Free Providers
 
 #### [OpenRouter](https://openrouter.ai)
 
-**Limits:** 20 RPM, **29 free models** (262K context max, March 2026), models share quota
+**Limits:** **20 RPM**, **50 RPD shared** (upgrades to **1,000 RPD** after purchasing $10 in credits; threshold operationally ~$9 after fees). No universal production SLA; availability rotates.
+**BYOK:** Standard plan lists **$25,000/month** in list-price inference free of gateway fees, then 5% (upstream provider bills separately).
 
-- [Llama 3.3 70B](https://openrouter.ai/meta-llama/llama-3.3-70b-instruct:free) ✅
-- **NEW: [Nemotron 3 Super](https://openrouter.ai/nvidia/nemotron-3-super:free)** (262K context)
-- **NEW: [MiniMax M2.5](https://openrouter.ai/minimax/minimax-m2.5:free)**
-- **NEW: [Devstral 2](https://openrouter.ai/mistralai/devstral-2:free)** (Apache 2.0)
-- **NEW: [Gemma 3n family](https://openrouter.ai/google/gemma-3n-e2b-it:free)** (mobile-optimized)
-- **qwen/qwen3.6-plus:free** ✅
-- [Hermes 3 Llama 3.1 405B](https://openrouter.ai/nousresearch/hermes-3-llama-3.1-405b:free)
-- [Llama 3.2 3B Instruct](https://openrouter.ai/meta-llama/llama-3.2-3b-instruct:free)
-- [Mistral Small 3.1 24B](https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct:free)
-- [Full list](https://openrouter.ai/collections/free-models)
+**Live `:free` catalog snapshot (14 IDs on Dec 24, 2026 — aliases are not distinct underlying models):**
 
----
+| Model ID | Context | Max Output | Open Weight |
+|----------|---------|------------|-------------|
+| `z-ai/glm-5.3:free` | 1,048,576 | 943,718 | Yes |
+| `~z-ai/glm-latest:free` *(alias)* | 1,048,576 | 943,718 | Alias |
+| `nvidia/nemotron-3.5-super-vl:free` | 1,000,000 | 131,072 | Yes |
+| `nvidia/nemotron-3.5-lightning:free` | 1,000,000 | 65,536 | Yes |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1,000,000 | 65,536 | Yes |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256,000 | 65,536 | Yes |
+| `google/gemma-4-31b-it:free` | 262,144 | 32,768 | Yes |
+| `google/gemma-4-26b-a4b-it:free` | 262,144 | 32,768 | Yes |
+| `prime-intellect/intellect-4:free` | 1,048,576 | 131,072 | Yes |
+| `recursive/flint-v1.1:free` | 262,144 | 235,929 | Yes |
+| `~recursive/flint-latest:free` *(alias)* | 262,144 | 235,929 | Alias |
+| `scaledown/toolcall:free` | 1,000,000 | 900,000 | No |
+| `liquid/lfm-3-1.7b:free` | 262,144 | 8,192 | Yes |
+| `particle-ai/particle-1:free` | 1,048,576 | 943,718 | No |
 
-#### [OfoxAI](https://ofox.ai)
+*Removed stale IDs no longer in live catalog:* `llama-3.3-70b-instruct:free`, `nemotron-3-super:free`, `minimax-m2.5:free`, `devstral-2:free`, `gemma-3n-e2b-it:free`, `qwen3.6-plus:free`, `hermes-3-llama-3.1-405b:free`, `llama-3.2-3b-instruct:free`, `mistral-small-3.1-24b-instruct:free`.
 
-Unified API gateway for 100+ LLMs. OpenAI and Anthropic SDK-compatible. China-friendly with Hong Kong direct access (100-300ms latency). No monthly fees, pay per token.
-
-**Limits:** Not published | **1 free model**
-
-- [GLM-4.7-Flash](https://ofox.ai/models/z-ai/glm-4.7-flash:free) (200K context, 128K output, $0/M input, $0/M output)
+**[Live Free Models](https://openrouter.ai/collections/free-models/)** | **[Pricing](https://openrouter.ai/pricing/)** | **[FAQ](https://openrouter.ai/docs/faq)**
 
 ---
 
 #### [Google AI Studio](https://aistudio.google.com)
 
-Data is used for training when used outside UK/CH/EEA/EU.
+Separate **unpaid API**, **paid Tier 1/2 API**, and **Gemini CLI Google login**. Free quotas vary by model and project — check your dashboard rather than assuming universal 1,500 RPD.
 
-**Rate limits:** Tier 1 (default): 250 RPD | Tier 2: Requires $250 spend + 30 days
+| Model | API Status (Dec 2026) | Direct Paid Price (per 1M) |
+|-------|----------------------|----------------------------|
+| **Gemini 4 Carbon** | **Paid-only** | $4.00 in / $20.00 out / $0.20 cached |
+| **Gemini 4 Neon** | **Paid-only** | $3.00 in / $15.00 out / $0.15 cached |
+| **Gemini Hydrogen** | **Free-tier eligible** + paid | $1.50 in / $7.50 out |
+| **Gemini 4 Argon** | **Deprecated Dec 15, 2026** | Discontinued |
 
-| Model | Free Tier Limits |
-|-------|------------------|
-| Gemini 3.1 Pro [verify: now paid] | 250 RPD (Tier 1) |
-| gemini 3.8 Flash | 1,500 RPD (Primary high-throughput, low-latency) |
-| gemini 3.8 Flash-Lite | High-throughput lightweight tier |
-| Gemini 3 Flash | 1,500 RPD |
-| All others | Check console |
+> **Note:** Data-use / training terms depend on billing status, region, and account type. Always check [Gemini API Terms](https://ai.google.dev/gemini-api/terms). *(A Gemini 4 cache-write price change is announced for Jan 12, 2027.)*
 
-> **Note:** Data training outside UK/CH/EEA/EU still applies.
+**[Pricing](https://ai.google.dev/gemini-api/docs/pricing)** | **[Rate Limits](https://ai.google.dev/gemini-api/docs/rate-limits)** | **[Models](https://ai.google.dev/gemini-api/docs/models)**
 
 ---
 
 #### [NVIDIA NIM](https://build.nvidia.com/explore/discover)
 
-Phone number verification required. Models tend to be context window limited.
+Preview/developer prototyping offer — **not** a production free API guarantee.
+- Official page advertises **up to 5,000 trial credits**; developer page also promotes prototyping access.
+- Verify per-model endpoint limits, credits, and retention inside your account (do not assume universal 40 RPM or 46 models).
+- Local NIM requires supported NVIDIA hardware and license.
+- **License note:** `NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16` uses **OpenMDW-1.1** — check exact model cards rather than assuming all Nemotron models share the same license.
 
-**Limits:** **1K credits signup, up to 5K total, 40 RPM** (phone verify required)
-
-- 46+ models including Llama 3.3 70B, Llama 4 Scout, Mistral Large, Qwen3 235B
+**[NIM Developer](https://developer.nvidia.com/nim)** | **[Catalog](https://build.nvidia.com/explore/discover)**
 
 ---
 
-#### [Mistral (La Plateforme)](https://console.mistral.ai/)
+#### [Mistral (La Plateforme / Vibe)](https://mistral.ai/pricing/)
 
-*Free tier requires opting into data training; phone verification required*
+- Mistral's current umbrella product is **Vibe**: **Free** (limited *consumer* assistant access — **not** confirmed as free API inference), **Pro $14.99/mo**, **Max $74.99/mo**, Team/Enterprise separate.
+- **Pay-as-you-go API** is metered separately (check the API dashboard before assuming any free API allowance). Current advertised models include **Mistral 5 Flash** and **Mistral 5 Nano**.
+- Legacy claims (1B tokens/month, 1 RPS, 500K TPM) require plan-specific confirmation in your dashboard.
 
-**Limits (per-model):** 1 req/s, 500K tokens/min, 1B tokens/month
-
-- Open and Proprietary Mistral models (Mistral Large 3, Small 3.1, etc.)
+**[Pricing](https://mistral.ai/pricing/)** | **[Usage Limits](https://docs.mistral.ai/admin/billing-usage/usage-limits/)**
 
 ---
 
 #### [Bifrost](https://github.com/maximhq/bifrost)
 
-Self-hosted, open-source AI gateway for routing requests across 20+ providers through an OpenAI-compatible API.
-
-- **Models:** 20+ provider integrations through your own keys
-- **Pricing:** Apache-2.0; no hosted subscription required
+Self-hosted, open-source (**Apache-2.0**) AI gateway — **BYOK infrastructure, not free hosted inference**. Provider API calls are billed separately. Check the GitHub README for the current connector count.
 
 ---
 
-#### [OpenCode Zen](https://opencode.ai/docs/zen/)
+#### [OpenCode Console (formerly Zen)](https://opencode.ai/docs/console/models/)
 
-AI gateway with curated models. Free models may use data for improvement.
+AI gateway with curated models (Zen docs now redirect to OpenCode Console). **Free-tier chat models require the OpenCode client itself** — do not rely on them as freely accessible APIs from Aider, Cline, or other third-party clients. Live `/inference/v1/models` snapshot (Dec 24, 2026) returned **145 IDs**, including **9 `-free` IDs** (plus `big-pickle` listed at $0 without `-free` suffix — listing alone does not guarantee entitlement):
 
-- MiniMax M2.5 Free (S+, 80.2% SWE-bench)
-- MiMo V2 Pro/Omni/Flash Free
-- Nemotron 3 Super Free
-- DeepSeek V4 Free
-- Trinity Large Preview Free
+| Model ID | Context | Max Output | Type |
+|----------|---------|------------|------|
+| `mimo-v2.6-flash-free` | 200,000 | 32,000 | chat |
+| `deepseek-v4.1-flash-free` | 200,000 | 32,000 | chat |
+| `iceman-free` | 262,144 | 131,072 | chat |
+| `nemotron-3.5-super-vl-free` | 1,048,576 | 131,072 | chat |
+| `nemotron-3.5-lightning-free` | 262,144 | 262,144 | chat |
+| `hy4-flash-free` | 1,048,576 | 65,536 | chat |
+| `muse-ember-1.1-free` | 1,048,576 | 270,000 | chat |
+| `flint-v1.1-free` | 262,144 | 262,144 | chat |
+| `jev-1.13-free` | 64,000 | — | decision |
+| `big-pickle` *(zero-priced, verify entitlement)* | 200,000 | 32,000 | chat |
 
----
-
-#### [Cerebras](https://cloud.cerebras.ai/)
-
-| Model | Limits |
-|-------|--------|
-| GPT-OSS 120B | 30 req/min, 60K tokens/min, 900 req/hour, 1.5M tokens/day |
-| Llama 3.1 8B | Same limits as above |
-| Qwen3-235B | Available via API |
+*Note:* Public docs also mention Tidepool Alpha Free, absent from the Dec 24 endpoint snapshot. Model-specific retention and temporary availability terms apply.
 
 ---
 
 #### [Groq](https://groq.com)
 
-| Model | Limits |
-|-------|--------|
-| Llama 3.1 8B | 14,400 req/day, 6K tokens/min |
-| Llama 3.3 70B | 1,000 req/day, 12K tokens/min |
-| Llama 4 Maverick/Scout | 1,000 req/day |
-| Whisper Large v3/v3 Turbo | 7,200 audio-sec/min, 2,000 req/day |
-| Qwen3-32B | 1,000 req/day, 6K tokens/min |
-| Kimi K2 Instruct | 1,000 req/day, 10K tokens/min |
-| GPT-OSS 20B/120B | 1,000 req/day, 8K tokens/min |
-| And 15+ more |
+Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-specific):
+
+| Model | RPM | RPD | TPM | TPD / Audio Limit |
+|-------|-----|-----|-----|-------------------|
+| **GPT-OSS 120B** | 10 | 100 | 8K | 200K TPD |
+| **GPT-OSS 20B** | 10 | 100 | 8K | 200K TPD |
+| **Qwen3.8-27B** | 10 | 100 | 8K | 200K TPD |
+| **Whisper Large v3 / v3 Turbo** | 10 | 100 | — | 1,800 audio-sec/hr, 7,200 audio-sec/day |
+| **Safeguard** | 3 | 100 | 2K | Check dashboard |
+
+*Removed stale blanket claims:* 14.4K RPD, 2,000 RPD Whisper, 7,200 audio-sec/min, and legacy Llama/Kimi K2/Qwen3-32B rows unless separately available in your account.
+
+**[Rate Limits](https://console.groq.com/docs/rate-limits)** | **[Models](https://console.groq.com/docs/models)**
 
 ---
 
 #### [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai)
 
-**Limits:** [10,000 neurons/day](https://developers.cloudflare.com/workers-ai/platform/pricing/#free-allocation)
+**Limits:** [10,000 neurons/day](https://developers.cloudflare.com/workers-ai/platform/pricing/#free-allocation) standard free allocation where eligible.
+- Frontier models require **Workers Paid** or prepaid gateway credits; billing presents granular per-model rates while metering neurons.
+- Check the live [model catalog](https://developers.cloudflare.com/workers-ai/models/) (includes newer models such as **Gemma 4 26B-A4B**). Rate limits vary by model (no universal 300 RPM).
 
-- @cf/aisingapore/gemma-sea-lion-v4-27b-it
-- @cf/ibm-granite/granite-4.0-h-micro
-- @cf/openai/gpt-oss-120b, @cf/openai/gpt-oss-20b
-- @cf/qwen/qwen3-30b-a3b-fp8
-- @cf/zai-org/glm-4.7-flash
-- DeepSeek R1 Distill Qwen 32B
-- Deepseek Coder 6.7B Base/Instruct (AWQ)
-- Deepseek Math 7B Instruct
-- Gemma 2B/3 12B/7B Instruct (LoRA)
-- Hermes 2 Pro Mistral 7B
-- Llama 2 7B/13B Chat (FP16/INT8/AWQ/LoRA)
-- Llama 3 8B Instruct, Llama 3.1 8B Instruct (AWQ/FP8)
-- Llama 3.2 1B/3B/11B Vision Instruct
-- Llama 3.3 70B Instruct (FP8), Llama 4 Scout Instruct
-- Mistral 7B Instruct v0.1/v0.2 (AWQ/LoRA)
-- Mistral Small 3.1 24B Instruct
-- Qwen 1.5 0.5B/1.8B/7B/14B Chat (AWQ)
-- Qwen 2.5 Coder 32B Instruct, Qwen QwQ 32B
-- Phi-2, SQLCoder 7B 2
-- And more...
+**[Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | **[Limits](https://developers.cloudflare.com/workers-ai/platform/limits/)**
 
 ---
 
-### Providers with Trial Credits
+### Recurring Monthly Credit Grants
 
-| Provider | Credits | Duration | Notes |
-|----------|---------|----------|-------|
-| [Fireworks](https://fireworks.ai/) | $1 | Permanent | Various open models |
+| Provider | Recurring Grant | Notes |
+|----------|-----------------|-------|
+| [Modal](https://modal.com/pricing) | **$30/mo Starter** | Starter $0 includes $30 recurring compute credits/mo; Team $250/mo includes $100/mo; overage billed per second |
+| [Vercel AI Gateway](https://vercel.com/docs/ai-gateway/pricing) | **$5/mo credit** | Requires valid payment method for free credits & eligible free-tier text models |
+
+### Providers with One-Time Trial Credits
+
+| Provider | Credits / Offer | Duration / Terms | Notes |
+|----------|-----------------|------------------|-------|
+| [**Cerebras**](https://www.cerebras.ai/pricing) | **$5 introductory credit** | **Expires 30 days** | **Moved from free tier.** Trial table: `inkling-2-small` (15 RPM, 30K uncached / 150K total TPM, 1M TPD), `gpt-oss-120b` (5 RPM, 30K / 90K TPM, 1M TPD), `qwen-3.8-27b` (300 RPM, 150K / 750K temp total TPM, no hourly/daily token cap while credit remains) |
+| [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/new-free-quota) | 1M tokens/eligible model | 90 days | **Singapore region only**; complete account info; fail-closed quota toggle is **off by default** (overage possible). Qwen4-Max & 3.8 series |
+| [Scaleway](https://www.scaleway.com/en/generative-apis/) | 1M free tokens | One-time (new customers) | Metered after; check model/region eligibility |
+| [NLP Cloud](https://nlpcloud.com/pricing.html) | Free dev/test plan + $15 PAYG intro | Intro requires card | Separate no-card limited test plan from card-required $15 PAYG credit |
+| [Fireworks](https://fireworks.ai/pricing) | Fire Pass (eligible users) | Promo / active pass | Selected personal non-production coding routes; $1 permanent credit unverified |
+| [Nebius Token Factory](https://docs.tokenfactory.nebius.com/other-capabilities/billing) | Initial credits | Amount undisclosed publicly | Builder program credits separate |
+| [Novita](https://novita.ai/pricing) | New-user free credits | One-time (amount/expiry unverified) | PAYG thereafter |
+| [Upstage](https://console.upstage.ai/) | Prior guide: $10 signup | Unverified expiry | Check dashboard before relying on 3-month duration |
+| [Inference.net](https://inference.net/subscription/) | $5 welcome credit | **On first eligible payment** | Not unconditional free; Inference Pass & PAYG |
 | [Baseten](https://app.baseten.co/) | $30 | Permanent | Pay by compute time |
-| [Nebius](https://tokenfactory.nebius.com/) | $1 | Permanent | Various open models |
-| [Novita](https://novita.ai/) | $0.50 | 1 year | Various open models |
 | [AI21](https://studio.ai21.com/) | $10 | 3 months | Jamba family |
-| [Upstage](https://console.upstage.ai/) | $10 | 3 months | Solar Pro/Mini |
-| [NLP Cloud](https://nlpcloud.com/home) | $15 | Permanent | Phone verification required |
-| [Alibaba Cloud](https://bailian.console.alibabacloud.com/) | 1M tokens/model | 90 days | Qwen models |
-| [Modal](https://modal.com) | $5-30/month | Monthly | Pay by compute time |
-| [Inference.net](https://inference.net) | $1 (+$25 on survey) | Permanent | Various open models |
 | [Hyperbolic](https://app.hyperbolic.ai/) | $1 | Permanent | DeepSeek, Llama, Qwen, GPT-OSS |
-| [SambaNova Cloud](https://cloud.sambanova.ai/) | $5 | 3 months | Llama, Qwen, DeepSeek |
-| [Scaleway](https://console.scaleway.com/generative-api/models) | 1M tokens | Permanent | DeepSeek, Llama, Mistral, Gemma |
-| [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | $5 credit | Monthly | Requires active Vercel account |
+| [SambaNova Cloud](https://fast-snova-ai-prod-1-ui.cloud.snova.ai/plans) | **No free inference** | Payment + credits required | Free account requires payment method & credit purchase before first request |
 
-### Additional Free API Providers
+---
 
-| Provider | Models | Free Tier | Environment Variable |
-|----------|--------|-----------|---------------------|
-| [ZAI](https://z.ai) | 7 | Free tier (generous quota) | `ZAI_API_KEY` |
-| [SiliconFlow](https://cloud.siliconflow.cn/account/ak) | 6 | 1K RPM, 50K TPM | `SILICONFLOW_API_KEY` |
-| [OVHcloud AI Endpoints](https://endpoints.ai.cloud.ovh.net) | 8 | 2 req/min (no key), 400 RPM with key | `OVH_AI_ENDPOINTS_ACCESS_TOKEN` |
-| [Chutes AI](https://chutes.ai) | 4 | Free community GPU-powered | `CHUTES_API_KEY` |
-| [DeepInfra](https://deepinfra.com/login) | 4 | 200 concurrent requests | `DEEPINFRA_API_KEY` |
-| [Replicate](https://replicate.com/account/api-tokens) | 2 | 6 req/min (no payment), up to 3K RPM with payment | `REPLICATE_API_TOKEN` |
+### Additional, Paid & Unverified API Providers
+
+| Provider | Status | Notes |
+|----------|--------|-------|
+| [Z.ai](https://z.ai/model-api) | Active (mixed) | Supports **GLM-5.4 / 5.3 / 5.3-Flash**; check API vs coding packs ([docs](https://docs.z.ai/devpack/overview)). No blanket "7 models free" quota |
+| [SiliconFlow](https://www.siliconflow.com/pricing) | Active (some free) | Separate international `.com` vs China `.cn` catalogs/limits; old 1K RPM/50K TPM blanket retired |
+| [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/free-ai-api/) | Active (separate free offer) | Free AI API offer distinct from paid AI Endpoints; check live quotas |
+| [Replicate](https://replicate.com/collections/try-for-free) | Limited try-for-free | Credit-based after try-for-free collection (e.g., FLUX-schnell $3/1,000 images) |
+| [DeepInfra](https://deepinfra.com/pricing) | **Paid** (startup grants separate) | 200 concurrent requests is throughput, *not* free inference. See [DeepStart](https://deepinfra.com/deepstart) |
+| [Chutes AI](https://chutes.ai/pricing/) | **Paid** *(free ended)* | Free 200/day Early Access ended Mar 15, 2026 |
+| [OfoxAI](https://ofox.ai) | Active (1 free model) | Unified API gateway for 100+ LLMs; Hong Kong direct access (100–300ms latency). Free model: [GLM-4.7-Flash](https://ofox.ai/models/z-ai/glm-4.7-flash:free) (200K context, 128K output, $0/M input & output) |
+| [Cohere](https://cohere.com/pricing) | **Non-commercial trial** | Trial API keys are evaluation-only; production/commercial use prohibited |
 
 ---
 
@@ -515,142 +503,73 @@ Full-featured integrated development environments with built-in AI assistance.
 
 ### IDEs with Pro-Grade Models
 
-#### [Cursor](https://cursor.com/)
+#### [Grok Build (formerly Cursor)](https://forum.cursor.com/t/cursor-is-now-grok-build/179623)
 
-**Model:** Adaptive routing with **Claude Sonnet 5.5**, **Claude Opus 5.5**, and **GPT-6.1 Sol** (accessible via AI Gateway / custom config)
-- **Free tier (Hobby):** Limited Agent requests + Limited Tab completions/month + 1-week Pro trial
-- Free models: Cursor Small, DeepSeek V4, Gemini 3 Flash / 3.5 Flash (Limited access)
-- Premium tiers required for manual model selections like **Claude Opus 5.5**, **Claude Sonnet 5.5**, and **GPT-6.1 Sol** (note: OpenAI restricts direct standard picker access for GPT-6 Astra)
-- **Credit-based billing** since Jun 2025: each paid plan includes a credit pool equal to its price; Tab completions unlimited, Auto mode effectively unlimited, credits only deplete when you manually pick a premium model
-- AI-powered code editor with autonomous coding capabilities
-- **Pro ($20/mo or $16/mo annually):** $20/mo credit pool + Unlimited Tab completions + Auto mode
-- **Pro+ ($60/mo or $48/mo annually):** $70/mo third-party model credits (discounted usage curve for $60 fee) + 3x Pro usage + Background Agents
-- **Ultra ($200/mo or $160/mo annually):** $400/mo credit pool (20x Pro) + Priority access
-- **Teams Standard ($40/seat/mo or $32/seat/mo annually):** Pro-equivalent per seat + Centralized billing + Usage analytics + SAML/OIDC SSO
-- **Teams Premium ($120/seat/mo):** 5x usage bundled per seat + Priority support + Advanced team administration
-- **Enterprise (Custom):** Everything in Teams + Pooled usage + SCIM + AI code tracking API + Audit logs
-- **Bugbot:** Shifted from flat $40/seat/mo to per-run usage charge (~$1.00–$1.50 per review run triggered on commit pushes)
+- **Rebrand announced Nov 30, 2026:** Desktop replaces the old Cursor IDE; TUI and web supported. `@Cursor` changed to `@Build` on Dec 7, 2026.
+- **Combined Grok/X Plans:**
+  - **Free:** $0
+  - **Plus:** $8/mo
+  - **Premium:** $30/mo
+  - **Super:** $100/mo
+  - **Ultra:** $200/mo
+  - **Teams:** $30+/user/mo
+  - **Enterprise:** Custom
+- **Third-party model usage** is billed separately per plan.
+- Legacy Pro/Pro+/Hobby/Teams Standard & Premium credit pools and flat Bugbot per-run claims are obsolete. Verify legacy migration or regional plans (e.g., Start India ₹649) directly in account settings.
 
-**[Pricing](https://cursor.com/en/pricing)**
+**[Pricing](https://grok.com/pricing)** | **[Cursor Migration](https://cursor.com/en-US/pricing)** | **[Announcement](https://forum.cursor.com/t/cursor-is-now-grok-build/179623)**
 
 ---
 
 #### [Trae](https://trae.ai/)
 
-**Models:** Doubao (natively in China), Claude 3.5/3.7 Sonnet & GPT-4o (international routing)
-- **New token-based pricing (effective Feb 24, 2026)** — replaced the legacy "fast/slow request" model
-- **Free:** Limited usage, 5,000 auto-completions/month, Standard queue
-- **Lite ($3/mo):** $5 basic usage + bonus, Unlimited auto-completions
-- **Pro ($10/mo):** $20 basic usage + bonus, Unlimited auto-completions, **SOLO mode** included, 10 concurrent cloud tasks
-- **Pro+ ($30/mo):** $90 basic usage + bonus (4.5x Pro), 15 concurrent cloud tasks
-- **Ultra ($100/mo):** $400 basic usage + bonus, Model early access, 20 concurrent cloud tasks
-- **7-day free Pro trial** (replaces the legacy $3 first-month deal)
-- **Annual:** Pro $90/yr (~$7.5/mo), Pro+ $270/yr (~$22.5/mo), Ultra $900/yr (~$75/mo)
-- **On-Demand Usage:** pay-as-you-go at API rates after basic + bonus usage is exhausted
-- Migration bonus: $20 in dollar usage for current Pro users who manually switch (valid 90 days)
+- **Token-based billing (effective Feb 2026):**
+  - **Free:** Limited usage
+  - **Lite:** $3/mo
+  - **Pro:** $10/mo (**14-day free Pro trial** for new users, not 7 days)
+  - **Pro+:** $30/mo
+  - **Ultra:** $100/mo
+- Distinguish China vs international availability; check the live pricing page for current model routing and allowances (do not rely on legacy Claude 3.5/3.7, GPT-4o, or 5,000 completion guarantees).
 
 **[Pricing](https://trae.ai/pricing)** | **[Documentation](https://docs.trae.ai/ide/new-plans-and-billing)**
 
 ---
 
-#### [Windsurf](https://windsurf.com/)
+#### [Devin Desktop (formerly Windsurf)](https://devin.ai/desktop)
 
-**Models:** OpenAI (GPT-6.1 Sol), Anthropic (Claude Sonnet 5.5, Claude Opus 5.5), Google, xAI
-- **New quota-based pricing (effective Mar 19, 2026)** — replaced the legacy "prompt credits" model
-- Daily + weekly usage allowance instead of monthly credit pool
-- Existing paid subscribers are grandfathered at the old price but moved to the new quota system (with a free extra week to try it)
-- **Free ($0):** Light quota + Unlimited Tab completions + 1 app deploy/day
-- **Pro ($20/mo):** Standard quota + Full model access (**Claude Opus 5.5**, **Claude Sonnet 5.5**, **GPT-6.1 Sol**) + Purchase extra usage at API price
-  - ~7-27 messages/day on Premium Plus models (Opus 5.5, GPT-6.1 Sol)
-  - ~8-101 messages/day on Premium models (Sonnet 5.5, Gemini Pro)
-- **Max ($200/mo) — NEW Mar 2026:** Heavy quota (~6x Pro) + Priority support
-  - ~42-170 messages/day on Premium Plus models
-  - ~291-1,190 messages/day on Lightweight models (Haiku, Flash)
-- **Teams ($40/user/mo):** Standard quota per seat + Centralized billing + Admin dashboard + Priority support
-- **Enterprise ($60+/user/mo):** Custom volume + SSO + Audit logs
+- **Renamed from Windsurf to Devin Desktop.** Migration preserves existing pricing/extensions.
+- **Plans:** **Free** (limited quota) and **Pro ($20/mo)**. Desktop, CLI, and cloud offerings are separate.
+- Standalone legacy **Codeium** ($10 Pro / $12 Teams) has been folded into the Devin plugin lineage (e.g., JetBrains plugins via [devin.ai/download](https://devin.ai/download)).
+- Do not assume unlimited frontier model access or fixed deploy counts; verify Max/Teams/Enterprise allowances on the current pricing page.
 
-**[Pricing](https://windsurf.com/pricing)** | **[Pricing Announcement (Mar 18, 2026)](https://windsurf.com/blog/windsurf-pricing-plans)**
-
----
-
-#### [Void IDE](https://voideditor.com/)
-
-**Models:** Multi-agent (frontend/backend/testing agents)
-- **Agent-first IDE** - new 2026 category
-- Multiple specialized agents coordinate across codebase
-- Free preview tier with high usage limits
-- VS Code-based
-
-**Best for:** Full-stack development with natural language direction
+**[Devin Desktop](https://devin.ai/desktop)** | **[Pricing](https://devin.ai/pricing)** | **[Downloads & Plugins](https://devin.ai/download)**
 
 ---
 
 #### [Qoder](https://qoder.com/)
 
-**Models:** Qwen3.6-Plus (71.2% SWE), Qwen-Coder-Qoder, GPT-6.1 Sol
-- **Free tier:** Unlimited completions + **limited chat/agent (basic models)** + **2-week Pro trial (1,000 credits)**
-- **Experts Mode:** Multi-agent collaboration (new Mar 2026)
-- **Quest Mode:** Fully autonomous app building
-- **Nextnew:** Tab predictions
-- Windows/macOS, VS Code-based
-- **Post-promotional standard pricing (settled after launch promo):**
+- **Free:** Limited completions, next edits, basic model messages, and BYOK.
+- **14-day eligible trial:** **300 credits** (not 1,000).
+- **Monthly Plans:**
+  - **Lite:** $10/mo — 1,000 credits
+  - **Pro:** $20/mo — 2,000 credits
+  - **Pro+:** $60/mo — 6,000 credits
+  - **Ultra:** $200/mo — 20,000 credits
+  - **Add-on credit packs:** $20 / 1,500 credits (expire after 1 month)
+- Models use tier-based credit multipliers. *(Time-sensitive promos: Dec 1 first-purchase Lite $4.90 / Pro $9.90; Ultimate free promo ended Dec 21, 2026.)*
 
-**Pricing (standard, post-promo):**
-- **Free:** Basic models, limited messages
-- **Pro:** $30/mo — **2,000 credits** (or CNY 59/mo on Qoder CN All-in-One)
-- **Pro+:** $60/mo — **6,000 credits**
-- **Ultra:** $200/mo — 20,000 credits
-- **Teams:** $40/seat/mo — **3,000 credits/seat**
-- **Personal Add-on Credits:** $20 for 1,000 credits
-- **Credits:** $0.02/credit, expire 1mo
-- **Teams new capabilities (rollout):** BYOK, Security controls over MCP/Skills, Plugin management, Knowledge Engine
-
-**[Docs](https://docs.qoder.com/)** | **[Pricing](https://qoder.com/pricing)** | **[Adjustment Notice](https://docs.qoder.com/events/pricing-adjustment-notice)**
+**[Pricing](https://docs.qoder.com/account/pricing)** | **[Model Selector](https://docs.qoder.com/qoder/model-selector)**
 
 ---
 
-#### [RooCode](https://github.com/RooCodeInc/Roo-Code)
+### IDEs with Basic / Builder Models
 
-**Models:** Bring your own API keys (any provider)
-- Open-source AI-powered coding assistant for VS Code
-- Whole dev team of AI agents in your editor
-- No subscription required - pay-as-you-go with your own keys
-- Custom modes for different coding tasks
+#### [JetBrains AI Assistant](https://www.jetbrains.com/store/ai/)
 
-**[GitHub](https://github.com/RooCodeInc/Roo-Code)** | **[Website](https://roocode.com)**
+- **AI Free** varies by IDE (not included in IntelliJ IDEA); unlimited local features + limited monthly cloud AI credits.
+- Paid **AI Pro** and **AI Ultimate** plans plus 30-day trial; JetBrains Air supports coding agents. Check regional pricing and exact credit amounts in the store.
 
----
-
-### IDEs with Basic Models
-
-#### [Codeium](https://codeium.com/)
-
-**Model:** Base model (Llama 3.3 70B), pro-grade models require subscription
-- Individual plan: Free forever with unlimited code completions, AI chat, commands
-- 70+ programming languages supported
-- IDE integrations: VS Code, JetBrains, Vim/Neovim, Jupyter
-- No credit card required
-- Limited context awareness (expanded in paid tiers)
-- **Pro ($10/mo):** Unlimited usage with advanced context awareness, Claude Sonnet 5.5, GPT-6 access
-- **Teams ($12/user/mo):** Pro features + team management
-- **Enterprise (Custom):** On-premise deployment, custom models
-
-**[Pricing](https://codeium.com/pricing)** | **[Documentation](https://codeium.com/docs)**
-
----
-
-#### [JetBrains AI Assistant](https://www.jetbrains.com/ai/)
-
-**Models:** Local models + cloud models with limited quota
-- AI Free tier included with IDEs
-- Unlimited code completion and local model support
-- Limited quota for cloud-based features
-- 30-day AI Pro trial included
-- Offline mode with local models via Ollama/LM Studio
-- **AI Pro ($15/mo):** Increased cloud quota + unlimited local models
-- **AI Ultimate ($25/mo):** Maximum cloud quota + advanced features
-
-**[AI Pricing](https://www.jetbrains.com/ai-ides/buy/)** | **[AI Features](https://www.jetbrains.com/ai-assistant/)**
+**[Store](https://www.jetbrains.com/store/ai/)** | **[Licensing Docs](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html)**
 
 ---
 
@@ -669,265 +588,188 @@ Full-featured integrated development environments with built-in AI assistance.
 
 ---
 
-#### [Bolt.new](https://bolt.new/)
+#### [Bolt.new](https://bolt.new/pricing)
 
-**Models:** Unspecified models
-- **$1 credit/mo = ~100K tokens** (reduced Mar 2026)
-- Specific model not publicly specified
-- Credit card required
-- **$20/mo:** 20M tokens/month
-- **$200/mo:** 200M tokens/month
+- **Free:** **1M tokens/month, 300K/day**, no credit card required; hosting up to 333K web requests (Dec 2026 official blog).
+- Paid tiers (including Max) available on [bolt.new/pricing](https://bolt.new/pricing).
 
-**[Token Documentation](https://support.bolt.new/account-and-subscription/tokens)**
+**[Free Tier Blog](https://bolt.new/blog/what-can-you-build-with-bolt-new-s-free-ai-app-builder)** | **[Pricing](https://bolt.new/pricing)**
 
 ---
 
-#### [Lovable](https://lovable.dev/)
+#### [Lovable](https://lovable.dev/pricing)
 
-**Models:** Unspecified models
-- 5 daily credits, max 30 per month (free)
-- Models not publicly enumerated
-- Credit card required
-- **Pro ($25/mo):** 150 credits/month (5 daily credits)
-- **Teams ($30/mo):** Higher limits (undisclosed)
+- **Free:** **5 daily build credits (max 30/month)** + limited chat and cloud/connector grants.
+- **Pro:** starts with **100 credits** (not 150); Business plan separate. Check regional checkout for card requirements and Teams pricing.
 
-**[Messaging Limits](https://docs.lovable.dev/user-guides/messaging-limits)**
+**[FAQ](https://docs.lovable.dev/introduction/faq)** | **[Subscription Plans](https://docs.lovable.dev/introduction/subscription-plans)**
 
 ---
 
-#### [v0.dev](https://v0.dev/)
+#### [v0 (v0.app)](https://v0.app/pricing)
 
-**Models:** Proprietary models (not frontier)
-- $5 in credits/month limit
-- Uses proprietary models with varied routing
-- Credit card required
-- GPT-6 / Claude 5.5 access requires v0 Premium subscription
-
-**[Updated Pricing Blog](https://vercel.com/blog/improved-v0-pricing-5luSrdRUJsRvf1kXWoYGxh)**
+- Rebranded domain: **`v0.app`** (formerly `v0.dev`).
+- Plans: **Free ($0 — 7 messages/day)**, **Plus ($30/user/mo)**, **Business ($100/user/mo)**. Listed paid plans include $30 monthly and $2/day login credits; model tiers: v0 Mini / Pro / Max / Max Fast.
 
 ---
 
-### Additional 2026 AI Chat Platforms
+### Archived / Sunset IDEs & Extensions
 
-General-purpose chat interfaces with free tiers.
+| Tool | Status | Details |
+|------|--------|---------|
+| [**Roo Code**](https://github.com/RooCodeInc/Roo-Code) | **Sunset (May 15, 2026)** | Repository archived ([sunset notice](https://github.com/RooCodeInc/Roo-Code-Docs/blob/main/docs/sunset.md)). Consider maintained BYOK alternatives like [Cline](https://cline.bot). |
+| [**Void IDE**](https://github.com/voideditor/void/blob/main/README.md) | **Paused / Archived** | Official repo states development is paused and existing features may stop. Self-hosted reference only — no hosted free promise. |
+| [**Codeium**](https://devin.ai/download) | **Folded into Devin** | Standalone legacy Codeium pricing retired; plugin integrations live under Devin Desktop. |
 
-| Platform | Free Model | Key Capabilities | Limitations |
-|----------|------------|------------------|-------------|
-| [ChatGPT](https://chatgpt.com) | **GPT-6.1 Sol** | Sora 3, DALL-E 3, GPT Store | ~20 msgs/5hr |
-| [Gemini](https://gemini.google.com) | **gemini 3.8 Flash** | 2M Context, **20 Deep Research/mo** | Research quota |
-| [Claude](https://claude.ai) | **Claude Sonnet 5.5 / Haiku 5.5** | Technical reasoning | ~30 msgs/5h |
-| [Grok](https://grok.com) | **Grok 4.2** | Aurora 2 images, voice | 15 msgs/12hr |
-| [Mistral Le Chat](https://chat.mistral.ai) | **Mistral Medium 3** | Structured output | Fewer integrations |
+---
+
+### General AI Chat Platforms
+
+| Platform | Plans & Access (Dec 2026) | Key Notes |
+|----------|---------------------------|-----------|
+| [ChatGPT](https://openai.com/chatgpt/pricing/) | Free uses dynamic access (no fixed 20 msgs/5hr) | Image creation available on all plans w/ limits. **Sora discontinued & DALL·E 3 removed from API.** |
+| [Gemini](https://support.google.com/gemini/answer/16275805) | Free / AI Plus / Pro / Ultra (dynamic, region-dependent) | 2M context & 20 Deep Research/mo require paid app plans, not free API quota |
+| [Claude](https://claude.com/pricing) | Free / Pro ($20/mo, $200/yr) / Max / Ultra | Dynamic 5h/weekly caps shared across chat, Code & Duet; Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Haiku 5.5 |
+| [Grok](https://grok.com/pricing) | Free / Plus $8 / Premium $30 / Super $100 / Ultra $200 | Chat, Build, Bot & X access vary; no guaranteed fixed 15 msgs/12hr |
+| [Mistral Vibe](https://mistral.ai/pricing/) | Free (limited) / Pro $14.99 / Max $74.99 | Formerly *Le Chat*; Mistral 5 Flash/Nano advertised |
 
 ---
 
 ## CLI Coding Tools
 
-Command-line tools for AI-assisted coding in your terminal.
+### CLI Tools with Pro-Grade / Free-Tier Access
 
-### CLI Tools with Pro-Grade Models
+#### [Gemini CLI](https://geminicli.com)
 
-#### [Gemini CLI](https://aistudio.google.com/)
-
-**Models:** gemini 3.8 Flash, gemini 3.8 Flash-Lite, Gemini 3 Flash
-- gemini 3.8 Flash is the default high-throughput model (1,500 req/day on AI Studio free tier)
-- gemini 3.8 Flash-Lite provides ultra low-latency CLI completions
-- 1,500 requests/day for gemini 3.8 Flash / Gemini 3 Flash
-- No credit card required for free tier
-- MCP server support, Google Search grounding
+- **Google account (Code Assist Free):** **1,000 model requests/day** (model router selects models)
+- **Unpaid Gemini API key:** **250 requests/day** (Flash only)
+- **Paid Google AI plans:** Pro 1,500/day, Ultra 2,000/day (Workspace tiers differ)
 - **Install:** `npm install -g @google/gemini-cli`
 
-**[Rate Limits](https://ai.google.dev/gemini-api/docs/rate-limits)** | **[Pricing](https://ai.google.dev/gemini-api/docs/pricing)**
+**[Official Quota & Pricing](https://github.com/google-gemini/gemini-cli/blob/main/docs/resources/quota-and-pricing.md)**
 
 ---
 
-#### [Rovo Dev CLI](https://www.atlassian.com/blog/announcements/rovo-dev-command-line-interface)
+#### [Kiro / Amazon Q Developer](https://kiro.dev/pricing)
 
-> [!IMPORTANT]  
-> **Enterprise SaaS Add-on:** Rovo Dev CLI is tied directly to paid Atlassian Cloud (Jira/Confluence) organizations. There is no open, standalone free tier for independent developers without an active paid Atlassian Cloud organization.
+- **AWS rebrand/migration:** **Kiro** is AWS's official successor to Amazon Q Developer CLI/IDE. AWS announced **Q Developer IDE plugin support ends April 30, 2027**.
+- **Kiro Free:** **50 credits/month** with social login or AWS Builder ID.
+- **Kiro Paid:** **$20 / $40 / $100 / $200 per month** (Pro / Pro+ / Pro Max / Power). First Pro upgrade may be eligible for remainder of month free + 500 trial credits (12 months; terms/region apply).
+- Legacy Amazon Q (50 agentic requests/mo) remains during transition; do not confuse Q request counts with Kiro credits.
 
-**Models:** Claude Sonnet 5.5, GPT-6.1 Sol, GPT-6 Astra (Ultra)
-- Requires active paid Atlassian Cloud organization (Jira/Confluence)
-- Organization quota: 5M tokens/day allocation for active subscriptions
-- Token limits reset at midnight UTC
-- Deep Jira & Confluence issue/doc integration and native MCP server support
-- **Pro ($19.99/user/mo):** 100 tasks/day, 5x higher limits
-- **Ultra:** 300 tasks/day, 20x higher limits, priority access to latest models (**GPT-6 Astra**)
-
-**[Documentation](https://support.atlassian.com/rovo/docs/use-rovo-dev-cli/)** | **[Token Limits](https://support.atlassian.com/rovo/docs/rovo-dev-cli-limits/)**
+**[Upgrade to Kiro](https://docs.aws.amazon.com/en_en/amazonq/latest/qdeveloper-ug/upgrade-to-kiro.html)** | **[Q IDE End of Support](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html)** | **[Kiro Pricing](https://kiro.dev/pricing)**
 
 ---
 
-#### [Warp](https://www.warp.dev/)
+#### [GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)
 
-**Models:** GPT-6.1 Sol, Claude Sonnet 5.5, gemini 3.8 Flash
-- 150 AI credits/month (first 2 months), then 75 AI credits/month
-- No credit card required for basic signup
-- AI-powered terminal with code generation
-- **Build ($20/mo):** 1,500 AI credits/month
-- Bring Your Own API Key (BYOK) option available
+- **Copilot Free & Student:** Free retains **2,000 completions/month** plus a **GitHub AI Credits** allowance and **automatic model selection only** (student excludes third-party agents). Verified teachers/maintainers qualify separately.
+- **Paid Plans (monthly AI Credits — base + flex = total):**
+  - **Pro:** $10/mo — **1,500 total credits** (1,000 base + flex)
+  - **Pro+:** $39/mo — **7,000 total credits** (3,900 base + flex)
+  - **Max:** $100/mo — **20,000 total credits** (10,000 base + flex)
+  - **Business:** $19/user/mo — 1,900 base credits
+  - **Enterprise:** $39/user/mo — 3,900 base credits
+- Access beyond allowance is metered. Summer promo claims ($15/$70/$200) are obsolete.
 
-**[Pricing](https://www.warp.dev/pricing)**
+**[Plans](https://docs.github.com/en/copilot/get-started/plans)** | **[Student Pack](https://education.github.com/pack)**
 
 ---
 
 #### [OpenCode](https://opencode.ai/)
 
-> **167k+ GitHub stars** • 850+ contributors • 6.5M monthly users • **Apache 2.0**
+- **CLI:** Open source / BYOK (check the [GitHub repo](https://github.com/anomalyco/opencode) for current license and features).
+- **OpenCode Console free models:** Separate rotating `-free` catalog (see [OpenCode Console](#opencode-console-formerly-zen)).
+- **OpenCode Go Subscriptions:** **Go $10/mo**, **Go Plus $40/mo**, **Go Teams $20/member/mo** (term discounts; model-specific monthly allowances rather than fixed $12/5h, $30/wk, $60/mo across all models).
+- **Install:** `curl -fsSL https://opencode.ai/install | bash` • `brew install opencode` • `npm install -g opencode-ai`
 
-**Models:** 75+ providers via BYOK — Anthropic, OpenAI, Google, Groq, AWS Bedrock, Azure, OpenRouter, local Ollama
-- **MIT/Apache 2.0 licensed** — fork, customize, self-host
-- **Five agent modes (Tab-switchable):** Build (full tools), Plan (read-only), Debug, Review, Docs
-- **LSP-driven self-correction** — auto-spawns Language Server Protocol servers and feeds compiler diagnostics back to the model
-- **Multi-agent support:** up to 10 parallel agents per workspace
-- **Local inference via Ollama:** $0 — no data leaves your machine
-
-**OpenCode Go (recommended for getting started):** Subscription bundle of curated open-weight models
-- **$5 first month**, then **$10/mo** (beta)
-- **Models included:** GLM-5.1, Kimi K2.5, MiniMax M2.5, DeepSeek V4 Pro/Flash, Qwen3.7 Max, MiMo-V2.5-Pro
-- **Usage limits:** $12/5h, $30/week, $60/month
-- "Use balance" option falls back to your Zen credits when limits are hit
-
-**OpenCode Zen:** Pay-per-request credits (PAYG from $20)
-
-**Install:** `curl -fsSL https://opencode.ai/install | bash` • `brew install opencode` • `npm install -g opencode-ai`
-
-**[GitHub](https://github.com/anomalyco/opencode)** | **[OpenCode Go Docs](https://opencode.ai/docs/go/)**
+**[Go Docs](https://opencode.ai/docs/console/go/)** | **[Console Models](https://opencode.ai/docs/console/models/)** | **[GitHub](https://github.com/anomalyco/opencode)**
 
 ---
 
-#### [GitHub Copilot](https://github.com/features/copilot/plans)
+#### [Warp](https://www.warp.dev/pricing)
 
-**Models:** Claude Sonnet 5.5, GPT-6.1 Sol, Gemini Flash, Grok Code Fast 1 (Free tier); **Claude Opus 5.5** & **GPT-6 Astra** available in Pro/Pro+/Max/Business/Enterprise only
-- **MAJOR: Usage-based billing effective Jun 1, 2026** — premium request units (PRUs) replaced by **GitHub AI Credits** (token-based)
-- 50 agent mode or chat requests + 2,000 completions/month (Free tier)
-- Agent Mode with autonomous multi-step coding
-- No credit card required for Free
-- Free Copilot Pro for students/educators (GitHub Student Pack)
-- Code completions and Next Edit suggestions remain included on all plans and do not consume AI Credits
-- **Pro ($10/mo):** $15 monthly AI Credits + unlimited completions + cloud agent
-- **Pro+ ($39/mo):** $70 monthly AI Credits + 1,500 premium req equivalent + Opus 5.5 & GPT-6 Astra access
-- **Max ($100/mo) — NEW Jun 2026:** $200 monthly AI Credits + Priority access to new models + 2.9x Pro+ usage
-- **Business ($19/user/mo):** 1,900 monthly AI Credits ($19) + unlimited completions (summer promo ended Sep 1, 2026)
-- **Enterprise ($39/user/mo):** 3,900 monthly AI Credits ($39) + unlimited completions
+- **Free ($0):** **No included monthly agent-usage credit**; supports BYOK (eligible small orgs), PAYG, supported subscriptions, and up to 30 cloud conversations.
+- **Paid Plans:** **Build $20/mo** (includes $20 usage at API rates), **Max $200/mo** ($200 usage), **Business $50/user/mo**. Factories pricing separate.
 
-**[Plans Details](https://docs.github.com/en/copilot/get-started/plans-for-github-copilot)** | **[Usage-Based Billing Announcement (Apr 27, 2026)](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)**
+**[Pricing](https://www.warp.dev/pricing)** | **[Pricing FAQs](https://docs.warp.dev/support-and-community/plans-and-billing/pricing-faqs/)**
 
 ---
 
-#### [Jules](https://jules.google/)
+#### [Jules](https://jules.google/docs/usage-limits)
 
-**Model:** gemini 3.8 Flash / Gemini 3 Pro (upgraded from 2.5 Pro)
-- 15 tasks/day free tier
-- 3 concurrent tasks
-- Rolling 24-hour window reset
-- **Pro ($19.99/mo):** 100 tasks/day, 5x higher limits
-- **Ultra (via Google AI Ultra):** 300 tasks/day, 20x higher limits, 60 concurrent tasks, priority access to latest models
-
-**[Usage Limits](https://jules.google/docs/usage-limits/)** | **[Documentation](https://jules.google/docs/)**
+- Published table: **15 / 100 / 300 tasks per rolling 24h** and **3 / 15 / 60 concurrent** across Free / Pro / Ultra (via Google AI subscriptions for individual Gmail accounts).
+- Base model listed: **Gemini 2.5 Pro**; higher paid tiers start with **Gemini 3 Pro**.
 
 ---
 
-#### [Amazon Q Developer](https://aws.amazon.com/q/developer/)
+#### [Rovo Dev CLI](https://www.atlassian.com/software/rovo-dev/pricing)
 
-Amazon's generative AI-powered assistant for software development (evolved from Amazon CodeWhisperer).
+> [!IMPORTANT]
+> **Not standalone free:** Rovo Dev Free (350 credits/user/month/site) requires a **paid Jira site**. Rovo Dev CLI docs require **Standard ($20/user/month, 2,000 credits; $0.01/extra credit if enabled; 30-day upgrade trial)**. Legacy 5M tokens/day claims are obsolete.
 
-**Models:** Claude 3.5 Sonnet & AWS Bedrock foundation models
-- **Free Tier:** 50 chat interactions and code transformations per month with an AWS Builder ID (no credit card required)
-- Code completion, explanation, refactoring, and test generation in the IDE
-- Supported IDEs: VS Code, JetBrains IDEs, Visual Studio, and AWS Cloud9
-- Terminal integration via AWS CLI and macOS terminal
-- **Pro Tier ($19/user/mo):** Higher usage quotas, enterprise user management, and custom code reference tracking
-
-**[Pricing](https://aws.amazon.com/q/developer/pricing/)** | **[Documentation](https://docs.aws.amazon.com/amazonq/latest/aws-builder-use-ug/what-is.html)**
+**[Billing Docs](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard)** | **[CLI Docs](https://support.atlassian.com/rovo/docs/use-rovo-dev-cli/)**
 
 ---
 
-#### [Xiaomi MiMo Token Plan](https://platform.xiaomimimo.com/)
+#### [Xiaomi MiMo Token Plan](https://mimo.mi.com/docs/en-US/price/token-plan)
 
-> Xiaomi's subscription plan for AI coding scenarios — bundled access to MiMo flagship models
-> Compatible with **OpenCode, OpenClaw, Claude Code, and other mainstream toolchains**
+> **MiMo V2.5 and V2.5-Pro were retired Oct 21, 2026.** Current plans use **MiMo V2.6 Pro / Flash** and **Pro-UltraSpeed** for eligible tiers.
 
-**Models:** MiMo-V2.5-Pro, MiMo-V2.5, MiMo-V2.5-TTS, MiMo-V2-Omni
-- **No context-length multiplier** — same rate for 10K or 500K context (big deal for agentic workflows)
-- **1:2 credit ratio** for Pro vs Omni models (consumed in parallel, not independently)
-- **Night discount:** 0.8x consumption (00:00–08:00 Beijing Time)
+| Tier | Price (USD/mo) | Monthly Weighted Credits |
+|------|----------------|--------------------------|
+| **Lite** | $6 | 4.1B credits |
+| **Standard** | $16 | 11B credits |
+| **Pro** | $50 | 38B credits |
+| **Max** | $100 | 82B credits |
 
-**Monthly Pricing:**
+- **Credits are weighted** (e.g., cache-miss input `10M × 300 = 3B credits`) — not raw tokens or fixed task counts.
+- **TTS:** limited-time free. **ASR:** metered.
+- **Direct API** pricing is separate (retired $1/$3 flat schedule removed).
 
-| Tier | Price (USD) | Price (CNY) | Monthly Credits | ~Tasks/mo |
-|------|-------------|-------------|-----------------|-----------|
-| **Lite** | **$6/mo** | ¥39/mo | 60M | ~120 medium-complexity |
-| **Standard** | **$16/mo** | ¥99/mo | 200M | ~400 |
-| **Pro** | **$50/mo** | ¥329/mo | 700M | ~1,400 |
-| **Max** | **$100/mo** | ¥659/mo | 3B Credits | ~6,000 tasks (corrected from 82B typo; 2.5B–3.5B range) |
-
-**API Pricing (permanent schedule announced May 27, 2026):**
-
-| Model | Input (per 1M) | Output (per 1M) | Cache Hit (per 1M) |
-|-------|----------------|-----------------|---------------------|
-| **MiMo V2.5 Pro** | $1.00 | $3.00 | $0.20 |
-| **MiMo V2.5 Standard** | $0.20 | $0.60 | $0.002 |
+**[Token Plan Docs](https://mimo.mi.com/docs/en-US/price/token-plan)** | **[Models](https://mimo.mi.com/models/en-US)**
 
 ---
 
-#### [Claude Code](https://www.anthropic.com/claude-code)
+#### [Claude Code](https://claude.com/pricing)
 
-**Models:** Claude Sonnet 5.5 (default high-velocity coding), Claude Opus 5.5 (architectural refactoring), Claude Haiku 5.5
-- Free tier available with limited usage
-- **Pro ($20/mo):** Sonnet 5.5 access with extended usage + Opus 5.5 access
-- **Max 5x ($100/mo):** ~225 messages/5 hours
-- **Max 20x ($200/mo):** ~900 messages/5 hours
-- Extended thinking modes: "think" (~4K tokens), "megathink" (~10K), "ultrathink" (~32K)
+- Included in paid **Pro ($20/mo, $200/yr)**, **Max**, and **Ultra** plans (shared rolling/weekly caps across Claude chat, Code, and Duet — not universal Claude Free access).
+- Current model family: **Fable 5.2**, **Opus 5.6**, **Sonnet 5.6**, **Haiku 5.5** (model availability varies by plan). Legacy fixed 225/900 msgs per 5h and `think` keyword token budgets are obsolete.
 
-**[Pricing](https://www.anthropic.com/pricing)**
+**[API Pricing](https://platform.claude.com/docs/en/about-claude/pricing)** | **[Subscription Plans](https://claude.com/pricing)**
 
 ---
 
-#### [OpenAI Codex CLI](https://github.com/openai/codex)
+#### [OpenAI Codex CLI](https://chatgpt.com/codex/pricing/)
 
-**Models:** GPT-6.1 Sol, GPT-6 Astra (with up to 8x faster token generation via Codex Ultrafast)
-- Free with ChatGPT Plus ($20/mo): 30–150 messages/5 hours with **GPT-6.1 Sol**
-- ChatGPT Pro ($200/mo): 300–1,500 messages/5 hours with **GPT-6 Astra**
-- Pay-as-you-go API: $2.00/$10 per million tokens (GPT-6.1 Sol input/output)
-- First model with session "compaction" for multi-million token deep sessions
+- Official pricing spans **Free / Go (limited trial)**, **Plus**, **Pro ($100 / $200)**, **Business**, and **Enterprise** with model/task-specific usage and credits.
+- Separate **API pay-as-you-go** billing from ChatGPT subscriptions.
 
-**[GitHub Repo](https://github.com/openai/codex)**
+**[Codex Pricing](https://chatgpt.com/codex/pricing/)** | **[GitHub](https://github.com/openai/codex)**
 
 ---
 
-#### [agent-qa](https://github.com/vostride/agent-qa)
+### BYOK / Open-Source CLI Tools
 
-**Models:** OpenAI- and Anthropic-compatible endpoints, Gemini, and local models
-- Self-hosted QA CLI and dashboard with no agent-qa usage cap
-- No credit card required when paired with local models
-- Bring your own model/provider; provider costs and rate limits apply
-- MCP server and skills for Claude Code and Codex
-- **Install:** `npm install -D agent-qa && npx agent-qa init`
-
-**[Documentation](https://vostride.com/docs/agent-qa)** | **[License](https://github.com/vostride/agent-qa/blob/main/LICENSE.md)** | **Last verified:** 2026-08-16
+- **[Goose](https://github.com/block/goose)** — Free OSS CLI; BYOK or local models (provider costs separate).
+- **[Aider](https://aider.chat/)** — Free OSS CLI; BYOK or local models ([GitHub](https://github.com/Aider-AI/aider)).
+- **[Qwen Code](https://github.com/QwenLM/qwen-code)** — OSS/BYOK/local CLI. Legacy free OAuth ended **Apr 15, 2026**; Qwen account sign-in requires eligible paid Plus/Pro.
+- **[Cline](https://cline.bot)** — Open-source coding agent; BYOK/provider costs separate ([GitHub](https://github.com/cline/cline)).
+- **[Continue](https://www.continue.dev)** — Open-source editor assistant; BYOK/local models ([GitHub](https://github.com/continuedev/continue)).
+- **[OpenClaw](https://github.com/openclaw/openclaw)** — Local agent software; provider usage separate.
+- **[ForgeCode](https://forgecode.dev/pricing/)** — BYOK or metered gateway / prepaid credits (no 10K free tokens/day).
+- **[agent-qa](https://github.com/vostride/agent-qa)** — Self-hosted QA CLI and dashboard with no agent-qa usage cap; bring your own model/provider (OpenAI-/Anthropic-compatible, Gemini, local). MCP server & skills for Claude Code and Codex. Install: `npm install -D agent-qa && npx agent-qa init` ([Docs](https://vostride.com/docs/agent-qa), last verified 2026-08-16).
 
 ---
 
 ## API Providers for AI Coding Tools
 
-These services provide API access to coding-optimized models for tools like Cursor, Continue.dev, Cline, etc.
+Pair these with BYOK tools like Continue, Cline, Aider, OpenCode, or Goose:
 
-### [OpenRouter](https://openrouter.ai/)
-
-- 50 requests/day free tier (1,000/day with $10+ credits)
-- Qwen3-Coder-480B, Qwen3-30B-A3B, Qwen3-235B-A22B, Gemini Flash
-- OpenAI-compatible API
-
-### [Cerebras](https://cloud.cerebras.ai/)
-
-- **1.5M tokens/day** free tier (expanded Feb 2026)
-- 30 req/min, 8,192 token context
-- Models: **Qwen3.6-Plus-480B**, Llama 3.1 70B
-- Ultra-fast: **2,400 t/s** (Qwen3.6)
-- OpenAI-compatible API (works with Cursor, Continue.dev, Cline, RooCode, etc.)
-
-**[Pricing](https://www.cerebras.ai/pricing)**
+- **[OpenRouter](https://openrouter.ai/)**: 50 RPD shared free (1,000 RPD after $10 deposit); 14 live `:free` IDs as of Dec 24, 2026. BYOK free of gateway fees up to $25K/mo list-price inference, then 5%.
+- **[Groq](https://console.groq.com/docs/rate-limits)**: 10 RPM / 100 RPD free for `openai/gpt-oss-120b`, `openai/gpt-oss-20b`, and `qwen/qwen3.8-27b` (8K TPM / 200K TPD).
+- **[Cerebras](https://www.cerebras.ai/pricing)**: $5/30-day one-time trial credit (no permanent free tier).
+- **[OpenCode Console](https://opencode.ai/docs/console/models/)**: 9 rotating `-free` IDs (**free-tier chat requires OpenCode itself** — do not treat as free APIs for Aider, Cline, or other external clients).
 
 ---
 
@@ -935,132 +777,64 @@ These services provide API access to coding-optimized models for tools like Curs
 
 ### AI-Powered IDEs - Paid Plans
 
-| IDE | Entry Tier | Credits/Requests | Key Features |
-|-----|------------|------------------|--------------|
-| [Cursor](https://cursor.com/) | Pro ($20/mo) | $20/mo credit pool | Unlimited completions, Auto mode |
-| [Trae](https://trae.ai/) | Lite ($3/mo) / Pro ($10/mo) | $5 / $20 basic usage + bonus | SOLO mode, 5-tier token system |
-| [Windsurf](https://windsurf.com/) | Pro ($20/mo) | Standard quota (daily/weekly) | Multi-provider, Claude Sonnet 5.5 / Opus 5.5, Max $200 tier |
-| [Qoder](https://qoder.com/) | Pro ($30/mo) | 2,000 credits | Quest Mode, Experts Mode |
-| [Codeium](https://codeium.com/) | Pro ($10/mo) | Unlimited | Claude Sonnet 5.5, GPT-6 access |
+| IDE | Entry Paid Tier | Included Allowance | Notes |
+|-----|-----------------|--------------------|-------|
+| [Grok Build (Cursor)](https://grok.com/pricing) | Plus $8/mo / Premium $30/mo | Combined Grok/X plan | Super $100, Ultra $200, Teams $30+/user; 3rd-party billed separately |
+| [Trae](https://trae.ai/pricing) | Lite $3/mo / Pro $10/mo | Token-based plans | Pro+ $30, Ultra $100; 14-day Pro trial |
+| [Devin Desktop (Windsurf)](https://devin.ai/pricing) | Pro $20/mo | Plan quota | Codeium folded into Devin plugin lineage |
+| [Qoder](https://docs.qoder.com/account/pricing) | Lite $10/mo (1K credits) | Pro $20 (2K) / Pro+ $60 (6K) | Ultra $200 (20K); packs $20/1.5K |
 
 ### CLI Tools - Paid Plans
 
-| Tool | Entry Tier | Credits/Requests | Key Features |
-|------|------------|------------------|--------------|
-| [Claude Code](https://www.anthropic.com/claude-code) | Pro ($20/mo) | ~225 messages/5h | Sonnet 5.5 + Opus 5.5 |
-| [Warp](https://warp.dev/) | Build ($20/mo) | 1,500 credits/month | BYOK available |
-| [GitHub Copilot](https://github.com/features/copilot) | Pro ($10/mo) | $15 monthly AI Credits | Usage-based token billing since Jun 1, 2026 |
-| [OpenCode](https://opencode.ai/) | Go ($10/mo) | $12/5h, $30/wk, $60/mo | Apache 2.0, 75+ providers, BYOK |
-| [Amazon Q Developer](https://aws.amazon.com/q/developer/) | Pro ($19/mo) | Enterprise limits & admin | Bedrock models, IDE & AWS CLI |
-| [Xiaomi MiMo](https://platform.xiaomimimo.com/) | Lite ($6/mo) | 60M credits | OpenCode/Claude Code compatible |
+| Tool | Entry Paid Tier | Included Allowance | Key Features |
+|------|-----------------|--------------------|--------------|
+| [Claude Code](https://claude.com/pricing) | Pro $20/mo ($200/yr) | Shared rolling/weekly caps | Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Haiku 5.5 |
+| [Warp](https://www.warp.dev/pricing) | Build $20/mo | $20 usage at API rates | Max $200, Business $50/user; BYOK |
+| [GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans) | Pro $10/mo | 1,500 total AI Credits (1,000 base) | Pro+ $39 (7K total), Max $100 (20K total), Biz $19, Ent $39 |
+| [OpenCode Go](https://opencode.ai/docs/console/go/) | Go $10/mo | Model-specific monthly allowance | Go Plus $40/mo, Go Teams $20/member/mo |
+| [Kiro (AWS)](https://kiro.dev/pricing) | Pro $20/mo | Tiered credits | $20 / $40 / $100 / $200 tiers; Free 50 credits/mo |
+| [Xiaomi MiMo](https://mimo.mi.com/docs/en-US/price/token-plan) | Lite $6/mo | 4.1B weighted credits | Std $16 (11B), Pro $50 (38B), Max $100 (82B) |
+| [Rovo Dev CLI](https://www.atlassian.com/software/rovo-dev/pricing) | Standard $20/user/mo | 2,000 credits | $0.01/extra credit; Jira site required for Free extra |
 
 ---
 
 ## Local Models
 
-Running open-weight frontier models locally provides unlimited coding assistance without API costs.
+Running open-weight models locally requires **your own GPU/RAM and electricity**, not zero cost — verify each model card for exact quantization, hardware, and license terms:
 
-**Notable Local Models (2026):**
-- Qwen3.6-Plus-480B (71.2% SWE, ~150GB VRAM)
-- **Gemma 4** [verify] (Google, Apache 2.0, fully open-source flagship)
-- **GLM-5.1 / GLM-5V-Turbo** [verify] (Zhipu MoE-based SOTA coders)
-- Devstral 2 (24B, Apache 2.0, agent-optimized)
-- DeepSeek Coder V4 (lite version ~18GB)
+- **[Gemma 4](https://huggingface.co/google/gemma-4-31B)** (Google, **Apache 2.0**): Official variants are **`E2B`**, **`E4B`**, **`12B`**, **`26B-A4B`**, and **`31B`** (up to 256K context depending on model; audio supported on certain sizes).
+- **[Qwen3.8-27B](https://www.alibabacloud.com/help/en/model-studio/qwen3-8-27b)** (Alibaba): Native vision-language, 1M context. *(Removed unverified "Qwen3.6-Plus-480B local ~150GB VRAM" estimate.)*
+- **[DeepSeek open weights](https://huggingface.co/deepseek-ai)**: Check official model cards and licenses for actual downloadable weights *(removed fictitious "DeepSeek Coder V4 Lite ~18GB" claim)*.
+- **[Meta Llama](https://huggingface.co/meta-llama)**: Community license (attribution + MAU restrictions; not OSI open source). Do not conflate newer **Muse** models with Llama licenses.
+- **[Devstral 2](https://huggingface.co/mistralai)** & **[Nemotron 3.5 Super VL](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16)**: Check individual model cards (e.g., Nemotron 3.5 Super VL uses **OpenMDW-1.1**).
 
 ---
 
 ## free-coding-models CLI
 
-Find the fastest free coding model in seconds. Ping 271 models across 25 providers in real-time.
+Benchmark free coding endpoints in real time. Upstream README currently reports **188–189 models across 21–22 providers** (check [GitHub](https://github.com/vava-nessa/free-coding-models) / [npm](https://www.npmjs.com/package/free-coding-models) for live count — stale 271/25 removed).
 
 ```bash
 npm install -g free-coding-models
 free-coding-models
 ```
 
-### Features
-
-- **Parallel pings** — all 271 models tested simultaneously
-- **Stability Score (0-100)** — composite score from p95 latency, jitter, spike rate, uptime
-- **Smart ranking** — top 3 highlighted 🥇🥈🥉
-- **Favorites** — star models with `F`, persisted across sessions
-- **Tool Integration** — auto-configure OpenCode, Goose, Aider, Continue, Cline, etc.
-- **OpenCode Zen Models** — Curated free models (MiniMax M2.5 Free, MiMo V2, etc.)
-
-### Quick Usage
-
-```bash
-# Most reliable model right now
-free-coding-models --reliable
-
-# Configure Goose with S-tier model
-free-coding-models --goose --tier S
-
-# NVIDIA top models only
-free-coding-models --origin nvidia --tier S
-
-# JSON output for scripting
-free-coding-models --tier S --json | jq -r '.[0].modelId'
-```
-
-### Tool Launcher Flags
-
-| Flag | Launches |
-|------|----------|
-| `--opencode` | 📦 OpenCode CLI |
-| `--openclaw` | 🦞 OpenClaw |
-| `--goose` | 🪿 Goose |
-| `--aider` | 🛠 Aider |
-| `--qwen` | 🐉 Qwen Code |
-| `--continue` | ▶️ Continue CLI |
-| `--cline` | 🧠 Cline |
-| `--gemini` | ♊ Gemini CLI |
-| `--rovo` | 🦘 Rovo Dev CLI |
-| And 8 more... |
-
-### Tier Scale
-
-| Tier | SWE-bench | Best For |
-|------|-----------|----------|
-| **S+** | ≥75% | **Claude Opus 5.5, GPT-6 Astra, GPT-6.1 Sol, Claude Sonnet 5.5** |
-| **S** | 65-75% | **Qwen3.6-Plus (71.2%), gemini 3.8 Flash, DeepSeek-V4-Flash** |
-| **A+/A** | 40–60% | Solid alternatives |
-| **A-/B+** | 30–40% | Smaller tasks |
-| **B/C** | < 30% | Code completion |
-
-### License Summary
-
-All 271 models allow **commercial use of generated output**. You own what the models generate.
-
-| License | Models | Commercial |
-|---------|--------|:----------:|
-| Apache 2.0 | Qwen3/Qwen2.5 Coder, GPT-OSS 120B/20B, Devstral Small 2, Gemma 4, MiMo V2 Flash | ✅ Unrestricted |
-| MIT | GLM 4.5/4.6/4.7/5, MiniMax M2.1, Devstral 2 | ✅ Unrestricted |
-| Llama Community License | Llama 3.3 70B, Llama 4 Scout/Maverick | ✅ Attribution required. >700M MAU → separate Meta license |
-| DeepSeek License | DeepSeek V3/V3.1/V3.2, R1 | ✅ Use restrictions on model (no military, no harm) — output is yours |
-| NVIDIA Nemotron License | Nemotron Super/Ultra/Nano | ✅ Updated Mar 2026, now near-Apache 2.0 permissive |
-| MiniMax Model License | MiniMax M2, M2.5 | ✅ Royalty-free, non-exclusive. Prohibited uses policy applies to model |
-| Proprietary (API) | Claude (Rovo), Gemini (CLI), Perplexity Sonar, Mistral Large, Codestral | ✅ You own outputs per provider ToS |
-| OpenCode Zen | MiMo V2 Pro/Flash/Omni Free, MiniMax M2.5 Free, Nemotron 3 Super Free | ✅ Per OpenCode Zen ToS |
-
-**Key Points:**
-1. **Generated code is yours** — no model claims ownership of your output
-2. **Apache 2.0 / MIT models** (Qwen, GLM, GPT-OSS, MiMo, Devstral Small) are the most permissive — no strings attached
-3. **Llama** requires "Built with Llama" attribution; >700M MAU needs a Meta license
-4. **DeepSeek / MiniMax** have use-restriction policies (no military use) that govern the model, not your generated code
-5. **API-served models** (Claude, Gemini, Perplexity) grant full output ownership under their terms of service
-
-> ⚠️ **Disclaimer:** This is a summary, not legal advice. License terms can change. Always verify the current license on the model's official page before making legal decisions.
+- Always verify individual model licenses and provider ToS directly on the official model card — **do not assume all listed models allow unrestricted commercial use**.
+- Verify current launcher flags (`--opencode`, `--openclaw`, `--goose`, `--aider`, `--qwen`, `--continue`, `--cline`, `--gemini`, `--rovo`, etc.) against upstream docs.
+- **License Summary (general guide, not legal advice):**
+  - **Apache 2.0 / MIT** (e.g., Gemma 4, GPT-OSS, selected Qwen/GLM/Devstral weights): generally permissive; verify each exact model card.
+  - **Llama Community License**: Attribution required; >700M MAU requires a separate Meta license.
+  - **OpenMDW-1.1** (e.g., Nemotron 3.5 Super VL) & **DeepSeek / MiniMax licenses**: Model-specific use restrictions apply — check exact repository license.
+  - **Hosted APIs** (Claude, OpenAI, Gemini, OpenCode Console, Cohere Trial): Governed by provider ToS (e.g., Cohere Trial is **non-commercial only**).
 
 ---
 
 ## Comparison Notes
 
-- **Goal**: Compare AI coding tools by their access to pro-grade models and free tier limits.
-- **What qualifies a model as "pro-grade"?** Models must achieve ≥60% on SWE-bench Verified / Pro or leading agentic benchmarks (Terminal-Bench 4.0, DeepSWE v1.1), demonstrating real-world software engineering capability. Current qualifying October 2026 models: Claude Opus 5.5 (Flagship Enterprise reasoning, multi-hour sandboxing & prompt-injection defense), GPT-6 Astra (Autonomous Agentic Flagship / Computer Operator), GPT-6.1 Sol (matches Astra on DeepSWE v1.1, leads OSWorld 2.0 & Terminal-Bench Science), Claude Sonnet 5.5 (70.6% Terminal-Bench 4.0, 55.5% CursorBench 4.0, 30% fewer tokens/task), Gemini 4 Argon (Frontier Long-Horizon with 1M output tokens), gemini 3.8 Flash (84.2% CharXiv), and Qwen3.6-Plus (71.2%).
-- **`[verify]` tag**: Indicates information needs verification from official sources. Pricing, limits, and model availability change frequently.
-- **Different limit types**: Tools use various quota systems - requests, tokens, credits, chats - making direct comparison challenging. Check documentation for specifics.
-- **Real-world usage**: Actual consumption varies dramatically based on coding style, task complexity, and tool implementation.
+- **Taxonomy matters:** This directory distinguishes **recurring free**, **one-time trial**, **BYOK / local**, **paid / conditional**, **discontinued**, and **`[unverified]`** entries.
+- **Benchmarks removed where unverified:** Cross-benchmark claims without exact eval date, scaffold, version, and official source have been removed rather than repeated.
+- **`[verify]` / `[unverified]` tags:** Indicate claims withheld pending primary official evidence.
+- **Different limit types:** Quotas vary across requests, tokens, weighted credits, neurons, and audio-seconds — always check the linked official docs before production use.
 
 ---
 
@@ -1068,9 +842,9 @@ All 271 models allow **commercial use of generated output**. You own what the mo
 
 | Program | What You Get | Requirements |
 |---------|--------------|--------------|
-| [GitHub Student Pack](https://education.github.com/pack) | Free Copilot Pro for students | Verify with .edu email |
-| [GitHub Copilot Free](https://code.visualstudio.com/blogs/2024/12/18/free-github-copilot) | 50 chat + 2,000 completions/month | VS Code users |
-| [Copilot Pro for Teachers/Maintainers](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-free-access-to-copilot-pro) | Free Copilot Pro | Open source maintainers & educators |
+| [GitHub Student Pack](https://education.github.com/pack) | **Copilot Student** (AI Credits allowance + auto model selection; excludes 3rd-party agents) | Verified student status |
+| [GitHub Copilot Free](https://docs.github.com/en/copilot/get-started/plans) | 2,000 completions/mo + AI Credits allowance (auto model selection) | GitHub account |
+| [Copilot Pro for Teachers / Maintainers](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-free-access-to-copilot-pro) | Free Copilot Pro (separate eligibility) | Verified educators & OSS maintainers |
 
 ---
 
@@ -1078,705 +852,434 @@ All 271 models allow **commercial use of generated output**. You own what the mo
 
 ### Agentic Workflow Platforms
 
-Visual orchestration tools for building autonomous AI agents without coding.
+| Platform | Free Tier / License | Best For | Notes |
+|----------|---------------------|----------|-------|
+| [Make](https://www.make.com/pricing) | Credit-based free plan (check current allowance) | Visual builders | Accounting unit is **credits** (not operations); AI steps can cost more |
+| [n8n](https://n8n.io/pricing/) | Self-hosted Community edition | Technical teams | **Sustainable Use License** (source-available, not OSI OSS); cloud paid |
+| [Gumloop](https://www.gumloop.com/pricing) | **5,000 credits/month** (1 seat, 2 concurrent, 1 active trigger) | No-code agents | Pro starts $37/mo (20K+ credits, 5 concurrent) |
+| [Activepieces](https://www.activepieces.com/pricing) | **1,000 credits/month** (hosted) | Automation | Credits (not tasks); runs stop until refresh; check self-hosted license |
 
-| Platform | Free Tier | Best For | Key Features |
-|----------|-----------|----------|--------------|
-| [Make](https://make.com) (Integromat) | 1,000 ops/month | Visual builders | Drag-and-drop AI Agents, 3,000+ app integrations |
-| [n8n](https://n8n.io) | Unlimited (self-hosted) | Technical teams | Self-hosted RAG systems, private data automation |
-| [Gumloop](https://gumloop.com) | 2,000 credits/month | No-code agents | Natural-language builder, "Gummie" troubleshooting agent |
-| [Relay.app](https://relay.app) | Generous free plan | Beginners | Simple agentic workflows |
-| [Activepieces](https://activepieces.com) | 1,000 tasks/month | Open-source | Flat pricing, self-hostable |
-| [Podium](https://podium.com) | Entry-level tiers | Sales/communication | 24/7 lead response AI agents |
+> **Removed:** **Relay.app** (shut down September 2026; accounts/workflows deleted). **Podium** (paid/trial sales product — no recurring free tier).
 
 ---
 
 ### Data Visualization & Analysis
 
-AI-powered tools for conversational data analysis and narrative visualization.
-
 | Tool | Function | Free Tier Detail | Key Feature |
 |------|----------|------------------|-------------|
-| [Julius](https://julius.ai) | Chat-with-data | Upload spreadsheets, generate instant visualizations |
-| [Anomaly AI](https://findanomaly.ai) | AI Dashboards | Generate interactive dashboards from natural language |
-| [Flourish](https://flourish.studio) | Data Storytelling | No-code interactive maps, "scrollytelling" features |
-| [Datawrapper](https://datawrapper.de) | Publishing | Publish-ready charts in seconds, journalism-focused |
-| [Looker Studio](https://lookerstudio.google.com) | Marketing Data | Seamless Google Analytics/Ads integration |
-| [Power BI Desktop](https://powerbi.microsoft.com) | Microsoft reports | Copilot recommendations, local report building |
+| [Julius AI](https://julius.ai/pricing) | Chat-with-data | Free tier (credit-based; check current limits) | Spreadsheet uploads & charts |
+| [Anomaly AI](https://www.findanomaly.ai/pricing) | AI Dashboards | Renewable free allowance (quantity varies) | Interactive dashboards from natural language |
+| [Flourish](https://flourish.studio/pricing/) | Data Storytelling | Free public projects (paid private/Canva options) | Interactive maps & scrollytelling |
+| [Datawrapper](https://www.datawrapper.de/pricing) | Publishing | Free chart/map publishing tier | Journalism-focused charts (non-LLM) |
+| [Looker Studio](https://lookerstudio.google.com) | BI / Marketing Data | Free standard report creation (Pro/connectors separate) | Google Analytics/Ads integration |
+| [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop) | Desktop Reports | Free desktop app (Pro sharing & Copilot require paid licenses) | Local report building |
 | [AI for Database](https://aifordatabase.com) | Natural language DB queries | Freemium - free tier available | Connect any DB (PostgreSQL, MySQL, MongoDB) and query in plain English — no SQL needed, with self-refreshing dashboards and workflow automation |
 
 ---
 
 ### Creative & Multimedia Tools
 
-Professional-grade content creation with generous free tiers.
+| Tool | Output | Free Tier / Status (Dec 2026) | Notes / Commercial Rights |
+|------|--------|-------------------------------|---------------------------|
+| [Veo 3.1](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate) | Video | Consumer previews separate; API paid | 4/6/8s clips (ref image 8s only) |
+| [GPT Image 2.6](https://developers.openai.com/api/docs/pricing) | Image | ChatGPT app has limited image creation on all plans | **Replaces removed DALL·E 3.** Paid API: Sunburst/Flare ($8 in / $30 out / $2 cache image tokens per 1M) |
+| [Synthesia](https://www.synthesia.io/pricing) | Video Avatars | Basic Free: up to **10 min Studio video/mo** | Syren videos capped at 3 min; API separate |
+| [1 More Shot](https://www.onemoreshot.ai/free-ai-music-video-generator/) | Music Videos | Free demo (repeatable quota unspecified) | Paid: Basic $29 / Ultra $89 / Hyper $269 |
+| [Leonardo.Ai](https://leonardo.ai/pricing) | Images | **150 fast tokens/day** (Auto-only models) | Image count varies; public/non-exclusive free outputs; API separate |
+| [Recraft AI](https://www.recraft.ai/pricing) | Vector / SVG | **3 gens/style/day + 3 uploads/day** | Free images are **public, owned by Recraft, non-commercial** (V4/V4.1) |
+| [Ideogram](https://docs.ideogram.ai/plans-and-billing/available-plans) | Images | **No free generation for new accounts** (browse-only) | Paid: Plus $20 (2,400), Pro $60 (7,500), Max $125 (16,000), Team $30/user. Model **4.6** |
+| [Suno AI](https://suno.com/pricing) | Music | **50 song credits/day** (limited models) | **No commercial-use rights** on free songs |
+| [ElevenLabs](https://elevenlabs.io/pricing) | Voice | **10K credits/month** (not necessarily chars) | **No commercial license** on free; Starter ~$6/mo; v4 current |
+| [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
+| [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 
-| Tool | Output | Free Tier | Key Capability |
-|------|--------|-----------|----------------|
-| [Veo](https://deepmind.google/technologies/veo/) | Video | Basic Free | Cinematic clips with realistic motion and sound |
-| [Sora 3](https://openai.com/sora) (via ChatGPT) | Video | Limited free tier | Deep ChatGPT integration, high-quality video |
-| [DALL-E 3](https://openai.com/index/dall-e-3/) (via ChatGPT) | Image | Limited free tier | High-detail image generation |
-| [Synthesia](https://synthesia.io) | Video Avatars | Free individual plan | "Video Agents" in 120+ languages |
-| [1 More Shot](https://onemoreshot.ai) | Music Videos | Free plan | Advanced lip-sync, frame-by-frame control |
-| [Leonardo.Ai](https://leonardo.ai) | Images | 150 tokens/day (~8–15 images) | Commercial use allowed |
-| [Recraft AI](https://recraft.ai) | Vector/SVG | 30 credits/day | Infinitely scalable icons and logos |
-| [Ideogram](https://ideogram.ai) | Images | 10-20 prompts/day | Perfect text rendering, "Magic Prompt" |
-| [Suno AI](https://suno.ai) | Music | 50 credits/day (~10 tracks) | Complete songs with vocals and instruments |
-| [ElevenLabs](https://elevenlabs.io) | Voice | Basic Free | Realistic voice cloning |
-| [Canva AI](https://canva.com) | Design | Robust free tier | AI design assets, brochures, short videos |
-| [PhotoGenerAI](https://photogenerai.com) | Image | Free credits, no sign-up | AI photo generation & editing in the browser |
+> **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 
 ---
 
 ### Productivity & Research Tools
 
-| Tool | Function | Free Tier Detail | Key Feature |
-|------|----------|------------------|-------------|
-| [Grammarly](https://grammarly.com) | Writing | 100 AI prompts/month | Rewrites and tone detection |
-| [LanguageTool](https://languagetool.org) | Grammar | 10,000 characters/text | 25+ languages, open-source |
-| [Fathom](https://fathom.video) | Meetings | Forever Free | Records/transcribes Zoom/Teams, auto-sync to CRM |
-| [NotebookLM](https://notebooklm.google.com) | Research | Free | Audio Overview podcasts, grounded in your documents |
-| [Humata](https://humata.ai) | PDF Analysis | 60 pages/month | Clickable source citations |
-| [QuillBot](https://quillbot.com) | Rewriting | 125 words/time | Fluency & Standard modes |
-| [DeepL](https://deepl.com) | Translation | Basic Free | Incognito sensitive mode |
+| Tool | Function | Free Tier Detail | Key Notes |
+|------|----------|------------------|-----------|
+| [Grammarly](https://www.grammarly.com/plans) | Writing | 100 AI prompts/mo (standalone Free) | Parent product now **Superhuman suite** (separate pricing) |
+| [LanguageTool](https://languagetool.org/premium) | Grammar | Up to **10,000 chars/text** (Premium: 150K) | Cloud vs OSS core separate |
+| [Fathom](https://www.fathom.ai/pricing) | Meetings | Free individual unlimited recordings/storage | Advanced CRM/LLM/team features paid |
+| [NotebookLM](https://support.google.com/notebooklm/answer/16213268) | Research | Free plan (account/model-specific limits) | Paid Google plans raise source/audio caps |
+| [Humata](https://www.humata.ai/pricing) | PDF Analysis | Up to **60 free pages** (not expressly renewable `/mo`) | Expert $9.99/mo, Team $49/user |
+| [QuillBot](https://quillbot.com/upgrade) | Rewriting | **125 words**, 2 modes, basic grammar | Translator separate |
+| [DeepL](https://www.deepl.com/en/terms-of-use) | Translation | Free general translation & Write | **No confidential/personal data on Free** (may train); use Pro/API for sensitive data |
 
 ---
 
 ### Vertical AI (Specialized Domains)
 
-**Medical AI:**
-| Tool | Pricing | Key Value |
-|------|---------|-----------|
-| [iatroX](https://iatrox.com) | Free | Adaptive Q-Bank, NICE/BNF clinical reference |
+**Medical AI:** *(not a substitute for clinical judgment / diagnosis)*
+
+| Tool | Pricing / Eligibility | Key Value |
+|------|----------------------|-----------|
+| [iatroX](https://www.iatrox.com/pricing) | Limited no-subscription features (1 guided Tutor session up to 10 replies) | Clinical reference & exam prep (region-dependent) |
+| [OpenEvidence](https://www.openevidence.com) | Verified clinicians only (country/profession eligible) | Evidence-grounded clinical search |
 | [DxGPT](https://dxgpt.com) | Free | Diagnostic assistant (500K+ users, 6K doctors) |
-| [OpenEvidence](https://openevidence.com) | Free (US verified) | Evidence-grounded search, ambient note generation |
 
 **Legal AI:**
+
 | Tool | Pricing | Key Value |
 |------|---------|-----------|
-| [DocLegal.Ai](https://doclegal.ai) | $10/month | Clause suggestion, risk detection |
+| [DocLegal.ai](https://doclegal.ai/pricing) | Trial / Starter **$10 for 3 docs** (not flat $10/mo) | Clause suggestion & drafting |
+| [Spellbook](https://spellbook.com/pricing) | Custom quote + free trial (domain: `spellbook.com`) | In-editor contract analysis |
 | [Doculex.ai](https://doculex.ai) | Varies | Case-data-driven drafting from medical records |
-| [Spellbook](https://spellbook.legal) | 7-day trial | In-editor contract analysis |
-| [Harvey AI](https://harvey.ai) | Enterprise | Regulatory matters, high security |
+| [Harvey](https://help.harvey.ai/articles/harvey-faq) | **Enterprise paid** (no free tier) | Avg hundreds of dollars/user/mo |
 
 ---
 
 ### Marketing & SEO Tools
 
-| Tool | Function |
-|------|----------|
-| [Wellows](https://wellows.com) | AI Visibility Score tracking across ChatGPT, Gemini, Perplexity |
-| [Google SGE Labs](https://labs.google.com) | See how AI Overviews interpret target keywords |
-| [NeuronWriter](https://neuronwriter.com) | AI content scoring |
-| [Surfer SEO](https://surferseo.com) | Content optimization |
-| [Jasper](https://jasper.ai) | AI copywriting with brand voice |
-| [Writesonic](https://writesonic.com) | Scalable copywriting |
+| Tool | Status | Function |
+|------|--------|----------|
+| [Google Search AI Overviews / AI Mode](https://support.google.com/websearch/answer/14901683) | Free (region-dependent) | Replaces legacy *Google SGE Labs* name |
+| [Wellows](https://wellows.com) | Active | AI Visibility Score tracking across ChatGPT, Gemini, Perplexity |
+| [NEURONwriter](https://neuronwriter.com/pricing/) | **7-day Gold trial** (no card) | Content scoring — *no permanent free plan* |
+| [Surfer SEO](https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work) | **7-day Pro trial** | Content optimization — *paid* |
+| [Jasper](https://www.jasper.ai/pricing) | **Free trial / paid** | AI copywriting with brand voice |
+| [Writesonic](https://writesonic.com/pricing) | **7-day free trial / paid** | AI search visibility & copywriting |
 
 ---
 
 ### Open Source & Local Tools
 
-| Tool | Function | Description |
-|------|----------|-------------|
-| [Open WebUI](https://openwebui.com) | Local Chat Interface | ChatGPT-like experience running entirely offline with Ollama |
-| [Whisper](https://github.com/openai/whisper) (OpenAI) | Speech-to-Text | Most accurate open-source transcription |
-| [Piper](https://github.com/rhasspy/piper) | Text-to-Speech | High-quality offline audio generation |
-| [ComfyUI](https://comfyui.org) | Image Generation | Node-based interface for Stable Diffusion |
-| [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Local AI Desktop App | Free, open-source (AGPL-3.0) app for macOS, Windows and Linux: offline chat, image generation, Whisper speech-to-text and a local OpenAI-compatible API |
-| [Zed](https://zed.dev) | AI IDE | 50 AI prompts/month, native performance, high speed |
-| [Void IDE](https://voideditor.com/) | Agent-first IDE | Multi-agent frontend/backend/testing | Preview, free tier |
+| Tool | Function | Description / License |
+|------|----------|-----------------------|
+| [Open WebUI](https://docs.openwebui.com/license/) | Local Chat Interface | Self-hosted chat UI; **Open WebUI license has branding/attribution restrictions** (disable external services for offline) |
+| [Whisper](https://github.com/openai/whisper) | Speech-to-Text | Local MIT open-source transcription (hardware-dependent) |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Text-to-Speech | Maintained **GPL-3.0** successor (`rhasspy/piper` archived Oct 6, 2025); voice model licenses vary |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image Generation | OSS local node-based UI (model weights & cloud plans separate) |
+| [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Local AI Desktop App | Free **AGPL-3.0** core (on-device text/image/voice + local OpenAI-compatible API); optional paid private Pro package. *(Sister mobile repo: [OGAM](https://github.com/off-grid-ai/OGAM))* |
+| [Zed](https://zed.dev/pricing) | AI Editor | Personal free editor / BYOK / external agents (no standing 50 hosted prompts/mo; paid hosted includes $5 tokens) |
+| [Void IDE](https://github.com/voideditor/void/blob/main/README.md) | **Archived / Paused** | Development paused; self-hosted reference only |
 
 ---
 
 ## ⚡ Realtime & Streaming APIs
 
-Low-latency APIs for voice assistants, live coding copilots, trading tools, and realtime chat.
-
 ### Streaming LLM APIs
 
-| Provider | Latency | Best For | Free Tier |
-|----------|---------|----------|-----------|
-| **Groq Streaming** | ~50-150ms (0.4ms/token) | Live coding, chat | 14.4K req/day |
-| **OpenAI Realtime API** | Low | Voice assistants, agents | **No free tier** (pay-per-use only, trial credits new accounts) |
-| **Gemini Live API** | Low | Multimodal streaming | **Dynamic caps** (varies by prompt complexity) |
-| **Cerebras** | **2,400 tok/sec** (Qwen3.6) | Batch + streaming | 1.5M tokens/day |
-| **Cloudflare Workers AI** | Edge | Global low-latency | 10K neurons/day |
+| Provider | Type | Free Tier / Quota (Dec 2026) |
+|----------|------|------------------------------|
+| **Groq Streaming** | Low-latency LLM | 10 RPM / 100 RPD (8K TPM, 200K TPD) on GPT-OSS 120B/20B & Qwen3.8-27B |
+| **Cerebras** | Fast inference | **$5 trial credit (expires 30 days)** — no permanent free tier |
+| **OpenAI Realtime / Live** | Audio/Video/Text | **Paid PAYG:** GPT-Live 1.2 ($0.05/min audio, $0.07/min A+V, $0.02/min standby); GPT-Realtime 2.1 audio $32/$64 (mini $10/$20) per 1M |
+| **Gemini Live API** | Multimodal streaming | Live 1 & Duplex 1 separate quotas; **Gemini 4 Live** free-tier eligible (paid: $0.75/$4.50 text, $3/$12 audio, $1 image/video per 1M) |
+| **Cloudflare Workers AI** | Edge inference | 10K neurons/day standard free allocation |
 
 ### Speech Streaming APIs
 
-| Provider | Type | Latency | Free Tier |
-|----------|------|---------|-----------|
-| **Deepgram** | STT streaming | ~300ms | $200 credits |
-| **AssemblyAI Streaming** | Realtime STT | ~400ms | 50 hours/month |
-| **Groq Whisper** | STT fast | ~200ms | 2,000 req/day |
-| **ElevenLabs Streaming** | TTS streaming | ~100ms | 10K chars/month |
-| **OpenAI Realtime** | STT + LLM + TTS | ~200ms | Limited |
-
-**Best for:**
-- **Trading bots:** Groq streaming (fastest)
-- **Voice assistants:** OpenAI Realtime API (end-to-end)
-- **Live captions:** AssemblyAI or Deepgram
-- **Realtime chat:** Gemini Live API
+| Provider | Type | Free Tier / Credits |
+|----------|------|---------------------|
+| [**Deepgram**](https://deepgram.com/pricing) | STT / TTS streaming (Nova-3, Flux) | **$200 one-time starter credit**, then PAYG |
+| [**AssemblyAI**](https://www.assemblyai.com/pricing) | Realtime STT (STT-3.7) | **$50 one-time credit trial**, then card/paid (not 50 hrs/mo) |
+| **Groq Whisper** | STT fast | 10 RPM / 100 RPD; **1,800 audio-sec/hr, 7,200/day** |
+| **ElevenLabs Streaming** | TTS streaming | **10K credits/mo** free (non-commercial) |
+| **OpenAI Live Transcribe / Translate** | Realtime STT/Translate | Paid: `gpt-live-transcribe` $0.017/min; `gpt-realtime-translate` $0.034/min |
 
 ---
 
 ## 🎙️ Speech Models
 
-Speech-to-text and text-to-speech models comparison.
-
 ### Speech-to-Text (STT)
 
-| Model | Provider | Accuracy | Speed | Free Tier | Best For |
-|-------|----------|----------|-------|-----------|----------|
-| **Whisper Large v3** | OpenAI/Groq/Local | Excellent | Fast | 2,000 req/day (Groq) | General purpose, local |
-| **Deepgram Nova** | Deepgram | Superior | Very Fast | $200 credits | Production, enterprise |
-| **AssemblyAI** | AssemblyAI | Excellent | Fast | 50 hours/month | Streaming, diarization |
-| **Whisper API** | OpenAI | Excellent | Medium | Pay-per-use | Reliable, consistent |
-| **Google Speech** | Google Cloud | Good | Fast | 60 min/month | Google ecosystem |
-| **Whisper (local)** | OpenAI/Ollama | Excellent | GPU-dependent | Unlimited offline | Privacy, cost control |
+| Model | Provider | Free Tier / Pricing | Best For |
+|-------|----------|---------------------|----------|
+| **Whisper Large v3 / Turbo** | Groq / Local | Groq: 1,800 sec/hr, 7,200 sec/day; Local: MIT unlimited offline | General purpose, offline |
+| **Deepgram Nova-3 / Flux** | Deepgram | $200 one-time starter credit, then per-minute PAYG | Production streaming |
+| **AssemblyAI STT-3.7** | AssemblyAI | $50 one-time credit trial, then PAYG | Streaming & voice agents |
+| **OpenAI Transcribe / Whisper API** | OpenAI | Paid PAYG (`gpt-live-transcribe` $0.017/min) | Hosted API |
+| **Google Cloud STT** | Google Cloud | **v1 only:** up to 60 min/month free (v2/Chirp separate, billing enabled) | Google Cloud apps |
 
 ### Text-to-Speech (TTS)
 
-| Model | Provider | Quality | Speed | Free Tier | Best For |
-|-------|----------|---------|-------|-----------|----------|
-| **ElevenLabs** | ElevenLabs | 🏆 Best | Fast | 10K chars/month | Voice cloning, pro voice |
-| **OpenAI TTS** | OpenAI | Excellent | Fast | Pay-per-use | Reliable, cheap |
-| **Piper** | Local | Good | Very Fast | Unlimited offline | Privacy, self-hosted |
-| **Bark** | Suno/Local | Good | Medium | Free (local) | Expressive, local |
-| **Google TTS** | Google Cloud | Good | Fast | 1M chars/month | Google ecosystem |
-| **WhisperSpeech** | Local | Good | Fast | Unlimited | Whisper-based TTS |
-
-### All-in-One Voice APIs
-
-| API | Input | Output | Latency | Use Case |
-|-----|-------|--------|---------|----------|
-| **OpenAI Realtime** | Audio | Audio | ~200ms | Voice agents |
-| **Deepgram Voice** | Audio | Text/Audio | ~300ms | Voice bots |
-| **AssemblyAI LeMUR** | Audio | LLM response | ~1s | Voice RAG |
+| Model | Provider | Free Tier / Rights | Best For |
+|-------|----------|--------------------|----------|
+| **ElevenLabs (v4)** | ElevenLabs | 10K credits/mo (**non-commercial on free**) | Pro voice, voice cloning |
+| **OpenAI TTS** | OpenAI | Paid PAYG | Hosted API |
+| **Piper (`OHF-Voice/piper1-gpl`)** | Local | Free offline (GPL-3.0; voice licenses vary) | Privacy, self-hosted |
+| **Bark** | Local (`suno-ai/bark`) | Free local (check model card & license) | Expressive local |
+| **WhisperSpeech** | Local (MIT) | Free local (hardware-dependent) | Local TTS |
+| **Google Cloud TTS** | Google Cloud | Voice/model-specific free chars (billing & overage apply; Chirp 3 HD paid) | Google Cloud apps |
 
 ---
 
 ## 🎨 Image Generation Models
 
-Comparison of image generation models and APIs.
+| Model | Provider | Status / Free Tier (Dec 2026) | Notes |
+|-------|----------|-------------------------------|-------|
+| **FLUX 3.1 / FLUX.2 / FLUX.1** | Black Forest Labs | Paid API per image/MP/duration; selected open weights | Licenses vary (Dev vs permissive) — check [bfl.ai/pricing](https://bfl.ai/pricing) |
+| **GPT Image 2.6 (Sunburst/Flare)** | OpenAI | Paid API ($8 in / $30 out / $2 cache image tokens per 1M); limited ChatGPT app free | **Replaces retired DALL·E 3** |
+| **Ideogram 4.6** | Ideogram | **New accounts browse-only** (no free gens) | Plus $20 / Pro $60 / Max $125; 4.6 Dev open weights w/ specific terms |
+| **Recraft V4 / V4.1** | Recraft | 3 gens/style/day + 3 uploads/day | Free outputs **public, owned by Recraft, non-commercial** |
+| **Stable Diffusion XL** | Stability AI | Local downloadable weights (license/commercial terms apply) | Check [platform.stability.ai/pricing](https://platform.stability.ai/pricing) for API |
+| **Midjourney V9** | Midjourney | **Paid only** (no free Discord/web trial) | V9 released Dec 9, 2026 (replacing V8.2) |
+| **Leonardo.Ai** | Leonardo | 150 fast tokens/day (Auto-only) | Public/non-exclusive free outputs; API separate |
+| **Adobe Firefly** | Adobe | Free tier varies by region (e.g., daily gens on India page) | Check [plans](https://www.adobe.com/products/firefly/plans.html) |
+| **Imagen / Gemini Image** | Google | Model/surface-specific paid pricing | Check [Model Garden pricing](https://cloud.google.com/model-garden/pricing) |
+| **DiffusionBee** | Local (Mac) | Free local app | Check model weight license for commercial use |
+| **ComfyUI** | Local OSS | Free local UI | Model weights & cloud plan separate |
 
-| Model | Provider | Quality | Speed | Free Tier | Best For |
-|-------|----------|---------|-------|-----------|----------|
-| **FLUX.2** | Black Forest Labs | 🏆 Excellent | Fast | Local/Replicate | High quality, open |
-| **DALL-E 3** | OpenAI | 🏆 Best | Medium | ChatGPT Plus / Free tier | High-detail illustration |
-| **Ideogram 2.0** | Ideogram | Excellent | Fast | **20 prompts/day** | Text in images |
-| **Recraft V4** | Recraft | Excellent | Fast | **30 credits/day** | Vector/SVG output |
-| **Stable Diffusion XL** | Stability AI | Good | Fast | Local/DreamStudio | Flexibility, local |
-| **Midjourney v6** | Midjourney | 🏆 Excellent | Slow | None (paid only) | Artistic, Discord |
-| **Leonardo.ai** | Leonardo | Very Good | Fast | 150 tokens/day | Commercial use, gaming |
-| **Adobe Firefly** | Adobe | Good | Fast | 25 credits/month | Safe, commercial |
-| **Imagen 3** | Google | Excellent | Medium | Vertex AI trial | Photorealistic |
-| **DiffusionBee** | Local | Good | Fast | Local unlimited | Easy setup, open-source |
-| **ComfyUI** | Local | Good | Fast | Local unlimited | Advanced, node-based |
+### Image Model APIs Status
 
-### Free Image Model APIs
-
-| Provider | Model | Free Tier | Notes |
-|----------|-------|-----------|-------|
-| **Replicate** | FLUX.1-schnell | Free tier | Fast inference |
-| **Pollinations** | Various | Unlimited | No signup |
-| **HuggingFace** | SDXL/FLUX | $0.10 credits | Inference API |
-| **Leonardo** | Phoenix | 150 tokens/day | Commercial OK |
+| Provider | Free Status | Notes |
+|----------|-------------|-------|
+| **Replicate** | Limited try-for-free | Credit-based after (`FLUX-schnell` $3/1,000 images) |
+| **Pollinations** | **Not unlimited free** | API keys + eligible pollen balance required (5 concurrent billable before top-up) |
+| **Hugging Face Inference** | **$0 monthly free credits** | Credit purchase required; PRO/Team get $2/mo compute credit |
+| **Leonardo API** | Separate paid API | Web free tokens do not apply to API |
 
 ---
 
 ## 🎬 Video Generation APIs
 
-Text-to-video and image-to-video generation. Hot area in 2026.
+> **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 and API Sep 24, 2026).
 
-| Model | Provider | Quality | Duration | Free Tier | Best For |
-|-------|----------|---------|----------|-----------|----------|
-| **Veo 3** | Google | 🏆 Excellent | 1080p, **60s clips** | Limited preview | Cinematic, realistic |
-| **Sora 3** | OpenAI | 🏆 Excellent | **120s** | ChatGPT Plus | High quality, physics |
-| **Runway Gen-3** | Runway | Excellent | 10 seconds | 3 free credits | Creative, filmmaking |
-| **Pika 3.0** | Pika | Very Good | 3-5 seconds | Free tier | Lip-sync improved |
-| **Luma Dream Machine** | Luma | Very Good | 5 seconds | 30 generations/mo | Fast, realistic |
-| **Kling** | Kuaishou | Excellent | 2-10 minutes | Limited | Long-form, Chinese |
-| **Hailuo AI** | MiniMax | Good | 6 seconds | Free tier | Character consistency |
-| **Stable Video Diffusion** | Stability | Good | 4 seconds | Local | Open, flexible |
-
-### Video API Pricing (approximate)
-
-| Provider | Cost per video | Generation time |
-|----------|----------------|-----------------|
-| **Runway** | ~$0.20-0.50 | 1-5 min |
-| **Pika** | ~$0.10-0.30 | 30s-2 min |
-| **Luma** | ~$0.30-0.60 | 2-5 min |
-| **Kling** | ~$0.05-0.20 | 1-10 min |
+| Model | Provider | Specs & Free Tier (Dec 2026) | Notes |
+|-------|----------|------------------------------|-------|
+| [**Veo 3.1**](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate) | Google | 4/6/8s clips (ref image 8s only); API paid per second | Lite/Fast variants; preview access differs from API |
+| [**Runway**](https://runway.com/pricing) | Runway | **125 one-time non-expiring credits** (limited models) | Standard/Pro/Max & separate API; also hosts 3rd-party models (Seedance 2.6, Meta Muse Video 2, HappyWan) |
+| [**Pika**](https://pika.art/pricing) | Pika | **$0 plan = 0 monthly credits** (credit packs only) | Starter 600 / Creator 2,600 / Fancy 8,550 credits |
+| [**Luma Dream Machine**](https://lumalabs.ai/dream-machine/pricing) | Luma | Free limited Photon images & **Ray3.14 draft** (720p watermarked, personal only) | Lite $9.99/3,200 (non-commercial), Plus $29.99/10K (commercial) |
+| [**Kling 4.0 / 4.0 Flash**](https://kling.ai/document-api/pricing/base/video) | Kuaishou | API billed per total second (4.5 preview provider-specific) | Model 3.0 up to 15s; consumer & API credits separate |
+| [**Hailuo AI**](https://hailuoai.video/doc/payment-policy.html) | MiniMax | Free downloads **watermarked** | Paid Standard+ watermark-free & commercial |
+| **Stable Video Diffusion** | Stability AI | **API deprecated Jul 24, 2025** | Local weights only (check license & hardware) |
 
 ---
 
 ## 🌐 AI Browser Automation
 
-Tools for AI agents to control browsers - web scraping, form filling, testing.
-
-| Tool | Type | Pricing | Best For |
-|------|------|---------|----------|
-| **Browserbase** | Managed browsers | $5 free tier | Production agents |
-| **Steel.dev** | Browser API | Free tier | AI-native browser control |
-| **Stagehand** | AI browser framework | Open source | Next-gen Playwright |
-| **Playwright** | Browser automation | Free | Reliable, well-documented |
-| **Puppeteer** | Chrome automation | Free | Chrome-specific |
-| **Selenium** | Cross-browser | Free | Legacy support |
-| **Scrapy** | Web scraping | Free | Data extraction |
-
-### AI-Native Browser Tools
-
-| Tool | AI Integration | Use Case |
-|------|----------------|----------|
-| **Stagehand** | Natural language commands | AI agents controlling browsers |
-| **Browserbase** | Session recording for AI | Training agent trajectories |
-| **Steel.dev** | Built for LLM agents | Agent-native browser API |
-
-**Stack Recommendation:**
-- **AI agents:** Stagehand + Browserbase
-- **Web scraping:** Playwright + Scrapy
-- **Testing:** Playwright + AI assertions
+| Tool | Type | Pricing (Dec 2026) | Best For |
+|------|------|--------------------|----------|
+| [**Browserbase**](https://www.browserbase.com/pricing) | Managed browsers | **Free $0:** 3 concurrent, 1 browser hr, 3 agent runs, 1K search + 1K fetch, 15m/session ($5 model tokens distinct). Dev $20/100 hrs, Startup $99/500 hrs | Production agents |
+| [**Steel.dev**](https://steel.dev/pricing) | Browser API | **Launch $0 + $30 one-time credit** (10 concurrent, 15m, no card; $0.10/hr after). Scale $250/mo ($100 credit) | AI-native browser control |
+| [**Stagehand**](https://stagehand.dev) | OSS AI browser SDK | Open source (LLM & remote browser billed separately) | Agentic Playwright layer |
+| [**Playwright**](https://playwright.dev) | Browser automation | Free OSS (hosting/compute separate) | Cross-browser testing & scraping |
+| [**Puppeteer**](https://pptr.dev) | Browser automation | Free OSS (**Chrome & Firefox**) | Browser automation |
+| [**Selenium**](https://www.selenium.dev) | Cross-browser | Free OSS | Broad browser support |
+| [**Scrapy**](https://scrapy.org) | Web scraping | Free OSS (hosting/network separate) | Data extraction (follow site terms) |
 
 ---
 
 ## 💾 Cheap Vector DB Hosting
 
-Production-ready vector storage without high costs.
+| Provider | Type | Free Tier (Dec 2026) | Paid Pricing | Best For |
+|----------|------|----------------------|--------------|----------|
+| [**Supabase Vector**](https://supabase.com/pricing) | Postgres + pgvector | 2 active projects (**500 MB DB/project, 1 GB file storage, 5 GB egress**; pauses after 1 wk idle) | Pro $25/mo + usage | Full-stack apps |
+| [**Neon**](https://neon.com/pricing) | Serverless Postgres | **1GB/project, up to 100 projects** | Usage-based (CU-hr / storage) | Serverless, branching |
+| [**Railway**](https://railway.com/pricing) | Managed Postgres | **$5 one-time 30-day trial + $5/mo recurring** (sleeping services, no card) | Usage-based | Easy deployment |
+| [**Qdrant Cloud**](https://qdrant.tech/pricing/) | Vector DB | **0.5 vCPU / 1GB RAM / 4GB disk** (suspended 1 wk idle, deleted 4 wks) | Resource-based | High performance |
+| [**Pinecone**](https://www.pinecone.io/pricing/) | Managed vector | Starter free serverless (usage caps) | Builder $20 flat, Standard $50 min, Ent $500 min | Managed vector search |
+| [**Weaviate Cloud**](https://weaviate.io/pricing) | Vector DB | **1 free hosted DB/user** | Shared Cloud starts $45/mo | Hybrid search |
+| [**LanceDB**](https://lancedb.com) | Embedded / Cloud | Local OSS free; managed cloud separate | Commercial cloud | Multimodal |
+| [**PlanetScale**](https://planetscale.com/pricing) | Postgres / Vitess | **No free tier** (Hobby retired Mar 2024) | Postgres from $5/mo, Vitess from $39/mo | Paid scale |
 
-| Provider | Type | Free Tier | Paid | Best For |
-|----------|------|-----------|------|----------|
-| **Supabase Vector** | Postgres + pgvector | 500MB | $25/mo starter | Full-stack apps |
-| **Neon** | Serverless Postgres | 500MB | $19/mo | Serverless, branching |
-| **Railway** | Managed Postgres | $5 credits | Usage-based | Easy deployment |
-| **PlanetScale** | MySQL + vectors | 5GB | $39/mo | Scale, branching |
-| **Chroma Cloud** | Vector-native | Free tier | Usage-based | Pure vector workloads |
-| **Qdrant Cloud** | Vector DB | 1GB | $25/mo | High performance |
-| **Pinecone** | Managed vector | 2GB | $70/mo | Production, no ops |
-| **Weaviate Cloud** | Vector DB | 5M vectors | $25/mo | Hybrid search |
-| **LanceDB** | Embedded/Cloud | Free | Cloud beta | Multimodal |
+> **Chroma Cloud Removed:** Writes disabled **Dec 7, 2026**; reads disabled **Dec 22, 2026** ([wind-down notice](https://www.trychroma.com/cloud-wind-down)). **Open-source ChromaDB (Apache 2.0)** continues for local/self-managed use.
 
-### Self-Hosted (Free Forever)
+### Self-Hosted (Free Software, Own Hardware)
 
 | Database | Best For | Notes |
 |----------|----------|-------|
-| **ChromaDB** | Prototyping | Simple, Python-native |
-| **Qdrant** | Production | Rust-based, fast |
-| **Milvus** | Enterprise | Scalable, complex |
-| **pgvector** | Postgres apps | Just add extension |
+| **ChromaDB** | Prototyping | Apache 2.0 local/self-managed |
+| **Qdrant** | Production | Rust-based OSS |
+| **Milvus** | Enterprise | Zilliz Cloud separate |
+| **pgvector** | Postgres apps | Free Postgres extension |
 | **LanceDB** | Embedded | No server needed |
-
-**Recommendation by Stage:**
-- **MVP:** ChromaDB (local) → Supabase (hosted)
-- **Production:** Qdrant Cloud or Pinecone
-- **Enterprise:** Milvus or Weaviate
 
 ---
 
 ## 🏛️ Common AI Architecture Patterns
 
-Proven patterns for building AI applications.
-
-### 1. 🤖 Chatbot Architecture
-
-```
-User → Chat UI → LLM API → Response
-            ↓
-        Context Memory (Redis/Postgres)
-```
-
-**Stack:**
-- Frontend: Next.js + Vercel AI SDK
-- Backend: FastAPI + OpenRouter
-- Memory: Upstash Redis or Supabase
-
----
-
-### 2. 📚 RAG Architecture (Document Q&A)
-
-```
-Documents → Chunking → Embeddings → Vector DB
-                                    ↓
-User Query → Embedding → Similarity Search → LLM → Response
-```
-
-**Stack:**
-- Framework: LlamaIndex or LangChain
-- Embeddings: BGE-Large or Jina v3
-- Vector DB: ChromaDB (dev) → Pinecone (prod)
-- LLM: Claude Sonnet 5.5 or GPT-6.1 Sol
-
----
-
-### 3. 🎯 Agent Architecture
-
-```
-User Request → Agent Controller → Tool 1 (Search)
-                              → Tool 2 (Code exec)
-                              → Tool 3 (API call)
-                              ↓
-                        Synthesize → Response
-```
-
-**Stack:**
-- Framework: LangGraph, AutoGen, or CrewAI
-- Tools: Function calling with Claude 5.5 / GPT-6.1
-- Memory: Vector DB + State management
-- Monitoring: LangSmith or Arize
-
----
-
-### 4. 🔄 Multi-Model Routing Architecture
-
-```
-User Request → Router (classify intent)
-                    ↓
-    ┌───────────────┼───────────────┐
-    ↓               ↓               ↓
-Cheap Model    Medium Model    Expensive Model
-(GPT-6 Luna)     (Claude Sonnet 5.5)   (Claude Opus 5.5 / GPT-6 Astra)
-    ↓               ↓               ↓
-Simple Q&A    Complex task    Hard reasoning
-```
-
-**Implementation:**
-- Router: Fine-tuned classifier or LLM-based
-- Cost optimization: Route 80% to cheap models
-- Fallback: Escalate if cheap model fails
-
----
-
-### 5. ⚡ Realtime Streaming Architecture
-
-```
-Audio Input → STT → LLM → TTS → Audio Output
-     ↓           ↓      ↓       ↓
- Deepgram    Groq   Claude  ElevenLabs
-```
-
-**Stack:**
-- STT: Deepgram or Whisper Streaming
-- LLM: Groq for speed or OpenAI Realtime
-- TTS: ElevenLabs or OpenAI TTS
-- Latency target: <500ms end-to-end
-
----
-
-### 6. 🖼️ Multimodal Pipeline Architecture
-
-```
-Image Input → Vision LLM → Structured Output
-                                 ↓
-                          Database / Action
-```
-
-**Stack:**
-- Vision: GPT-6.1 Sol Vision, Claude Sonnet 5.5, or gemini 3.8 Flash
-- Structured output: Instructor + Pydantic
-- Storage: Postgres JSONB or MongoDB
-
----
-
-### 7. 🎨 Creative Generation Pipeline
-
-```
-Text Prompt → LLM Enhancement → Image Gen → Upscaling
-                                                ↓
-                                           Video Gen (optional)
-```
-
-**Stack:**
-- Enhancement: GPT-4 or Claude
-- Image: FLUX or DALL-E 3
-- Upscale: Upscayl or Magnific
-- Video: Runway or Pika
+1. **Chatbot:** Next.js + Vercel AI SDK → FastAPI + OpenRouter → Supabase / Upstash Redis.
+2. **RAG (Document Q&A):** LlamaIndex / LangChain → Local BGE-M3 or Jina Embeddings → ChromaDB (local) / Qdrant / Pinecone → Claude Sonnet 5.6 / GPT-6.2 Sol.
+3. **Agent:** LangGraph / CrewAI / Microsoft Agent Framework *(check AutoGen successor)* → Function calling → Vector DB + state → LangSmith / Arize Phoenix (Elastic License 2.0).
+4. **Multi-Model Routing:** Cheap (`GPT-6 Luna` / `Haiku 5.5` / `DeepSeek V4.1 Flash`) → Medium (`Sonnet 5.6` / `GPT-6.2 Sol`) → Hard (`Fable 5.2` / `GPT-6.3 Astra` / `Opus 5.6`).
+5. **Realtime Voice:** Deepgram Nova-3 / Whisper → Groq / OpenAI GPT-Live 1.2 / Gemini 4 Live → ElevenLabs / Piper.
+6. **Multimodal Pipeline:** Vision model (`GPT-6.2 Sol`, `Claude Sonnet 5.6`, `Gemini Hydrogen`, `Qwen3.8-27B`) → Instructor + Pydantic → Postgres JSONB.
+7. **Creative Pipeline:** Prompt LLM → `FLUX 3.1` / `GPT Image 2.6` → Upscaler → `Veo 3.1` / `Runway` / `Kling 4.0`.
 
 ---
 
 ## 💵 Model Price Comparison (per 1M Tokens)
 
-API pricing for budget planning. Sorted by input cost.
+Verified official standard short-context API prices (December 2026). Sorted by input cost:
 
-| Model | Provider | Input | Output | Cache Hit | Best For |
-|-------|----------|-------|--------|-----------|----------|
-| **MiniMax M2.5** | MiniMax | $0.08 | $0.12 | - | Bulk generation |
-| **DeepSeek V4** | DeepSeek | $0.28 | $0.55 | $0.03 🎯 | Coding, cached |
-| **gemini 3.8 Flash** | Google | $0.25 | $0.75 | $0.05 🎯 | High throughput, 1M+ context |
-| **GPT-6 Luna** | OpenAI | $0.30 | $1.20 | - | Efficient lightweight reasoning |
-| **GLM 4.9 Air** | ZAI | $0.35 | $0.75 | - | Chinese/English |
-| **Qwen3-Coder** | Alibaba | ~$0.60 | ~$1.20 | - | Strong agent tasks |
-| **Claude Haiku 5.5** | Anthropic | $1.00 | $5.00 | $0.10 | High-velocity lightweight tasks |
-| **MiMo V2.5 Pro** | Xiaomi | $1.00 | $3.00 | $0.20 | Long-horizon agents, flat up to 1M ctx |
-| **Claude Sonnet 5.5** | Anthropic | $2.00 | $10.00 | $0.20 | Flagship coding, 30% fewer tokens/task |
-| **GPT-6.1 Sol** | OpenAI | $2.00 | $10.00 | $0.10 | Workhorse agent, near-Astra coding |
-| **Claude Opus 5.5** | Anthropic | $5.00 | $25.00 | $0.50 | Enterprise reasoning, secure sandboxing |
-| **GPT-6 Astra** | OpenAI | $10.00 | $50.00 | $1.00 | Autonomous computer operator & frontier |
-| **Gemini 4 Argon** | Google | Frontier | Frontier | - | 1M output token long-horizon (Preview) |
+| Model | Provider | Input | Output | Cache Read | Notes |
+|-------|----------|-------|--------|------------|-------|
+| **GPT-6 Luna** | OpenAI | $0.10 | $0.50 | $0.01 | >272K: $0.20 / $0.75 |
+| **Claude Haiku 5.5** *(≤100K)* | Anthropic | $0.10 | $0.50 | $0.01 | >100K: $0.50 / $2.50 / $0.05 |
+| **DeepSeek V4.1 Flash** *(off-peak)* | DeepSeek | $0.15 | $0.60 | $0.003 | Peak: $0.30 / $1.20 / $0.006 (`deepseek-flash`) |
+| **DeepSeek V4 Pro** *(off-peak)* | DeepSeek | $0.66 | $1.98 | $0.022 | Peak: $1.32 / $3.96 / $0.044 (`deepseek-v4-pro`) |
+| **GPT-6.1 Terra** | OpenAI | $1.00 | $5.00 | $0.05 | >272K: $2.00 / $7.50 |
+| **Gemini Hydrogen** | Google | $1.50 | $7.50 | — | Free-tier eligible (check dashboard) |
+| **GPT-6.2 Sol** | OpenAI | $2.00 | $10.00 | $0.10 | >272K: $4.00 / $15.00 |
+| **Claude Sonnet 5.6 / 5.5** | Anthropic | $2.00 | $10.00 | $0.10 | Standard API rates |
+| **Gemini 4 Neon** | Google | $3.00 | $15.00 | $0.15 | Paid-only API |
+| **Gemini 4 Carbon** | Google | $4.00 | $20.00 | $0.20 | Paid-only API |
+| **Claude Opus 5.6 / 5.5** | Anthropic | $4.00 | $20.00 | $0.20 | Standard API rates |
+| **GPT-6.3 Astra** | OpenAI | $8.00 | $40.00 | $0.40 | >272K: $16.00 / $60.00 |
+| **Claude Fable 5.2** | Anthropic | $8.00 | $40.00 | $0.20 | Flagship tier |
 
-> 💡 **Pro tip:** DeepSeek's 90% cache discount makes it cheapest for repetitive tasks with long prompts.
->
-> ⚠️ **October 2026 Generation Note:** Claude Sonnet 5.5 lowered rates to $2.00/$10.00 ($0.20 cache read) with 30% lower token usage per task. GPT-6.1 Sol provides near-Astra capabilities at $2.00/$10.00 ($0.10 cache read). Claude Haiku 5.5 is rolling out to replace Haiku 4.5. Claude Opus 5.5 ($5/$25) and GPT-6 Astra ($10/$50) represent the top enterprise and autonomous tiers.
+> **Check live vendor pages for:** MiniMax **M4 / M3.1 Flash** ([docs](https://platform.minimax.io/docs)), Z.ai **GLM-5.4 / 5.3** ([pricing](https://docs.z.ai/guides/overview/pricing)), Alibaba **Qwen4-Max / Qwen3.8** ([pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)), and Xiaomi **MiMo V2.6** ([docs](https://mimo.mi.com/docs/en-US/price/token-plan)).
+> **Fast / Ultrafast / Batch / Flex** rates differ from Standard. Long-context cache prices double on OpenAI >272K tiers.
 
 ---
 
 ## 🎯 Best Models by Use Case
 
-Don't just use SWE-bench - match models to your specific task.
-
-### 💻 Coding & Software Engineering
-
-| Model | Why | Free Tier |
-|-------|-----|-----------|
-| **Claude Sonnet 5.5** | **70.6%** Terminal-Bench 4.0, 55.5% CursorBench, 30% fewer tokens/task | Claude Code / Various |
-| **GPT-6.1 Sol** | Matches Astra on DeepSWE v1.1 at $2/$10, leading agentic performance | ChatGPT Plus/Pro / API |
-| **Qwen3.6-Plus** | **71.2%** SWE-bench, Chinese + English, agent-optimized | 2,000 req/day |
-| **DeepSeek V4** | Near-frontier performance at 1/10th cost | DeepSeek API |
-
-### 🧠 Complex Reasoning & Analysis
-
-| Model | Why | Free Tier |
-|-------|-----|-----------|
-| **Claude Opus 5.5** | Flagship enterprise reasoning, secure sandboxing, prompt-injection defense | Claude Code Pro / Bedrock |
-| **GPT-6 Astra** | Flagship computer operator, long-horizon autonomous planning | ChatGPT Pro / API |
-| **Gemini 4 Argon** | Frontier long-horizon reasoning with 1M output tokens | Fairwind Trusted Testers (Preview) |
-| **DeepSeek R1** | Specialized reasoning model, math/logic | DeepSeek API |
-| **MiMo V2.5 Pro** | Long-horizon agents (1K+ tool calls), flat rate up to 1M context | Xiaomi Token Plan ($6-$100/mo) |
-
-### 💰 Cheap Bulk Generation
-
-| Model | Why | Cost per 1M |
-|-------|-----|---------------|
-| **gemini 3.8 Flash / Flash-Lite** | Primary high-throughput, low-latency models on Google AI Studio ($0.25/$0.75) | 1,500 RPD free |
-| **GPT-6 Luna** | High-efficiency lightweight OpenAI model ($0.30/$1.20) | API |
-| **MiniMax M2.5** | **80.2%** SWE-bench, dirt cheap | $0.08/$0.12 |
-| **GLM 4.5 Air** | Good quality, extremely cheap | ~$0.40/$0.80 |
-
-### 🤖 Agents & Autonomous Tasks
-
-| Model | Why | Free Tier |
-|-------|-----|-----------|
-| **Claude Sonnet 5.5** | Best tool use, 70.6% Terminal-Bench 4.0, adaptive thinking | Various |
-| **GPT-6.1 Sol** | Leads OSWorld 2.0 & Terminal-Bench Science, 24+ hour deep sessions | ChatGPT Plus/Pro / API |
-| **Qwen3.6-Plus** | Built for agentic workflows | 2,000 req/day |
-| **MiniMax M2.5 (OpenCode)** | 80.2% SWE-bench, agent-optimized | Zen Free tier |
-
-### 👁️ Vision & Multimodal
-
-| Model | Why | Free Tier |
-|-------|-----|-----------|
-| **gemini 3.8 Flash Vision** | Leads CharXiv chart reasoning at 84.2%, 1M+ multimodal context | Google AI Studio (1,500 RPD) |
-| **Claude 5.5 Vision** | Exceptional technical diagram, UI, and document analysis | Claude Free / API |
-| **GPT-4o** | Fast multimodal generation and OCR | ChatGPT Free |
-| **Qwen2.5 VL** | Strong open vision model | Various |
-
-### 🔊 Audio & Speech
-
-| Model | Provider | Free Tier |
-|-------|----------|-----------|
-| **Whisper Large v3** | Groq / Local | 2,000 req/day or unlimited local |
-| **ElevenLabs** | ElevenLabs | Basic free tier |
-| **Piper** | Local | Free, offline TTS |
+- **Coding & Software Engineering:** Claude Sonnet 5.6, GPT-6.2 Sol, DeepSeek V4.1 Flash / V4 Pro, Qwen3.8-27B, GLM-5.3 (`:free` on OpenRouter).
+- **Complex Reasoning:** Claude Fable 5.2 / Opus 5.6, GPT-6.3 Astra, Gemini 4 Carbon / Neon, DeepSeek V4 Pro.
+- **Cheap Bulk Generation:** GPT-6 Luna ($0.10/$0.50), Claude Haiku 5.5 ($0.10/$0.50 ≤100K), DeepSeek V4.1 Flash ($0.15/$0.60 off-peak), Gemini Hydrogen (free-tier eligible).
+- **Agents & Tool Use:** Claude Sonnet 5.6, GPT-6.2 Sol, OpenCode Console `-free` models, MiniMax M4 / M3.1 Flash.
+- **Vision & Multimodal:** Gemini Hydrogen / Carbon, Claude 5.6, GPT-6.2 Sol, Qwen3.8-27B (native VL, 1M ctx), Nemotron 3.5 Super VL.
+- **Audio & Speech:** Whisper Large v3 / Turbo (Groq or local MIT), Deepgram Nova-3 / Flux, AssemblyAI STT-3.7, ElevenLabs v4, Piper (`OHF-Voice/piper1-gpl`).
 
 ---
 
 ## ⏱️ Rate Limit Comparison
 
-Critical for scaling applications. Plan your architecture.
-
-| Provider | RPM | TPM | Daily | Best For |
-|----------|-----|-----|-------|----------|
-| **Groq** | 30 | Medium | 14,400 | High-throughput apps |
-| **Cerebras** | 30 | 60,000 | 1.5M tokens | Batch processing |
-| **Gemini Studio** | 15 | High | 1,500 | Prototyping |
-| **OpenRouter** | 20 | Medium | 50-1,000 | Flexible routing |
-| **Cloudflare** | 300 | 10K neurons | 10K neurons | Edge deployment |
-| **Groq (varies)** | 30-50 | 6K-30K | 1K-14.4K | Model-dependent |
+| Provider | RPM | TPM / Cap | Daily | Tier Type |
+|----------|-----|-----------|-------|-----------|
+| **Groq** *(GPT-OSS 120B/20B, Qwen3.8-27B)* | 10 | 8K TPM | 100 RPD / 200K TPD | Recurring free |
+| **Groq** *(Whisper v3 / Turbo)* | 10 | — | 100 RPD / 7,200 audio-sec | Recurring free |
+| **Groq** *(Safeguard)* | 3 | 2K TPM | 100 RPD | Recurring free |
+| **OpenRouter** (`:free`) | 20 | — | 50 RPD shared (1,000 w/ $10) | Recurring free |
+| **Google AI Studio** | Model-specific | Model-specific | Check dashboard | Recurring free (select models) |
+| **Cloudflare Workers AI** | Model-specific | 10K neurons/day | 10K neurons/day | Recurring free (standard) |
+| **Cerebras** *(Trial)* | 5–300 | Model-specific | **$5 credit / 30 days** | One-time trial |
 
 ### Scaling Strategy by Use Case
 
 | App Type | Recommended Stack |
 |----------|-------------------|
-| **Document QA / Study App** | Cerebras (Qwen3.6-Plus) + Groq |
-| **AI Reel Generator** | gemini 3.8 Flash (video) + Groq (audio) |
-| **Trading AI** | Groq + local Qwen3.6-Plus |
-| **Chatbot** | OpenRouter + gemini 3.8 Flash (cheap) |
-| **Code Review Bot** | DeepSeek V4 (cheap) + Claude Sonnet 5.5 (quality) |
+| **Document QA / Study App** | OpenRouter (`:free`) + Groq + local BGE-M3 / Jina |
+| **AI Reel / Short Video App** | Actual video model (**Veo 3.1 / Runway / Kling 4.0**) + Groq Whisper / ElevenLabs / Piper |
+| **Low-Latency App** | Groq free tier or DeepSeek V4.1 Flash (paid) + Cloudflare Workers AI |
+| **Chatbot** | OpenRouter (`:free`) or Gemini Hydrogen / GPT-6 Luna |
+| **Code Review Bot** | DeepSeek V4.1 Flash (cheap) + Claude Sonnet 5.6 (quality) |
 
 ---
 
 ## ✅ Commercial Use Summary
 
-Quick reference for legal safety.
+> ⚠️ **Not legal advice.** Always verify current ToS, model-card licenses, and regional restrictions before commercial deployment.
 
-| Provider | Commercial Use | Notes |
-|----------|----------------|-------|
-| **OpenRouter** | ✅ Yes | All models |
-| **Groq** | ✅ Yes | All models |
-| **Gemini API** | ✅ Yes | Per Google ToS |
-| **Cohere** | ❌ Non-commercial (evaluation only) | Trial API keys strictly prohibit production/revenue use |
-| **Claude (API)** | ✅ Yes | Per Anthropic ToS |
-| **OpenCode Zen** | ✅ Yes | Per Zen ToS |
-| **DeepSeek** | ✅ Yes | No military use restriction |
-| **Qwen/Alibaba** | ✅ Yes | Apache 2.0 models |
-| **Ollama Local** | ✅ Yes | Fully offline |
-
-> ⚠️ **Always verify current ToS** - licenses can change.
+| Tool / Provider | Commercial Use? | Important Caveats |
+|-----------------|-----------------|-------------------|
+| **OpenRouter / Groq / Paid APIs** | Per ToS | Check *each* underlying model's license & data-retention policy |
+| **Cohere Trial API** | ❌ **No** | Evaluation only — production/commercial prohibited |
+| **Recraft Free** | ❌ **No** | Free outputs public & owned by Recraft |
+| **Suno Free** | ❌ **No** | Commercial rights require paid plan |
+| **ElevenLabs Free** | ❌ **No** | Commercial license requires paid plan |
+| **Luma Free / Lite** | ❌ **No** | Personal/non-commercial; Plus+ for commercial |
+| **Vercel Hobby** | ❌ **Non-commercial** | Personal/hobby scope only |
+| **DeepL Free** | ⚠️ Restricted | No confidential/personal data; content may be used for training |
+| **n8n Community** | ⚠️ Source-available | Sustainable Use License (not unrestricted redistribution) |
+| **Open WebUI** | ⚠️ Restricted | Branding/attribution license restrictions |
+| **Arize Phoenix (self-hosted)** | ⚠️ Restricted | Elastic License 2.0 |
+| **Llama Community License** | ⚠️ Attribution | >700M MAU requires separate Meta license |
+| **Ollama Local** | ✅ Runner free | Check *each* downloaded model weight's license |
 
 ---
 
 ## 🧩 RAG Stack Tools
 
-Build document Q&A and semantic search systems.
-
-### Orchestration Frameworks
-
-| Tool | Best For | Free Tier |
-|------|----------|-----------|
-| **LlamaIndex** | Production RAG | Open source |
-| **LangChain** | Flexibility | Open source |
-| **Haystack** | Enterprise | Open source |
-| **Vercel AI SDK** | Edge RAG | Free tier |
-
-### Vector Databases
-
-| Database | Type | Free Tier | Best For |
-|----------|------|-----------|----------|
-| **ChromaDB** | Local | Unlimited | Prototyping, small apps |
-| **LanceDB** | Local/Serverless | Generous | Multimodal, embeddings |
-| **Weaviate** | Cloud/Local | 5M vectors | Production scale |
-| **Supabase Vector** | Postgres | 500MB | Full-stack apps |
-| **Pinecone** | Managed | 2GB (1 pod) | Production, no ops |
-| **Qdrant** | Local/Cloud | 1GB cloud | High performance |
-
-### RAG Evaluation
-
-| Tool | Purpose |
-|------|---------|
-| **RAGAS** | Evaluate retrieval quality |
-| **LlamaIndex Evals** | Built-in RAG metrics |
-| **Arize Phoenix** | Observability |
+- **Orchestration:** [LlamaIndex](https://github.com/run-llama/llama_index) (LlamaParse: 10K monthly free credits), [LangChain](https://github.com/langchain-ai/langchain), [Haystack](https://github.com/deepset-ai/haystack), [Vercel AI SDK](https://ai-sdk.dev) (all OSS; downstream LLM & cloud fees separate).
+- **Vector Databases:** ChromaDB (local Apache 2.0 — *Cloud shut down Dec 2026*), LanceDB (local OSS), Weaviate (1 free DB), Supabase Vector (2 free projects), Pinecone (Starter serverless), Qdrant (0.5 vCPU/1GB RAM/4GB disk free cloud).
+- **Evaluation & Observability:** [RAGAS](https://github.com/explodinggradients/ragas) (OSS), [LangSmith](https://www.langchain.com/pricing) (1 seat + 5K base traces/mo), [Arize Phoenix](https://arize.com/docs/phoenix) (Elastic License 2.0 self-hosted).
 
 ---
 
 ## 🔢 Best Free Embedding APIs
 
-Essential for RAG - don't overlook these.
-
-| Embedding | Provider | Dimensions | Free Tier | Best For |
-|-----------|----------|------------|-----------|----------|
-| **text-embedding-3-small** | OpenAI | 1536 | 200K tokens/day | General purpose |
-| **Jina Embeddings v3** | Jina AI | 1024 | 1M tokens/day | Multilingual |
-| **BGE-Large-EN-v1.5** | HuggingFace/Local | 1024 | Free | High quality retrieval |
-| **E5-Mistral-7B** | Various | 4096 | Varies | Best accuracy |
-| **Nomic Embed v1.5** | Nomic | 768 | Free tier | Long context (8K) |
-| **GTE-Large** | Alibaba | 1024 | DashScope free | Chinese + English |
-
-### Self-Hosted (Free Forever)
-
-| Model | Size | Speed | Quality |
-|-------|------|-------|---------|
-| **BGE-Small** | 33M | Fast | Good |
-| **MiniLM-L6** | 22M | Very Fast | Basic |
-| **Nomic Embed** | 137M | Fast | Excellent |
+| Embedding | Provider | Dimensions | Free Tier / Status (Dec 2026) |
+|-----------|----------|------------|-------------------------------|
+| [**Jina Embeddings**](https://jina.ai/pricing/) | Jina AI | v5 omni small/nano (v3 older) | **10M tokens ONE-TIME** shared across Jina APIs (100 RPM / 100K TPM; keyless blocked; 1B pack $50) |
+| [**text-embedding-3-small**](https://developers.openai.com/api/docs/models/text-embedding-3-small) | OpenAI | 1536 default | **Paid standard API** (no universal 200K/day free) |
+| [**BGE-large-en-v1.5 / BGE-M3**](https://huggingface.co/BAAI/bge-m3) | Local OSS | 1024 | Local weights free (**HF Inference Providers no longer offer free monthly credits**) |
+| [**E5-Mistral-7B**](https://huggingface.co/intfloat/e5-mistral-7b-instruct) | Local OSS | 4096 | Local weights (compute-heavy; no guaranteed free API) |
+| [**Nomic Embed v1.5**](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) | Local OSS | 768 (Matryoshka) | Local free; hosted Nomic platform priced separately |
+| [**GTE-Large (`en-v1.5`)**](https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5) | Alibaba / Local | 1024 | Local free; Alibaba Cloud quota is Singapore/90-day only |
+| [**all-MiniLM-L6-v2**](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | Local OSS | 384 | Very fast local CPU/GPU |
 
 ---
 
 ## 🖥️ AI Hosting & GPU Providers
 
-Scale beyond free tiers.
-
-| Provider | Type | Pricing | Best For |
-|----------|------|---------|----------|
-| **Modal** | Serverless GPU | $5-30/month credits | Batch inference |
-| **RunPod** | GPU Cloud | $0.20-0.50/hr | Training, fine-tuning |
-| **Vast.ai** | Spot GPUs | Cheap spot prices | Budget inference |
-| **Lambda Labs** | GPU Cloud | ~$0.60/hr A100 | Stable workloads |
-| **Beam.cloud** | Serverless | Per request | Spiky traffic |
-| **Baseten** | Model serving | $30 credits | Production models |
-| **Replicate** | Model hosting | 6 req/min free | Quick deployment |
-
-### Serverless Inference (Pay-per-use)
-
-| Platform | Cold Start | Best For |
-|----------|-----------|----------|
-| **Modal** | Fast | Python functions |
-| **Beam** | Fast | ML models |
-| **Replicate** | Medium | Pre-built models |
-| **HuggingFace Inference** | Medium | HF ecosystem |
+| Provider | Type | Pricing (Dec 2026) |
+|----------|------|--------------------|
+| [**Modal**](https://modal.com/pricing) | Serverless GPU | **Starter $0 w/ $30/mo credits**; Team $250 w/ $100/mo; overage per sec |
+| [**Runpod**](https://www.runpod.io/pricing) | GPU Cloud / Serverless | Per-second by GPU/region (idle/storage extra) |
+| [**Vast.ai**](https://docs.vast.ai/guides/instances/pricing) | GPU Marketplace | Variable spot/host pricing; serverless per second |
+| [**Lambda**](https://lambda.ai/pricing) | GPU Cloud | Paid — check live regional rates |
+| [**Beam.cloud**](https://www.beam.cloud/pricing) | Sandboxes / Serverless | Resource-metered (VM from $0.06/hr; H100 from $4.61/hr) |
+| [**Baseten**](https://app.baseten.co/) | Model serving | $30 credits |
+| [**Replicate**](https://replicate.com/pricing) | Model hosting | Limited try-for-free, then credit-based |
+| **Hugging Face Inference** | Inference Providers | **$0 monthly free credits** (PRO/Team $2/mo compute credit) |
 
 ---
 
 ## 📊 AI Evaluation Tools
 
-Benchmark your models before production.
-
-| Tool | Purpose | Free Tier |
-|------|---------|-----------|
-| **Promptfoo** | Prompt testing, red-teaming | Open source |
-| **LangSmith** | Tracing, evals | 5K traces/month |
-| **RAGAS** | RAG evaluation | Open source |
-| **DeepEval** | LLM unit testing | Open source |
-| **Arize Phoenix** | Observability | Generous free tier |
-| **Weights & Biases** | Experiment tracking | Academic free |
+| Tool | Purpose | Free Tier / License |
+|------|---------|---------------------|
+| [**Promptfoo**](https://www.promptfoo.dev) | Prompt testing & red-teaming | OSS CLI (LLM calls billed separately) |
+| [**LangSmith**](https://www.langchain.com/pricing) | Tracing & evals | 1 seat + 5K base traces/month free |
+| [**RAGAS**](https://github.com/explodinggradients/ragas) | RAG evaluation | OSS (judge LLM calls separate) |
+| [**DeepEval**](https://github.com/confident-ai/deepeval) | LLM unit testing | OSS (Confident AI hosted separate) |
+| [**Arize Phoenix**](https://arize.com/docs/phoenix) | Observability | Self-hosted (**Elastic License 2.0**); cloud separate |
+| [**Weights & Biases**](https://wandb.ai/site/pricing/) | Experiment tracking | Now part of **CoreWeave**; personal & academic plans available |
 
 ---
 
 ## 📐 Structured Output Tools
 
-Force LLMs to return valid JSON/schemas.
-
 | Tool | Approach | Best For |
 |------|----------|----------|
-| **Instructor** | Pydantic validation | Python apps |
-| **Guidance** | Constrained generation | Complex schemas |
-| **Outlines** | Regex/constrained | Fast inference |
-| **JSONformer** | Structure-aware decoding | Local models |
-| **Zod + Vercel AI SDK** | TypeScript validation | Web apps |
+| [**Instructor**](https://github.com/instructor-ai/instructor) | Pydantic validation | Python apps (retries consume tokens) |
+| [**Guidance**](https://github.com/guidance-ai/guidance) | Constrained generation | Supported local/provider models |
+| [**Outlines**](https://github.com/dottxt-ai/outlines) | Regex / constrained decoding | Structured local inference |
+| [**Zod + Vercel AI SDK**](https://ai-sdk.dev) | TypeScript validation | Web apps |
+| [**JSONformer**](https://github.com/1rgs/jsonformer) | Structure-aware decoding | Local models |
 
 ---
 
 ## 🏷️ Legend
 
-Quick reference for badges used in this guide.
-
 | Badge | Meaning |
 |-------|---------|
 | 🟢 | No credit card required |
-| 💳 | Credit card required |
-| ⚡ | Fast inference (low latency) |
-| 🧠 | Strong reasoning capabilities |
-| 💻 | Coding optimized |
-| 📦 | Open source / self-hostable |
-| 🔒 | Privacy focused / local |
-| 🤖 | Agentic capabilities |
-| 🎯 | Best value / cheap |
-| 🌐 | Multilingual support |
-| `[verify]` | Needs verification from official source |
+| 💳 | Credit card / payment required |
+| ⚠️ | Important restriction, license caveat, or conditional access |
+| ❌ | Non-commercial or no free tier |
+| `[unverified]` / `[verify]` | Withheld pending primary official confirmation |
 
 ---
 
 ## Contributing
 
-If you spot an error, missing source link, or have updated quota/model information, please open an issue or pull request with a source.
+If you spot an error, dead link, or updated quota/model/pricing, please open an issue or pull request with a direct link to the official vendor source.
 
-No affiliation with any vendor. All trademarks belong to their owners. Information is for research; accuracy not guaranteed; limits/pricing change frequently.
+No affiliation with any vendor. All trademarks belong to their owners. Information is for research; limits and pricing change frequently.
 
 ---
 
 ## Related Resources
 
-- [cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) (18.4k ⭐) - Comprehensive free LLM API list
-- [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) (2.1k ⭐) - Permanent free LLM API tiers
-- [inmve/free-ai-coding](https://github.com/inmve/free-ai-coding) (648 ⭐) - Pro-grade AI coding tools comparison
-- [Coding with AI](https://coding-with-ai.dev/) - Practical techniques for coding with LLMs
-- [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) - A curated list of bootstrapped, pre-seed, and angel-funded AI products built by independent founders
+- [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) — Free LLM API tiers
+- [inmve/free-ai-coding](https://github.com/inmve/free-ai-coding) — Pro-grade AI coding tools comparison
+- [Coding with AI](https://coding-with-ai.dev/) — Practical techniques for coding with LLMs
+- [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of bootstrapped and early-stage AI products
+
+*(Removed `cheahjs/free-llm-api-resources` — returned 404 in Dec 2026 audit. Hardcoded star counts removed.)*
 
 ### Research Methodology
 
-This list was compiled and verified using:
-- **Gemini** - For research and discovering new/additional AI tools
-- **Perplexity** - For verifying information accuracy and checking if data is current
-- **Community repos** - All referenced repositories above were used as reference sources
+Compiled and refreshed from the December 24, 2026 full freshness audit (`Audit/FULL-AUDIT-REPORT.md`), live public model catalog snapshots (`OPENROUTER_LIVE_CATALOG.csv`, `OPENCODE_LIVE_CATALOG.csv`), and direct official vendor pricing/documentation links.
 
 ---
 
@@ -1786,4 +1289,4 @@ MIT © [ShaikhWarsi](https://github.com/ShaikhWarsi)
 
 ---
 
-*Last updated: October 5, 2026 • PRs/issues welcome*
+*Last updated: December 24, 2026 (aligned with full freshness audit snapshot) • PRs/issues welcome*

@@ -1309,6 +1309,8 @@ Text-to-video and image-to-video generation. Hot area in 2026.
 | **Luma** | ~$0.30-0.60 | 2-5 min |
 | **Kling** | ~$0.05-0.20 | 1-10 min |
 
+> Compare live per-second AI video model costs across Seedance 2.6, Veo 3.1, Kling 4.5, and Wan using the free no-signup [aivd.ai AI Video Pricing Calculator](https://aivd.ai/ai-video-pricing) ([open CSV dataset](https://aivd.ai/ai-video-pricing.csv)).
+
 ---
 
 ## 🌐 AI Browser Automation

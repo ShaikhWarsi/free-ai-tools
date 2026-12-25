@@ -943,7 +943,7 @@ free-coding-models
 | [Surfer SEO](https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work) | **7-day Pro trial** | Content optimization — *paid* |
 | [Jasper](https://www.jasper.ai/pricing) | **Free trial / paid** | AI copywriting with brand voice |
 | [Writesonic](https://writesonic.com/pricing) | **7-day free trial / paid** | AI search visibility & copywriting |
-| [Verpeak](https://verpeak.com) | Free public tools / paid SaaS | AI search visibility, 42-bot crawler checker,  &  generators |
+| [Verpeak](https://verpeak.com) | Free public tools / paid SaaS | AI search visibility, 42-bot crawler checker, `/llms.txt` & `/pricing.md` generators |
 
 ---
 

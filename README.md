@@ -909,6 +909,7 @@ free-coding-models
 | [Humata](https://www.humata.ai/pricing) | PDF Analysis | Up to **60 free pages** (not expressly renewable `/mo`) | Expert $9.99/mo, Team $49/user |
 | [QuillBot](https://quillbot.com/upgrade) | Rewriting | **125 words**, 2 modes, basic grammar | Translator separate |
 | [DeepL](https://www.deepl.com/en/terms-of-use) | Translation | Free general translation & Write | **No confidential/personal data on Free** (may train); use Pro/API for sensitive data |
+| [JLPT Read](https://jlptread.com/words/furigana) | Japanese Learning | 6 free no-login web tools (furigana, kanji strokes, PDF worksheets) + starter N5–N1 audio stories | Ad-free Web/iOS/Android; optional Pro unlocks full library (`/prices`) |
 
 ---
 

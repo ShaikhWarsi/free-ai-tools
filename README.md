@@ -1057,6 +1057,7 @@ free-coding-models
 |------|------|--------------------|----------|
 | [**Browserbase**](https://www.browserbase.com/pricing) | Managed browsers | **Free $0:** 3 concurrent, 1 browser hr, 3 agent runs, 1K search + 1K fetch, 15m/session ($5 model tokens distinct). Dev $20/100 hrs, Startup $99/500 hrs | Production agents |
 | [**Steel.dev**](https://steel.dev/pricing) | Browser API | **Launch $0 + $30 one-time credit** (10 concurrent, 15m, no card; $0.10/hr after). Scale $250/mo ($100 credit) | AI-native browser control |
+| [**Browser Use**](https://browser-use.com) | Agent library + managed browsers | Open source (MIT); cloud: $1 one-time credit for Google/GitHub/Microsoft signups, no card | AI agents over CDP |
 | [**Stagehand**](https://stagehand.dev) | OSS AI browser SDK | Open source (LLM & remote browser billed separately) | Agentic Playwright layer |
 | [**Playwright**](https://playwright.dev) | Browser automation | Free OSS (hosting/compute separate) | Cross-browser testing & scraping |
 | [**Puppeteer**](https://pptr.dev) | Browser automation | Free OSS (**Chrome & Firefox**) | Browser automation |

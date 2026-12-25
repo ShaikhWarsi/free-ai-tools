@@ -1067,6 +1067,34 @@ export const tools: Tool[] = [
     useCases: ["RAG evaluation", "Quality testing", "CI/CD"],
     featured: false,
   },
+  {
+    id: "wikivectors",
+    name: "WikiVectors",
+    category: "rag",
+    shortDescription: "Hourly-fresh English Wikipedia RAG API & MCP server — 1,000 free calls/mo",
+    description: "Hosted English Wikipedia search, cited answers, infobox facts, tables, and change feed kept fresh within the hour of Wikipedia edits, with CC BY-SA 4.0 revision permalinks. Available via REST API, Python/JS/Go SDKs, and Streamable HTTP MCP server.",
+    website: "https://wikivectors.com",
+    github: "https://github.com/wikivectors",
+    docs: "https://wikivectors.com/docs",
+    pricing: {
+      type: "freemium",
+      freeTier: "1,000 API calls/month (no credit card); keyless try box + 20/hr keyless MCP",
+      paidTier: "$1 per 1,000 prepaid credits (never expire; packs from $5)",
+      creditCardRequired: false,
+    },
+    limits: {
+      requestsPerMonth: 1000,
+      requestsPerHour: 20,
+    },
+    tags: ["rag", "wikipedia", "search", "mcp", "grounding", "knowledge-base"],
+    deployment: "api",
+    openSource: false,
+    features: ["Hybrid semantic + lexical search", "Cited short answers", "Infobox facts & tables", "Hourly-fresh Wikipedia updates", "Hosted MCP server (OAuth 2.1 + API key)", "Python, JS/TS, and Go SDKs"],
+    pros: ["1,000 free calls/month with no credit card", "Revision permalinks for CC BY-SA 4.0 attribution", "No vector DB or Wikipedia dump to host"],
+    cons: ["English Wikipedia only", "Hosted API (SDKs are MIT, backend is hosted)"],
+    useCases: ["Fact-grounded RAG", "AI agent Wikipedia search", "Entity & infobox lookup", "Claim verification"],
+    featured: false,
+  },
 
   // Agent Frameworks
   {

@@ -479,7 +479,7 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 | [AI21](https://studio.ai21.com/) | $10 | 3 months | Jamba family |
 | [Hyperbolic](https://app.hyperbolic.ai/) | $1 | Permanent | DeepSeek, Llama, Qwen, GPT-OSS |
 | [SambaNova Cloud](https://fast-snova-ai-prod-1-ui.cloud.snova.ai/plans) | **No free inference** | Payment + credits required | Free account requires payment method & credit purchase before first request |
-
+| [Gonka AI Drop](https://aidrop.gnk.space/) | 100M tokens (Gonka DAHL) | One-time | DeepSeek V4-Flash, GLM-5.3-Flash, MiniMax M2.7; username-only sign-up, no card |
 ---
 
 ### Additional, Paid & Unverified API Providers

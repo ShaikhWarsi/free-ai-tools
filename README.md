@@ -1193,6 +1193,7 @@ Verified official standard short-context API prices (December 2026). Sorted by i
 - **Orchestration:** [LlamaIndex](https://github.com/run-llama/llama_index) (LlamaParse: 10K monthly free credits), [LangChain](https://github.com/langchain-ai/langchain), [Haystack](https://github.com/deepset-ai/haystack), [Vercel AI SDK](https://ai-sdk.dev) (all OSS; downstream LLM & cloud fees separate).
 - **Vector Databases:** ChromaDB (local Apache 2.0 — *Cloud shut down Dec 2026*), LanceDB (local OSS), Weaviate (1 free DB), Supabase Vector (2 free projects), Pinecone (Starter serverless), Qdrant (0.5 vCPU/1GB RAM/4GB disk free cloud).
 - **Evaluation & Observability:** [RAGAS](https://github.com/explodinggradients/ragas) (OSS), [LangSmith](https://www.langchain.com/pricing) (1 seat + 5K base traces/mo), [Arize Phoenix](https://arize.com/docs/phoenix) (Elastic License 2.0 self-hosted).
+- **Hosted Knowledge & Grounding:** [WikiVectors](https://wikivectors.com) — Hourly-fresh English Wikipedia search, cited answers, infobox facts, tables, and change feed for AI apps & agents (REST API, Python/JS/Go SDKs, hosted MCP server). **Free tier:** 1,000 calls/month with an API key (no credit card required), keyless try box, and keyless MCP (20 calls/hr); then $1 per 1,000 prepaid credits that never expire ([Docs](https://wikivectors.com/docs), [MCP](https://wikivectors.com/docs/mcp), last verified 2026-12-25).
 
 ---
 

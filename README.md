@@ -955,6 +955,7 @@ free-coding-models
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | Text-to-Speech | Maintained **GPL-3.0** successor (`rhasspy/piper` archived Oct 6, 2025); voice model licenses vary |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image Generation | OSS local node-based UI (model weights & cloud plans separate) |
 | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Local AI Desktop App | Free **AGPL-3.0** core (on-device text/image/voice + local OpenAI-compatible API); optional paid private Pro package. *(Sister mobile repo: [OGAM](https://github.com/off-grid-ai/OGAM))* |
+| [Alook](https://alook.ai) | Local AI Team Workspace | Free **Apache-2.0** team & community chat workspace (macOS, Windows, Linux, mobile) that connects local Claude Code, Codex, OpenCode, and Gemini CLI agents into shared channels with zero per-seat fees or token markup |
 | [Zed](https://zed.dev/pricing) | AI Editor | Personal free editor / BYOK / external agents (no standing 50 hosted prompts/mo; paid hosted includes $5 tokens) |
 | [Void IDE](https://github.com/voideditor/void/blob/main/README.md) | **Archived / Paused** | Development paused; self-hosted reference only |
 

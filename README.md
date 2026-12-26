@@ -885,6 +885,7 @@ free-coding-models
 | [GPT Image 2.6](https://developers.openai.com/api/docs/pricing) | Image | ChatGPT app has limited image creation on all plans | **Replaces removed DALL·E 3.** Paid API: Sunburst/Flare ($8 in / $30 out / $2 cache image tokens per 1M) |
 | [Synthesia](https://www.synthesia.io/pricing) | Video Avatars | Basic Free: up to **10 min Studio video/mo** | Syren videos capped at 3 min; API separate |
 | [1 More Shot](https://www.onemoreshot.ai/free-ai-music-video-generator/) | Music Videos | Free demo (repeatable quota unspecified) | Paid: Basic $29 / Ultra $89 / Hyper $269 |
+| [MKRap](https://mkrap.com/) | Audio / Music | **1 free AI rap track/day** (no login, no card, custom lyrics) | 48kHz audio; optional one-time upgrades from $4.90 (no subscription) |
 | [Leonardo.Ai](https://leonardo.ai/pricing) | Images | **150 fast tokens/day** (Auto-only models) | Image count varies; public/non-exclusive free outputs; API separate |
 | [Recraft AI](https://www.recraft.ai/pricing) | Vector / SVG | **3 gens/style/day + 3 uploads/day** | Free images are **public, owned by Recraft, non-commercial** (V4/V4.1) |
 | [Ideogram](https://docs.ideogram.ai/plans-and-billing/available-plans) | Images | **No free generation for new accounts** (browse-only) | Paid: Plus $20 (2,400), Pro $60 (7,500), Max $125 (16,000), Team $30/user. Model **4.6** |

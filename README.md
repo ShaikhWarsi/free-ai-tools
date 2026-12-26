@@ -893,6 +893,8 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [FaceScan Lab](https://facescanlab.com) | Computer Vision / Styling | **20 free browser-local tools** (no credit card, no sign-up, zero uploads) | 478-landmark MediaPipe WebAssembly face shape, symmetry, true mirror & 12-season color analysis; optional $19.99 one-time full report |
+
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

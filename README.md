@@ -909,6 +909,7 @@ free-coding-models
 | [Humata](https://www.humata.ai/pricing) | PDF Analysis | Up to **60 free pages** (not expressly renewable `/mo`) | Expert $9.99/mo, Team $49/user |
 | [QuillBot](https://quillbot.com/upgrade) | Rewriting | **125 words**, 2 modes, basic grammar | Translator separate |
 | [DeepL](https://www.deepl.com/en/terms-of-use) | Translation | Free general translation & Write | **No confidential/personal data on Free** (may train); use Pro/API for sensitive data |
+| [TokenFind](https://tokenfind.cn) | AI API price & free-credit comparison | Free | Compares free tiers and API pricing across 330+ AI platforms (Chinese/English), prices link back to official sites |
 
 ---
 

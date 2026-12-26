@@ -893,6 +893,7 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [ClipReap](https://freeaiclipper.com/) | Video Clipping | **1 video/day up to 15 min** guest preview (where available); 15 free min once w/ sign-in (1 free 720p clip/video) | Browser 9:16 AI clipper (7 full-frame layouts, captions, no card); packs from $4.99/60m ([Pricing](https://freeaiclipper.com/pricing)) |
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

@@ -1222,6 +1222,7 @@ Verified official standard short-context API prices (December 2026). Sorted by i
 | [**Baseten**](https://app.baseten.co/) | Model serving | $30 credits |
 | [**Replicate**](https://replicate.com/pricing) | Model hosting | Limited try-for-free, then credit-based |
 | **Hugging Face Inference** | Inference Providers | **$0 monthly free credits** (PRO/Team $2/mo compute credit) |
+| [**Uno**](https://uno.place/pricing) | Firecracker MicroVMs / Sandboxes | **Free $0: 50 cloud hrs/mo Instant VMs, static sites, 10 GB storage, 3 Sparks (no card)**; Small 750h/$5/mo ($10 Americas, + VAT) |
 
 ---
 

@@ -110,12 +110,6 @@ export const hardwareByToolId: Record<string, ToolHardware> = {
     requirements: { ramGB: 4 },
     note: "Terminal CLI; inference runs through cloud APIs.",
   },
-  "gemini-cli": {
-    minTier: "ringan",
-    mode: "hybrid",
-    requirements: { ramGB: 2 },
-    note: "Lightweight terminal CLI; models run in the cloud.",
-  },
   "rovo-cli": {
     minTier: "ringan",
     mode: "hybrid",
@@ -501,5 +495,91 @@ export const hardwareByToolId: Record<string, ToolHardware> = {
     minTier: "ringan",
     mode: "web",
     note: "Browser-based AI photo editor; any laptop with a browser works.",
+  },
+
+  // Added after upstream sync
+  "antigravity-cli": {
+    minTier: "ringan",
+    mode: "hybrid",
+    requirements: { ramGB: 2 },
+    note: "Official successor to Gemini CLI; the CLI is light and models run in the cloud.",
+  },
+  graphify: {
+    minTier: "ringan",
+    mode: "hybrid",
+    requirements: { ramGB: 4 },
+    note: "Local AST parsing runs without an API key; hosted Free plan works in a browser.",
+  },
+  "craft-anything": {
+    minTier: "ringan",
+    mode: "local",
+    requirements: { ramGB: 4 },
+    note: "Rust desktop/CLI app; separate coding agent or model inference may add requirements.",
+  },
+  "browser-use": {
+    minTier: "ringan",
+    mode: "hybrid",
+    requirements: { ramGB: 4 },
+    note: "Open-source library runs locally; managed cloud browsers work from any laptop.",
+  },
+  continue: {
+    minTier: "menengah",
+    mode: "hybrid",
+    requirements: { ramGB: 8 },
+    note: "VS Code/JetBrains extension; cloud or local models, 8 GB RAM recommended.",
+  },
+  "open-webui": {
+    minTier: "menengah",
+    mode: "local",
+    requirements: { ramGB: 8 },
+    note: "Self-hosted UI paired with Ollama; local models need 8 GB+ RAM depending on size.",
+  },
+  "off-grid-ai-desktop": {
+    minTier: "menengah",
+    mode: "local",
+    requirements: { ramGB: 8 },
+    note: "On-device text/image/voice; image generation works best with a dedicated GPU.",
+  },
+  v0: {
+    minTier: "ringan",
+    mode: "web",
+    note: "Cloud UI/app builder; any laptop with a browser works.",
+  },
+  supabase: {
+    minTier: "ringan",
+    mode: "hybrid",
+    note: "Hosted Postgres and pgvector work in a browser; self-hosting needs 8 GB+ RAM.",
+  },
+  "figma-ai": {
+    minTier: "ringan",
+    mode: "web",
+    note: "Browser-based design app; AI features run in the cloud.",
+  },
+  photocraft: {
+    minTier: "menengah",
+    mode: "local",
+    requirements: { ramGB: 8 },
+    note: "Local GPU compositor; early alpha, light editing works on 8 GB RAM.",
+  },
+  vercel: {
+    minTier: "ringan",
+    mode: "web",
+    note: "Cloud hosting platform; any laptop with a browser works.",
+  },
+  mintlify: {
+    minTier: "ringan",
+    mode: "web",
+    note: "Hosted documentation platform; any laptop with a browser works.",
+  },
+  grammarly: {
+    minTier: "ringan",
+    mode: "web",
+    note: "Browser writing assistant; inference runs in the cloud.",
+  },
+  mermaid: {
+    minTier: "ringan",
+    mode: "local",
+    requirements: { ramGB: 2 },
+    note: "Text-to-diagram renderer runs locally in a browser or CLI.",
   },
 };

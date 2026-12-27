@@ -893,6 +893,7 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [AIGC Ultra Prompt](https://prompt.aigcultra.com/ai-video-prompt-generator) | Video Prompts | **100% Free** (no sign-up, no credit card) | Browser AI video prompt generator, 8-model syntax converter & 167-clip camera-movement gallery (outputs text prompts; video rendering done externally) |
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

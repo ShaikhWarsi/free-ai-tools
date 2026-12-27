@@ -18,7 +18,7 @@ export const categories: Category[] = [
     description: "Full-featured development environments with built-in AI coding assistance",
     icon: "Code2",
     color: "#8B5CF6",
-    toolCount: 7,
+    toolCount: 10,
     featured: true,
   },
   {
@@ -38,7 +38,7 @@ export const categories: Category[] = [
     description: "Run open-weight frontier models locally for unlimited offline coding",
     icon: "Cpu",
     color: "#F59E0B",
-    toolCount: 6,
+    toolCount: 8,
     featured: true,
   },
   {
@@ -48,7 +48,7 @@ export const categories: Category[] = [
     description: "Retrieval-Augmented Generation tools for document Q&A systems",
     icon: "Search",
     color: "#F43F5E",
-    toolCount: 7,
+    toolCount: 6,
     featured: true,
   },
   {
@@ -75,10 +75,10 @@ export const categories: Category[] = [
     id: "image",
     name: "Image Models",
     slug: "image-models",
-    description: "Image generation models and APIs including FLUX, DALL-E, Stable Diffusion",
+    description: "Image generation models and APIs including FLUX, GPT Image 2.6, and Stable Diffusion",
     icon: "Image",
     color: "#EC4899",
-    toolCount: 6,
+    toolCount: 8,
     featured: false,
   },
   {
@@ -98,7 +98,7 @@ export const categories: Category[] = [
     description: "Production-ready vector storage for embeddings and semantic search",
     icon: "Database",
     color: "#14B8A6",
-    toolCount: 3,
+    toolCount: 4,
     featured: true,
   },
   {
@@ -108,7 +108,7 @@ export const categories: Category[] = [
     description: "Serverless GPU providers and model hosting platforms",
     icon: "Server",
     color: "#F97316",
-    toolCount: 3,
+    toolCount: 4,
     featured: false,
   },
   {
@@ -135,10 +135,10 @@ export const categories: Category[] = [
     id: "automation",
     name: "Agentic Platforms",
     slug: "automation",
-    description: "No-code and low-code platforms for building AI workflows",
+    description: "No-code, low-code, docs, and writing tools for AI workflows",
     icon: "Workflow",
     color: "#0EA5E9",
-    toolCount: 0,
+    toolCount: 3,
     featured: false,
   },
   {

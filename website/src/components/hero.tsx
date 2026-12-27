@@ -53,7 +53,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mx-auto mt-4 text-sm text-[#525252]"
           >
-            550+ tools across APIs, IDEs, CLI tools, agents and infrastructure
+            95 tools across APIs, IDEs, CLI tools, agents and infrastructure
           </motion.p>
 
           {/* CTA Buttons */}
@@ -89,7 +89,7 @@ export function Hero() {
           >
             <div className="flex items-center gap-2 text-[#525252]">
               <Database className="h-4 w-4 text-[#525252]" />
-              <span>550+ Curated Tools</span>
+              <span>95 Curated Tools</span>
             </div>
             <div className="flex items-center gap-2 text-[#525252]">
               <Zap className="h-4 w-4 text-[#10b981]" />

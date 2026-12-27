@@ -970,6 +970,7 @@ free-coding-models
 | [PhotoCraft](https://github.com/storytold/photocraft) | Local Image Editor (Alpha) | Free, open-source (**MIT / Apache-2.0** dual-licensed) local Rust image editor with layers, masks, PSD support & CLI/MCP agent control. **Early alpha** — AI/generative features are still limited (not an AI image generator or full Photoshop replacement). ([App page](https://getartcraft.com/apps/photocraft), verified Dec 27, 2026.) |
 | [Zed](https://zed.dev/pricing) | AI Editor | Personal free editor / BYOK / external agents (no standing 50 hosted prompts/mo; paid hosted includes $5 tokens) |
 | [Void IDE](https://github.com/voideditor/void/blob/main/README.md) | **Archived / Paused** | Development paused; self-hosted reference only |
+| [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) | LLM Pricing & Error MCP Server | Free, zero-auth, read-only **MIT / CC BY 4.0** MCP server (`https://suzhe.ai/mcp` Streamable HTTP + `uvx suzhe-ai-pricing` stdio) comparing 17-model API token rates, `>272K` context-cliff multipliers, `21.74%` Anthropic cache breakevens, 15-min uptime, and 28 error diagnostics |
 
 ---
 

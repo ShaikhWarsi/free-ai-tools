@@ -1276,6 +1276,7 @@ No affiliation with any vendor. All trademarks belong to their owners. Informati
 - [inmve/free-ai-coding](https://github.com/inmve/free-ai-coding) — Pro-grade AI coding tools comparison
 - [Coding with AI](https://coding-with-ai.dev/) — Practical techniques for coding with LLMs
 - [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of bootstrapped and early-stage AI products
+- [IndiePerks](https://indieperks.dev) - Open-source directory of startup credits and free tiers for indie developers, including free AI model API tiers, with card requirements and last-checked dates
 
 *(Removed `cheahjs/free-llm-api-resources` — returned 404 in Dec 2026 audit. Hardcoded star counts removed.)*
 

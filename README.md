@@ -1063,6 +1063,8 @@ free-coding-models
 | [**Hailuo AI**](https://hailuoai.video/doc/payment-policy.html) | MiniMax | Free downloads **watermarked** | Paid Standard+ watermark-free & commercial |
 | **Stable Video Diffusion** | Stability AI | **API deprecated Jul 24, 2025** | Local weights only (check license & hardware) |
 
+> Compare live per-second AI video model costs across Seedance 2.6, Veo 3.1, Kling 4.5, and Wan using the free no-signup [aivd.ai AI Video Pricing Calculator](https://aivd.ai/ai-video-pricing) ([open CSV dataset](https://aivd.ai/ai-video-pricing.csv)).
+
 ---
 
 ## 🌐 AI Browser Automation

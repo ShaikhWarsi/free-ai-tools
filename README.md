@@ -904,6 +904,7 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [VideoTranslator.org](https://videotranslator.org/plans) | Video / Subtitles | **100 signup credits** + free 2-min long-video preview; [SRT Translator](https://videotranslator.org/tools/srt-translator) **50 lines no-signup / 500 signed-in**; browser [subtitle/media tools](https://videotranslator.org/tools) run locally | No credit card required; 31 subtitle translation languages, up to 2h / 2 GB, PAYG packs from $2 (no monthly expiry) |
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

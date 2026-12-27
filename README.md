@@ -1230,6 +1230,7 @@ Verified official standard short-context API prices (December 2026). Sorted by i
 | [**Modal**](https://modal.com/pricing) | Serverless GPU | **Starter $0 w/ $30/mo credits**; Team $250 w/ $100/mo; overage per sec |
 | [**Runpod**](https://www.runpod.io/pricing) | GPU Cloud / Serverless | Per-second by GPU/region (idle/storage extra) |
 | [**Vast.ai**](https://docs.vast.ai/guides/instances/pricing) | GPU Marketplace | Variable spot/host pricing; serverless per second |
+| [**EverXCloud**](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=referral) | GPU Marketplace + Premium cloud | **$5 free credit** after a card check (nothing charged); RTX PRO 6000 96GB from $1.29/hr (Marketplace), H100 SXM from $4.80/hr (Premium); public price feed [pricing.json](https://everxcloud.ai/pricing.json) |
 | [**Lambda**](https://lambda.ai/pricing) | GPU Cloud | Paid — check live regional rates |
 | [**Beam.cloud**](https://www.beam.cloud/pricing) | Sandboxes / Serverless | Resource-metered (VM from $0.06/hr; H100 from $4.61/hr) |
 | [**Baseten**](https://app.baseten.co/) | Model serving | $30 credits |

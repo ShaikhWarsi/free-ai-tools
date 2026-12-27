@@ -1,7 +1,7 @@
 # Free AI Tools
 
 ![Stars](https://img.shields.io/github/stars/ShaikhWarsi/free-ai-tools?style=social)
-![Last Updated](https://img.shields.io/badge/updated-December%2024%2C%202026-brightgreen)
+![Last Updated](https://img.shields.io/badge/updated-December%2027%2C%202026-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
 
@@ -26,8 +26,8 @@
 
 > [!WARNING]
 > **December 2026 Freshness Audit Summary (Snapshot: Dec 24, 2026):**
-> - **Major Discontinuations & Removals:** **Sora** (web/app Apr 26, API Sep 24, 2026), **DALL·E 3** (removed from API → replaced by **GPT Image 2.6 Sunburst/Flare**), **Relay.app** (shut down Sep 2026), **Chroma Cloud** (writes disabled Dec 7, reads disabled Dec 22, 2026; local OSS ChromaDB continues), **GitHub Models** (retired Jul 30, 2026), **Roo Code** (sunset May 15, 2026), **Void IDE** (development paused), **Cerebras** (no permanent free tier — now $5/30-day trial credit), **Ideogram** (new accounts browse-only), **Pika** ($0 = 0 monthly credits), **Hugging Face Inference Providers** ($0 monthly free credits), **Chutes** (free Early Access ended Mar 15, 2026), **PlanetScale** (no free tier), **Pollinations API** (API keys + pollen balance required).
-> - **Major Rebrands:** **Cursor → Grok Build** (Nov 30, 2026; combined Grok/X plans), **Windsurf → Devin Desktop** (Codeium folded into Devin plugin lineage), **Amazon Q Developer → Kiro** (Q IDE plugin EOL Apr 30, 2027), **Mistral Le Chat → Vibe**, **OpenCode Zen docs → OpenCode Console**, **Google SGE Labs → Search AI Overviews / AI Mode**, **v0.dev → v0.app**.
+> - **Major Discontinuations & Removals:** **Sora** (web/app Apr 26, API Sep 24, 2026), **DALL·E 3** (removed from API → replaced by **GPT Image 2.6 Sunburst/Flare**), **Relay.app** (shut down Sep 2026), **Chroma Cloud** (writes disabled Dec 7, reads disabled Dec 22, 2026; local OSS ChromaDB continues), **GitHub Models** (retired Jul 30, 2026), **Gemini CLI individual accounts** (stopped serving Free, Pro & Ultra on Jun 18, 2026 → replaced by **Google Antigravity CLI**), **Roo Code** (sunset May 15, 2026), **Void IDE** (development paused), **Cerebras** (no permanent free tier — now $5/30-day trial credit), **Ideogram** (new accounts browse-only), **Pika** ($0 = 0 monthly credits), **Hugging Face Inference Providers** ($0 monthly free credits), **Chutes** (free Early Access ended Mar 15, 2026), **PlanetScale** (no free tier), **Pollinations API** (API keys + pollen balance required).
+> - **Major Rebrands:** **Cursor → Grok Build** (Nov 30, 2026; combined Grok/X plans), **Windsurf → Devin Desktop** (Codeium folded into Devin plugin lineage), **Gemini CLI (individual) → Google Antigravity CLI (`agy`)** (Jun 18, 2026), **Amazon Q Developer → Kiro** (Q IDE plugin EOL Apr 30, 2027), **Mistral Le Chat → Vibe**, **OpenCode Zen docs → OpenCode Console**, **Google SGE Labs → Search AI Overviews / AI Mode**, **v0.dev → v0.app**.
 > - **Pricing & Catalog Shifts:** **GPT-6.3 Astra** ($8/$40), **GPT-6.2 Sol** ($2/$10), **GPT-6.1 Terra** ($1/$5), **GPT-6 Luna** ($0.10/$0.50); **Claude Fable 5.2** ($8/$40), **Opus 5.6/5.5** ($4/$20), **Sonnet 5.6/5.5** ($2/$10), **Haiku 5.5** ($0.10/$0.50 ≤100K); **Gemini 4 Argon deprecated Dec 15**, **Carbon** ($4/$20) & **Neon** ($3/$15) paid-only, **Hydrogen** ($1.50/$7.50, free-tier eligible); **DeepSeek V4.1-Flash-1214** & **V4-Pro-0813** (off-peak/peak tiers); **Xiaomi MiMo V2.5 retired Oct 21** → **V2.6 Pro/Flash** with weighted credit pools.
 
 ---
@@ -66,6 +66,11 @@ If this repo helped you build something or saved you money:
 ---
 
 ## 📅 Updates
+
+**2026-12-27 (Targeted Issue Updates)**
+- 🔄 **Gemini CLI → Google Antigravity CLI (`agy`):** Google discontinued Gemini CLI access for individual Free, Pro, and Ultra accounts on Jun 18, 2026. Replaced the active recommendation with **Google Antigravity CLI (`agy`)** (variable weekly Free quota with Gemini Helium & Hydrogen; 5-hour refreshes up to weekly caps on paid Pro/Ultra). Legacy Gemini CLI remains available for eligible enterprise licenses or API-key auth.
+- ✅ **Devin Desktop (formerly Windsurf) & Groq Deprecations Verified:** Clarified Devin Desktop Free/Pro/Max/Teams limits and explicitly noted retired Groq free/developer models (`meta-llama/llama-4-scout-17b-16e-instruct` retired Jul 17, 2026; `llama-3.3-70b-versatile` retired Aug 16, 2026).
+- 🆕 **Added Open-Source Local Tools:** **Graphify** (Apache-2.0 codebase knowledge graph CLI + hosted Free 3 repos), **Craft Anything** (MIT/Apache-2.0 Rust inspection & project-building tool with desktop/CLI/MCP), and **PhotoCraft** (MIT/Apache-2.0 early-alpha Rust local image editor with PSD & CLI/MCP).
 
 **2026-12-24 (Full Freshness Audit)**
 - 🧹 **Removed Discontinued / No-Longer-Free Services:**
@@ -201,7 +206,7 @@ If this repo helped you build something or saved you money:
 
 | Tool | Type | Free Tier / Quota | Credit Card |
 |------|------|-------------------|-------------|
-| [Gemini CLI](#gemini-cli) | Official CLI | 1,000 req/day (Google login Code Assist) • 250/day unpaid API key (Flash only) | No |
+| [Google Antigravity CLI (`agy`)](#google-antigravity-cli-agy) | Official CLI | Free: variable weekly quota (Gemini Helium & Hydrogen); no guaranteed daily request count | No |
 | [Kiro / Amazon Q Developer](#kiro--amazon-q-developer) | Official AWS successor | **Kiro Free: 50 credits/mo** (social / Builder ID); Q IDE plugin EOL Apr 30, 2027 | No |
 | [GitHub Copilot](#github-copilot) | Official CLI/IDE | AI Credits allowance + auto model selection (verified Student plan separate) | No |
 | [Jules](#jules) | Google async agent | 15 tasks/24h (3 concurrent); Gemini 2.5 Pro base listed | No |
@@ -213,7 +218,7 @@ If this repo helped you build something or saved you money:
 | [Goose](https://github.com/block/goose) | OSS / BYOK | Free CLI software; provider/model inference billed separately | Provider-dependent |
 | [Aider](https://aider.chat/) | OSS / BYOK | Free CLI software; provider/local hardware costs separate | Provider-dependent |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | OSS / BYOK | Legacy free OAuth ended Apr 15, 2026; BYOK/local or paid Plus/Pro | Provider-dependent |
-
+| [Graphify](https://github.com/Graphify-Labs/graphify) | OSS CLI + hosted | Free Apache-2.0 local CLI (no API key for local AST parse); hosted Free: 3 repos | No |
 | [OhMyPi](https://github.com/can3p/ohmypi) | BYOK | Unlimited (BYOK) | No |
 
 > **Removed from CLI table:** **Roo Code** (sunset May 15, 2026).
@@ -244,7 +249,7 @@ Ready-made combinations for different use cases. Costs reflect December 2026 pri
 | Layer | Tool | Why |
 |-------|------|-----|
 | **IDE** | Grok Build Free / Qoder Free / Devin Desktop Free | Limited free allowances + autocomplete |
-| **CLI** | Gemini CLI (Google login) / OpenCode Console | 1,000 req/day Code Assist; 9 rotating `-free` Console IDs |
+| **CLI** | Google Antigravity CLI (`agy`) / OpenCode Console | Variable weekly Free quota (Helium & Hydrogen); 9 rotating `-free` Console IDs |
 | **API** | OpenRouter (`:free` subset) + Groq | 50 RPD shared + 100 RPD/model on Groq free tier |
 | **Local** | Ollama + Gemma 4 / Qwen3.8-27B (hardware-dependent) | Offline with no API fee |
 | **Automation** | n8n Community (self-hosted) | Sustainable Use License; pay only own hosting/LLM |
@@ -278,7 +283,7 @@ Do **not** stack every paid plan below expecting <$10/mo — pick **one** IDE/CL
 | **CLI (Option A)** | OpenCode Go | $10/mo (model-specific monthly allowances) |
 | **CLI (Option B)** | Xiaomi MiMo Lite | $6/mo (4.1B weighted credits) |
 | **API Boost (One-time)** | OpenRouter $10 credit deposit | Unlocks 1,000 RPD on `:free` models (operationally $9 after fees) |
-| **Free Companion CLI** | Gemini CLI | 1,000 req/day via Google login |
+| **Free Companion CLI** | Google Antigravity CLI (`agy`) | Variable weekly Free quota (Gemini Helium & Hydrogen) |
 | **Local** | Ollama | Free software (hardware/electricity extra) |
 | **Embeddings** | Jina AI API key | 10M tokens **one-time** shared across Jina APIs |
 
@@ -363,7 +368,7 @@ Do **not** stack every paid plan below expecting <$10/mo — pick **one** IDE/CL
 
 #### [Google AI Studio](https://aistudio.google.com)
 
-Separate **unpaid API**, **paid Tier 1/2 API**, and **Gemini CLI Google login**. Free quotas vary by model and project — check your dashboard rather than assuming universal 1,500 RPD.
+Separate **unpaid Gemini API**, **paid Tier 1/2 API**, and **Google Antigravity subscription quotas**. Free API quotas vary by model and project — check your dashboard rather than assuming universal daily request counts.
 
 | Model | API Status (Dec 2026) | Direct Paid Price (per 1M) |
 |-------|----------------------|----------------------------|
@@ -439,9 +444,9 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 | **Whisper Large v3 / v3 Turbo** | 10 | 100 | — | 1,800 audio-sec/hr, 7,200 audio-sec/day |
 | **Safeguard** | 3 | 100 | 2K | Check dashboard |
 
-*Removed stale blanket claims:* 14.4K RPD, 2,000 RPD Whisper, 7,200 audio-sec/min, and legacy Llama/Kimi K2/Qwen3-32B rows unless separately available in your account.
+*Removed retired Groq free/developer-tier models:* `meta-llama/llama-4-scout-17b-16e-instruct` (retired Jul 17, 2026) and `llama-3.3-70b-versatile` (retired Aug 16, 2026), plus stale blanket claims (14.4K RPD, 2,000 RPD Whisper, 7,200 audio-sec/min, legacy Kimi K2/Qwen3-32B rows). Use `openai/gpt-oss-120b`, `openai/gpt-oss-20b`, or `qwen/qwen3.8-27b`.
 
-**[Rate Limits](https://console.groq.com/docs/rate-limits)** | **[Models](https://console.groq.com/docs/models)**
+**[Rate Limits](https://console.groq.com/docs/rate-limits)** | **[Models](https://console.groq.com/docs/models)** | **[Deprecations](https://console.groq.com/docs/deprecations)**
 
 ---
 
@@ -538,9 +543,9 @@ Full-featured integrated development environments with built-in AI assistance.
 #### [Devin Desktop (formerly Windsurf)](https://devin.ai/desktop)
 
 - **Renamed from Windsurf to Devin Desktop.** Migration preserves existing pricing/extensions.
-- **Plans:** **Free** (limited quota) and **Pro ($20/mo)**. Desktop, CLI, and cloud offerings are separate.
+- **Plans:** **Free** ($0 — light usage quota, limited model availability; no full Devin Cloud sessions), **Pro ($20/mo)**, **Max ($200/mo)**, **Teams ($80/mo base)**, and **Enterprise (custom)**. Desktop, CLI, and cloud offerings are separate.
 - Standalone legacy **Codeium** ($10 Pro / $12 Teams) has been folded into the Devin plugin lineage (e.g., JetBrains plugins via [devin.ai/download](https://devin.ai/download)).
-- Do not assume unlimited frontier model access or fixed deploy counts; verify Max/Teams/Enterprise allowances on the current pricing page.
+- Do not assume unlimited frontier model access, fixed deploy counts, or permanent inclusion of any specific SWE model; verify current allowances on the pricing page. *(Verified Dec 27, 2026.)*
 
 **[Devin Desktop](https://devin.ai/desktop)** | **[Pricing](https://devin.ai/pricing)** | **[Downloads & Plugins](https://devin.ai/download)**
 
@@ -639,14 +644,19 @@ Full-featured integrated development environments with built-in AI assistance.
 
 ### CLI Tools with Pro-Grade / Free-Tier Access
 
-#### [Gemini CLI](https://geminicli.com)
+#### [Google Antigravity CLI (`agy`)](https://antigravity.google/docs/plans/)
 
-- **Google account (Code Assist Free):** **1,000 model requests/day** (model router selects models)
-- **Unpaid Gemini API key:** **250 requests/day** (Flash only)
-- **Paid Google AI plans:** Pro 1,500/day, Ultra 2,000/day (Workspace tiers differ)
-- **Install:** `npm install -g @google/gemini-cli`
+> **Transition Notice (Jun 18, 2026):** Google discontinued **Gemini CLI** access for individual Free, Google AI Pro, and Ultra accounts on June 18, 2026, consolidating terminal agent workflows into **Google Antigravity CLI (`agy`)**. Legacy Gemini CLI remains available only through eligible enterprise Gemini Code Assist licenses or API-key authentication — do not treat it as the current individual free plan.
 
-**[Official Quota & Pricing](https://github.com/google-gemini/gemini-cli/blob/main/docs/resources/quota-and-pricing.md)**
+- **Free ($0/mo):** Variable **weekly usage quota** with **Gemini Helium** and **Gemini Hydrogen**. No guaranteed daily request count (obsolete 1,000/1,500/2,000 RPD and 250/day API-key claims removed).
+- **Paid Google AI Pro & Ultra:** **5-hour quota refreshes** subject to weekly limits (promotional Pro trials may have lower allowances). Antigravity subscription quotas are separate from **Gemini API / AI Studio** limits.
+- **Install (official):**
+  - macOS / Linux: `curl -fsSL https://antigravity.google/cli/install.sh | bash`
+  - Windows PowerShell: `irm https://antigravity.google/cli/install.ps1 | iex`
+  - Windows CMD: `curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd`
+- Automatically detects local Gemini CLI directories (skills, MCP servers, agents, and `gemini.md` memory) on install. *(Verified Dec 27, 2026.)*
+
+**[Plans & Quotas](https://antigravity.google/docs/plans/)** | **[Gemini CLI Transition Notice](https://github.com/google-gemini/gemini-cli/discussions/28017)**
 
 ---
 
@@ -759,6 +769,7 @@ Full-featured integrated development environments with built-in AI assistance.
 - **[OpenClaw](https://github.com/openclaw/openclaw)** — Local agent software; provider usage separate.
 - **[ForgeCode](https://forgecode.dev/pricing/)** — BYOK or metered gateway / prepaid credits (no 10K free tokens/day).
 - **[agent-qa](https://github.com/vostride/agent-qa)** — Self-hosted QA CLI and dashboard with no agent-qa usage cap; bring your own model/provider (OpenAI-/Anthropic-compatible, Gemini, local). MCP server & skills for Claude Code and Codex. Install: `npm install -D agent-qa && npx agent-qa init` ([Docs](https://vostride.com/docs/agent-qa), last verified 2026-08-16).
+- **[Graphify](https://github.com/Graphify-Labs/graphify)** — Free **Apache-2.0** local CLI (`graphifyy`) that parses codebases into queryable knowledge graphs for AI coding agents via skills/MCP. Local AST parsing requires no API key; optional model-backed operations depend on your configured model. Hosted Free plan: **3 repositories** (no credit card required); paid hosted plans separate. ([FAQ](https://graphify.com/faq) | [Pricing](https://graphify.com/pricing), verified Dec 27, 2026.)
 
 ---
 
@@ -955,6 +966,8 @@ free-coding-models
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | Text-to-Speech | Maintained **GPL-3.0** successor (`rhasspy/piper` archived Oct 6, 2025); voice model licenses vary |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image Generation | OSS local node-based UI (model weights & cloud plans separate) |
 | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Local AI Desktop App | Free **AGPL-3.0** core (on-device text/image/voice + local OpenAI-compatible API); optional paid private Pro package. *(Sister mobile repo: [OGAM](https://github.com/off-grid-ai/OGAM))* |
+| [Craft Anything](https://github.com/storytold/craft-anything) | Software Inspection & Agent Builder | Free, open-source (**MIT / Apache-2.0** dual-licensed) Rust tool for inspecting software and creating new projects with coding agents. Desktop app, CLI & MCP support; separate agent/model inference costs may apply. ([App page](https://getartcraft.com/apps/craft-anything), verified Dec 27, 2026.) |
+| [PhotoCraft](https://github.com/storytold/photocraft) | Local Image Editor (Alpha) | Free, open-source (**MIT / Apache-2.0** dual-licensed) local Rust image editor with layers, masks, PSD support & CLI/MCP agent control. **Early alpha** — AI/generative features are still limited (not an AI image generator or full Photoshop replacement). ([App page](https://getartcraft.com/apps/photocraft), verified Dec 27, 2026.) |
 | [Zed](https://zed.dev/pricing) | AI Editor | Personal free editor / BYOK / external agents (no standing 50 hosted prompts/mo; paid hosted includes $5 tokens) |
 | [Void IDE](https://github.com/voideditor/void/blob/main/README.md) | **Archived / Paused** | Development paused; self-hosted reference only |
 
@@ -1291,4 +1304,4 @@ MIT © [ShaikhWarsi](https://github.com/ShaikhWarsi)
 
 ---
 
-*Last updated: December 24, 2026 (aligned with full freshness audit snapshot) • PRs/issues welcome*
+*Last updated: December 27, 2026 (aligned with targeted issue updates & Dec 24 freshness audit) • PRs/issues welcome*

@@ -28,7 +28,7 @@ export const categories: Category[] = [
     description: "Command-line tools for AI-assisted coding in your terminal",
     icon: "Terminal",
     color: "#10B981",
-    toolCount: 15,
+    toolCount: 17,
     featured: true,
   },
   {
@@ -78,7 +78,7 @@ export const categories: Category[] = [
     description: "Image generation models and APIs including FLUX, GPT Image 2.6, and Stable Diffusion",
     icon: "Image",
     color: "#EC4899",
-    toolCount: 8,
+    toolCount: 9,
     featured: false,
   },
   {

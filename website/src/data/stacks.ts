@@ -10,7 +10,7 @@ export const stacks: Stack[] = [
     layers: [
       { name: "IDE", tool: "Grok Build Free / Qoder Free / Devin Desktop Free", toolId: "cursor", reason: "Free starter tiers with autocomplete & limited agent access" },
       { name: "API", tool: "OpenRouter (:free) + Groq", toolId: "openrouter", reason: "50 RPD shared (14 live :free IDs) + 100 RPD/model on Groq free tier" },
-      { name: "CLI", tool: "Gemini CLI / OpenCode Console", toolId: "gemini-cli", reason: "1,000 req/day Google login; 9 rotating -free Console IDs" },
+      { name: "CLI", tool: "Google Antigravity CLI (agy) / OpenCode Console", toolId: "antigravity-cli", reason: "Variable weekly Free quota (Gemini Helium & Hydrogen); 9 rotating -free Console IDs" },
       { name: "Local Models", tool: "Ollama + Gemma 4 / Qwen3.8-27B", toolId: "ollama", reason: "Offline coding (local hardware required)" },
       { name: "Embeddings", tool: "Jina AI (10M one-time)", toolId: "jina-embeddings", reason: "10M free tokens once shared across Jina APIs (100 RPM / 100K TPM)" },
       { name: "Vector DB", tool: "ChromaDB (local) / LanceDB", toolId: "chromadb", reason: "Apache 2.0 local storage (Chroma Cloud shut down Dec 2026)" },
@@ -44,7 +44,7 @@ export const stacks: Stack[] = [
       { name: "CLI (Option A)", tool: "OpenCode Go", toolId: "opencode", reason: "$10/mo (model-specific monthly allowances)" },
       { name: "CLI (Option B)", tool: "Xiaomi MiMo Lite", toolId: "xiaomi-mimo", reason: "$6/mo (4.1B weighted credits, V2.6 models)" },
       { name: "API Boost", tool: "OpenRouter ($10 one-time)", toolId: "openrouter", reason: "Unlocks 1,000 RPD on :free models (operationally $9 after fees)" },
-      { name: "Free CLI", tool: "Gemini CLI", toolId: "gemini-cli", reason: "1,000 req/day via Google login Code Assist" },
+      { name: "Free CLI", tool: "Google Antigravity CLI (agy)", toolId: "antigravity-cli", reason: "Variable weekly Free quota (Gemini Helium & Hydrogen)" },
       { name: "Fallback", tool: "Ollama", toolId: "ollama", reason: "Free local runner when cloud quotas run out" },
     ],
     tags: ["cheap", "budget-friendly", "value"],

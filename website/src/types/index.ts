@@ -26,6 +26,21 @@ export type PricingType =
 
 export type DeploymentType = "api" | "local" | "hybrid";
 
+export type LaptopTier = "ringan" | "menengah" | "tinggi" | "sangat-berat";
+
+export type HardwareMode = "web" | "local" | "hybrid";
+
+export interface ToolHardware {
+  minTier: LaptopTier;
+  mode: HardwareMode;
+  requirements?: {
+    ramGB?: number;
+    vramGB?: number;
+    storageGB?: number;
+  };
+  note: string;
+}
+
 export interface Tool {
   id: string;
   name: string;
@@ -65,6 +80,7 @@ export interface Tool {
   tags: string[];
   deployment: DeploymentType;
   openSource: boolean;
+  hardware: ToolHardware;
   
   // Details
   features?: string[];

@@ -1,6 +1,7 @@
 import { Tool } from "@/types";
+import { hardwareByToolId } from "@/data/hardware";
 
-export const tools: Tool[] = [
+const rawTools: Omit<Tool, "hardware">[] = [
   // LLM API Providers
   {
     id: "frontman",
@@ -2073,6 +2074,14 @@ export const tools: Tool[] = [
     featured: false,
   },
 ];
+
+export const tools: Tool[] = rawTools.map((tool) => {
+  const hardware = hardwareByToolId[tool.id];
+  if (!hardware) {
+    throw new Error(`Missing hardware metadata for tool "${tool.id}"`);
+  }
+  return { ...tool, hardware };
+});
 
 export function getToolById(id: string): Tool | undefined {
   return tools.find((t) => t.id === id);

@@ -2,12 +2,13 @@
 
 import { useState, useMemo, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Search, SlidersHorizontal, X, ChevronDown, FolderOpen } from "lucide-react";
+import { Search, SlidersHorizontal, X, ChevronDown, FolderOpen, Laptop } from "lucide-react";
 import { ToolCard } from "@/components/tool-card";
 import { tools } from "@/data/tools";
 import { categories, getCategoryById } from "@/data/categories";
+import { getLaptopTierInfo, isToolCompatible, laptopTiers } from "@/data/laptop-tiers";
 import { cn } from "@/lib/utils";
-import { Tool } from "@/types";
+import { LaptopTier, Tool } from "@/types";
 
 const filters = [
   { id: "free-tier", label: "Free tier available" },
@@ -53,6 +54,7 @@ export default function SearchPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedFilters, setSelectedFilters] = useState<string[]>([]);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [selectedLaptopTier, setSelectedLaptopTier] = useState<LaptopTier | null>(null);
   const [showFilters, setShowFilters] = useState(false);
   const filterRef = useRef<HTMLDivElement>(null);
 
@@ -91,6 +93,9 @@ export default function SearchPage() {
       const matchesCategory =
         selectedCategory === null || tool.category === selectedCategory;
 
+      const matchesLaptop =
+        selectedLaptopTier === null || isToolCompatible(tool, selectedLaptopTier);
+
       const matchesFilters =
         selectedFilters.length === 0 ||
         selectedFilters.every((filter) => {
@@ -110,7 +115,7 @@ export default function SearchPage() {
           }
         });
 
-      return matchesSearch && matchesCategory && matchesFilters;
+      return matchesSearch && matchesCategory && matchesLaptop && matchesFilters;
     });
     
     if (searchQuery) {
@@ -120,7 +125,7 @@ export default function SearchPage() {
     }
     
     return results;
-  }, [searchQuery, selectedCategory, selectedFilters]);
+  }, [searchQuery, selectedCategory, selectedLaptopTier, selectedFilters]);
 
   // Group filtered tools by category
   const groupedTools = useMemo(() => {
@@ -152,7 +157,8 @@ export default function SearchPage() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  const activeFiltersCount = selectedFilters.length + (selectedCategory ? 1 : 0);
+  const activeFiltersCount =
+    selectedFilters.length + (selectedCategory ? 1 : 0) + (selectedLaptopTier ? 1 : 0);
 
   return (
     <div className="min-h-screen bg-[#fafafa]">
@@ -207,6 +213,59 @@ export default function SearchPage() {
             )}
             <ChevronDown className={cn("h-4 w-4 transition-transform", showFilters && "rotate-180")} />
           </button>
+        </div>
+
+        {/* Laptop compatibility selector */}
+        <div className="mb-6 rounded-xl border border-[#e5e5e5] bg-white p-4">
+          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex items-start gap-3">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f5f5f5]">
+                <Laptop className="h-4 w-4 text-[#525252]" />
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-[#0a0a0a]">My laptop</p>
+                <p className="mt-0.5 text-xs text-[#737373]">
+                  {selectedLaptopTier
+                    ? `Showing tools that run on a ${getLaptopTierInfo(selectedLaptopTier).label.toLowerCase()}-tier laptop (${getLaptopTierInfo(selectedLaptopTier).description}).`
+                    : "Pick your laptop tier to hide tools that need more power."}
+                </p>
+              </div>
+            </div>
+            <div
+              className="flex flex-wrap gap-2"
+              role="group"
+              aria-label="Laptop compatibility filter"
+            >
+              <button
+                type="button"
+                onClick={() => setSelectedLaptopTier(null)}
+                className={cn(
+                  "rounded-lg border px-3 py-2 text-xs font-medium transition-colors",
+                  selectedLaptopTier === null
+                    ? "border-[#0a0a0a] bg-[#0a0a0a] text-white"
+                    : "border-[#e5e5e5] bg-white text-[#525252] hover:border-[#d4d4d4] hover:bg-[#fafafa]"
+                )}
+              >
+                Any laptop
+              </button>
+              {laptopTiers.map((tier) => (
+                <button
+                  key={tier.id}
+                  type="button"
+                  onClick={() => setSelectedLaptopTier(tier.id)}
+                  title={tier.description}
+                  className={cn(
+                    "rounded-lg border px-3 py-2 text-xs font-medium transition-colors",
+                    selectedLaptopTier === tier.id
+                      ? "border-[#0a0a0a] bg-[#0a0a0a] text-white"
+                      : "border-[#e5e5e5] bg-white text-[#525252] hover:border-[#d4d4d4] hover:bg-[#fafafa]"
+                  )}
+                >
+                  {tier.label}
+                </button>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Filter Dropdown */}
@@ -288,6 +347,20 @@ export default function SearchPage() {
                   </h3>
                   {activeFiltersCount > 0 ? (
                     <div className="space-y-2">
+                      {selectedLaptopTier && (
+                        <div className="flex items-center gap-2 rounded-lg bg-[#f5f5f5] px-3 py-2 text-sm">
+                          <span className="text-[#525252]">
+                            Laptop: {getLaptopTierInfo(selectedLaptopTier).label}
+                          </span>
+                          <button
+                            onClick={() => setSelectedLaptopTier(null)}
+                            aria-label="Clear laptop filter"
+                            className="ml-auto rounded p-0.5 text-[#a3a3a3] transition-colors hover:bg-[#e5e5e5] hover:text-[#0a0a0a]"
+                          >
+                            <X className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+                      )}
                       {selectedCategory && (
                         <div className="flex items-center gap-2 rounded-lg bg-[#f5f5f5] px-3 py-2 text-sm">
                           <span className="text-[#525252]">
@@ -318,6 +391,7 @@ export default function SearchPage() {
                         onClick={() => {
                           setSelectedFilters([]);
                           setSelectedCategory(null);
+                          setSelectedLaptopTier(null);
                         }}
                         className="mt-2 flex items-center gap-1.5 text-sm font-medium text-[#737373] transition-colors hover:text-[#0a0a0a]"
                       >
@@ -337,6 +411,18 @@ export default function SearchPage() {
         {/* Active Filter Pills */}
         {activeFiltersCount > 0 && !showFilters && (
           <div className="mb-4 flex flex-wrap items-center gap-2">
+            {selectedLaptopTier && (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#e5e5e5] bg-[#f5f5f5] px-3 py-1.5 text-xs font-medium text-[#525252]">
+                Laptop: {getLaptopTierInfo(selectedLaptopTier).label}
+                <button
+                  onClick={() => setSelectedLaptopTier(null)}
+                  aria-label="Clear laptop filter"
+                  className="ml-0.5 rounded-full p-0.5 hover:bg-[#e5e5e5]"
+                >
+                  <X className="h-3 w-3" />
+                </button>
+              </span>
+            )}
             {selectedCategory && (
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0a0a0a] px-3 py-1.5 text-xs font-medium text-white">
                 {getCategoryById(selectedCategory)?.name}
@@ -363,6 +449,7 @@ export default function SearchPage() {
               onClick={() => {
                 setSelectedFilters([]);
                 setSelectedCategory(null);
+                setSelectedLaptopTier(null);
               }}
               className="text-xs font-medium text-[#737373] transition-colors hover:text-[#0a0a0a]"
             >
@@ -377,6 +464,9 @@ export default function SearchPage() {
           <div className="mb-5 flex items-center justify-between">
             <p className="text-sm font-medium text-[#525252]">
               {filteredTools.length} tool{filteredTools.length !== 1 ? "s" : ""} found
+              {selectedLaptopTier
+                ? ` that run on a ${getLaptopTierInfo(selectedLaptopTier).label.toLowerCase()}-tier laptop`
+                : ""}
             </p>
           </div>
 
@@ -430,6 +520,7 @@ export default function SearchPage() {
                   onClick={() => {
                     setSelectedFilters([]);
                     setSelectedCategory(null);
+                    setSelectedLaptopTier(null);
                     setSearchQuery("");
                   }}
                   className="mt-4 text-sm font-medium text-[#3b82f6] hover:underline"

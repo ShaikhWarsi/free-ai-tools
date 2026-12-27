@@ -13,9 +13,17 @@ import {
   ArrowLeft,
   Zap,
   ChevronRight,
+  Laptop,
 } from "lucide-react";
 import { categories } from "@/data/categories";
 import { getToolById } from "@/data/tools";
+import {
+  getHardwareModeLabel,
+  getHardwareRequirements,
+  getLaptopTierInfo,
+  isTierCompatible,
+  laptopTiers,
+} from "@/data/laptop-tiers";
 import { cn, getCategoryColor } from "@/lib/utils";
 
 export default function ToolPage() {
@@ -331,6 +339,73 @@ export default function ToolPage() {
                 </div>
               </motion.div>
             )}
+
+            {/* Laptop Compatibility Card */}
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.15 }}
+              className="rounded-xl border border-[#e5e5e5] bg-white p-5"
+            >
+              <h3 className="flex items-center gap-2 font-medium text-[#0a0a0a]">
+                <Laptop className="h-4 w-4 text-[#737373]" />
+                Laptop Compatibility
+              </h3>
+
+              <div className="mt-4 space-y-3">
+                {laptopTiers.map((tier) => {
+                  const compatible = isTierCompatible(
+                    tool.hardware.minTier,
+                    tier.id
+                  );
+                  return (
+                    <div key={tier.id} className="flex items-start gap-2">
+                      {compatible ? (
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#10b981]" />
+                      ) : (
+                        <X className="mt-0.5 h-4 w-4 shrink-0 text-[#ef4444]" />
+                      )}
+                      <div>
+                        <p className="text-sm font-medium text-[#0a0a0a]">
+                          {tier.label}
+                        </p>
+                        <p className="text-xs text-[#a3a3a3]">
+                          {tier.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="mt-4 rounded-lg bg-[#f5f5f5] p-3">
+                <p className="text-xs font-medium text-[#a3a3a3]">
+                  Minimum tier
+                </p>
+                <p className="mt-1 text-sm font-medium text-[#0a0a0a]">
+                  {getLaptopTierInfo(tool.hardware.minTier).label} laptop
+                </p>
+                <p className="mt-1 text-xs text-[#737373]">
+                  Mode: {getHardwareModeLabel(tool.hardware.mode)}
+                </p>
+                {getHardwareRequirements(tool.hardware).length > 0 && (
+                  <ul className="mt-2 space-y-1">
+                    {getHardwareRequirements(tool.hardware).map((requirement) => (
+                      <li
+                        key={requirement}
+                        className="text-xs text-[#525252]"
+                      >
+                        {requirement}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+
+              <p className="mt-3 text-xs leading-relaxed text-[#737373]">
+                {tool.hardware.note}
+              </p>
+            </motion.div>
 
             {/* Deployment Card */}
             <motion.div

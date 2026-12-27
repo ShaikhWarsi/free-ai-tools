@@ -16,6 +16,7 @@ import {
 import { Tool } from "@/types";
 import { cn, getCategoryColor } from "@/lib/utils";
 import { categories } from "@/data/categories";
+import { getLaptopTierInfo } from "@/data/laptop-tiers";
 
 interface ToolCardProps {
   tool: Tool;
@@ -26,9 +27,15 @@ interface ToolCardProps {
 
 export function ToolCard({ tool, showCategory = true, featured = false, compact = false }: ToolCardProps) {
   const category = categories.find((c) => c.id === tool.category);
+  const laptopTier = getLaptopTierInfo(tool.hardware.minTier);
   
   // Determine badges
-  const badges = [];
+  const badges = [
+    {
+      label: `Min. ${laptopTier.label} laptop`,
+      color: laptopTier.badgeClass,
+    },
+  ];
   if (tool.pricing.type === "free" || tool.pricing.type === "freemium") {
     badges.push({ label: "Free tier", color: "bg-[#10b981]/10 text-[#10b981]" });
   }
@@ -82,6 +89,15 @@ export function ToolCard({ tool, showCategory = true, featured = false, compact 
         <p className="mt-2 text-sm text-[#737373] line-clamp-2">
           {tool.shortDescription}
         </p>
+
+        <span
+          className={cn(
+            "mt-2 inline-flex w-fit items-center rounded-full border px-2 py-0.5 text-[10px] font-medium",
+            laptopTier.badgeClass
+          )}
+        >
+          Min. {laptopTier.label} laptop
+        </span>
 
         {/* Clickable Area */}
         <Link

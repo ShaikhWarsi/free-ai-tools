@@ -954,6 +954,7 @@ free-coding-models
 | [Surfer SEO](https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work) | **7-day Pro trial** | Content optimization — *paid* |
 | [Jasper](https://www.jasper.ai/pricing) | **Free trial / paid** | AI copywriting with brand voice |
 | [Writesonic](https://writesonic.com/pricing) | **7-day free trial / paid** | AI search visibility & copywriting |
+| [ZHITONG Content Distributor](https://app.xingyuzhitong.com) | **Free tier** (no card) | Multi-platform publishing across 15 official APIs + remote MCP server (51 tools) for AI agents |
 
 ---
 

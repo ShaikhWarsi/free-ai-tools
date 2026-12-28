@@ -770,6 +770,7 @@ Full-featured integrated development environments with built-in AI assistance.
 - **[ForgeCode](https://forgecode.dev/pricing/)** — BYOK or metered gateway / prepaid credits (no 10K free tokens/day).
 - **[agent-qa](https://github.com/vostride/agent-qa)** — Self-hosted QA CLI and dashboard with no agent-qa usage cap; bring your own model/provider (OpenAI-/Anthropic-compatible, Gemini, local). MCP server & skills for Claude Code and Codex. Install: `npm install -D agent-qa && npx agent-qa init` ([Docs](https://vostride.com/docs/agent-qa), last verified 2026-08-16).
 - **[Graphify](https://github.com/Graphify-Labs/graphify)** — Free **Apache-2.0** local CLI (`graphifyy`) that parses codebases into queryable knowledge graphs for AI coding agents via skills/MCP. Local AST parsing requires no API key; optional model-backed operations depend on your configured model. Hosted Free plan: **3 repositories** (no credit card required); paid hosted plans separate. ([FAQ](https://graphify.com/faq) | [Pricing](https://graphify.com/pricing), verified Dec 27, 2026.)
+- **[CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)** - Free **MIT** open-source native client and server for OpenCode V2 (Rust and Rune, zero Electron, BYOK and local models across Windows, macOS, Linux, Web, Android, and iOS; zero usage cap).
 
 ---
 

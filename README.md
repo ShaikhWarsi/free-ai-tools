@@ -904,6 +904,7 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [TrueDraft CAD](https://www.truedraftcad.com/) | 2D/3D Floor Plan CAD | **2 free AI sketch/PDF traces per 24h** (no signup, no card); unlimited 2D/3D drafting, DXF import & proof PDF | Open-source ([AGPL-3.0](https://github.com/truedraftcad/truedraft-cad)) browser CAD studio; clean PDF/DXF/OBJ/STL exports from $9 one-time |
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

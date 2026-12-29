@@ -904,6 +904,7 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [Renderzy](https://renderzy.com/pricing/) | Video / Image | **2 free image credits** at sign-up (no CC); pay-per-clip packs from $3.99 | MiniMax H3, HappyWan (48kHz audio), Wan 3.0 (US/EU), Qwen Image 2.1, Seedream 5.5 + REST API ([Docs](https://renderzy.com/docs/)) |
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

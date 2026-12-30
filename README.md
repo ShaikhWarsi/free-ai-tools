@@ -485,6 +485,7 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 | [Hyperbolic](https://app.hyperbolic.ai/) | $1 | Permanent | DeepSeek, Llama, Qwen, GPT-OSS |
 | [SambaNova Cloud](https://fast-snova-ai-prod-1-ui.cloud.snova.ai/plans) | **No free inference** | Payment + credits required | Free account requires payment method & credit purchase before first request |
 | [Gonka AI Drop](https://aidrop.gnk.space/) | 100M tokens (Gonka DAHL) | One-time | DeepSeek V4-Flash, GLM-5.3-Flash, MiniMax M2.7; username-only sign-up, no card |
+| [NexRoute](https://nexroute.run) | **$0.30 one-time credit** | One-time; granted for linking a Telegram account | Operator-submitted. OpenAI-compatible `/v1` gateway: GPT-OSS 120B / 20B, GLM-4.7-Flash, Qwen2.5-Coder-32B, Llama 3.3 70B, FLUX image generation, Whisper speech-to-text, embeddings. 3 RPS per key without a top-up, 30 RPS after one; pay-as-you-go after the credit, USDT top-up, no card, no KYC. [Limits](https://nexroute.run/#limits) |
 ---
 
 ### Additional, Paid & Unverified API Providers

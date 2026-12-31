@@ -904,6 +904,7 @@ free-coding-models
 | [Canva AI](https://www.canva.com/pricing/) | Design | Limited feature-specific AI use | AI Pass add-on for Pro/Business |
 | [PhotoGenerAI](https://photogenerai.com/) | Image | Up to **3 credits/week total** (w/ sign-in) | Browser photo gen & editing |
 | [SVGMaker](https://svgmaker.io) | Vector / SVG | 6 credits at sign-up, then 3/day (**downloads require paid plan**) | AI SVG generation, image-to-SVG conversion & editor |
+| [CharaCraft](https://characraft.wqtfdmscd.workers.dev) | 2D Anime & Comic Studio | **100% free browser studio & `/mcp` server** (no sign-up, no credit card; optional BYOK for cloud image/video synthesis) | **MIT License (commercial use allowed)** — 4,479 open assets: 1,000 3:2 character turnaround sheets, 1,400 15-color outfits, 640 portraits & 1,439 3D poses + depth maps ([GitHub](https://github.com/stimQQ/characraft)) |
 
 > **Removed:** **Sora** (OpenAI discontinued web/app Apr 26, 2026 & API Sep 24, 2026). **DALL·E 3** (removed from OpenAI API).
 

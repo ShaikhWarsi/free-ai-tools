@@ -460,6 +460,19 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 
 ---
 
+#### [SuperToken](https://supertoken.id)
+
+**Limits:** Permanent free-tier endpoints for selected models; prepaid pay-as-you-go for 50+ paid models.
+
+- Free models include `st/deepseek-v4.1-flash-free` and `st/MiniMaxAI/MiniMax-M2.7:FREE`
+- OpenAI- and Anthropic-compatible API
+- No credit card required for free models
+- Last verified: Dec 2026
+
+**[Pricing](https://supertoken.id/pricing)** | **[Docs](https://supertoken.id/docs)**
+
+---
+
 ### Recurring Monthly Credit Grants
 
 | Provider | Recurring Grant | Notes |

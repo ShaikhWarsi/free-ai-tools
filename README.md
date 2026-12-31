@@ -455,7 +455,7 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 
 ---
 
-#### [SuperToken](https://std.ai.id)
+#### [SuperToken](https://supertoken.id)
 
 **Limits:** Permanent free-tier endpoints for selected models; prepaid pay-as-you-go for 50+ paid models.
 
@@ -464,7 +464,7 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 - No credit card required for free models
 - Last verified: Dec 2026
 
-**[Pricing](https://std.ai.id/pricing)** | **[Docs](https://std.ai.id/docs)**
+**[Pricing](https://supertoken.id/pricing)** | **[Docs](https://supertoken.id/docs)**
 
 ---
 

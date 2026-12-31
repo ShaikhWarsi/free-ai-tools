@@ -457,6 +457,15 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 - Check the live [model catalog](https://developers.cloudflare.com/workers-ai/models/) (includes newer models such as **Gemma 4 26B-A4B**). Rate limits vary by model (no universal 300 RPM).
 
 **[Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | **[Limits](https://developers.cloudflare.com/workers-ai/platform/limits/)**
+#### [NexRoute](https://nexroute.run)
+
+**Limits:** permanent free tier, no card: 100,000 tokens / 200 requests a day by e-mail sign-up, forever free (no Telegram, phone or KYC); 1 request/second per key, one request at a time; the quota resets daily at 00:00 UTC
+- Free models: `granite-4.0-h-micro` (chat), `bge-base-en-v1.5` (embeddings)
+- One-time $0.30 credit for linking a Telegram account, on any of the 27 models in the public list (GPT-OSS 120B / 20B, GLM-4.7-Flash, Qwen2.5-Coder-32B, Llama 3.3 70B, FLUX image generation, Whisper speech-to-text, text to speech, embeddings)
+- Pay-as-you-go after that, top-up in USDT; 3 requests/second per key without a top-up, 30 after the first top-up
+
+**[Pricing](https://nexroute.run/#limits)** | **[Free tier](https://nexroute.run/docs#docs-9)** | **[Live catalog](https://nexroute.run/v1/models)**
+
 
 ---
 

@@ -457,6 +457,15 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 - Check the live [model catalog](https://developers.cloudflare.com/workers-ai/models/) (includes newer models such as **Gemma 4 26B-A4B**). Rate limits vary by model (no universal 300 RPM).
 
 **[Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/)** | **[Limits](https://developers.cloudflare.com/workers-ai/platform/limits/)**
+#### [NexRoute](https://nexroute.run)
+
+**Limits:** permanent free tier, no card: 10,000 tokens / 20 requests a day by e-mail sign-up (30,000 / 60 with a linked Telegram account); 1 request/second per key, one request at a time; the quota resets daily at 00:00 UTC
+- Free models: `granite-4.0-h-micro` (chat), `bge-base-en-v1.5` (embeddings)
+- One-time $0.30 credit for linking a Telegram account, on any of the 27 models in the public list (GPT-OSS 120B / 20B, GLM-4.7-Flash, Qwen2.5-Coder-32B, Llama 3.3 70B, FLUX image generation, Whisper speech-to-text, text to speech, embeddings)
+- Pay-as-you-go after that, top-up in USDT; 3 requests/second per key without a top-up, 30 after the first top-up
+
+**[Pricing](https://nexroute.run/#limits)** | **[Free tier](https://nexroute.run/docs#docs-9)** | **[Live catalog](https://nexroute.run/v1/models)**
+
 
 ---
 
@@ -485,7 +494,6 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 | [Hyperbolic](https://app.hyperbolic.ai/) | $1 | Permanent | DeepSeek, Llama, Qwen, GPT-OSS |
 | [SambaNova Cloud](https://fast-snova-ai-prod-1-ui.cloud.snova.ai/plans) | **No free inference** | Payment + credits required | Free account requires payment method & credit purchase before first request |
 | [Gonka AI Drop](https://aidrop.gnk.space/) | 100M tokens (Gonka DAHL) | One-time | DeepSeek V4-Flash, GLM-5.3-Flash, MiniMax M2.7; username-only sign-up, no card |
-| [NexRoute](https://nexroute.run) | **$0.30 one-time credit** | One-time; granted for linking a Telegram account | Operator-submitted. OpenAI-compatible `/v1` gateway: GPT-OSS 120B / 20B, GLM-4.7-Flash, Qwen2.5-Coder-32B, Llama 3.3 70B, FLUX image generation, Whisper speech-to-text, embeddings. 3 RPS per key without a top-up, 30 RPS after one; pay-as-you-go after the credit, USDT top-up, no card, no KYC. [Limits](https://nexroute.run/#limits) |
 ---
 
 ### Additional, Paid & Unverified API Providers

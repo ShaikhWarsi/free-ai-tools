@@ -363,6 +363,7 @@ Do **not** stack every paid plan below expecting <$10/mo — pick **one** IDE/CL
 *Removed stale IDs no longer in live catalog:* `llama-3.3-70b-instruct:free`, `nemotron-3-super:free`, `minimax-m2.5:free`, `devstral-2:free`, `gemma-3n-e2b-it:free`, `qwen3.6-plus:free`, `hermes-3-llama-3.1-405b:free`, `llama-3.2-3b-instruct:free`, `mistral-small-3.1-24b-instruct:free`.
 
 **[Live Free Models](https://openrouter.ai/collections/free-models/)** | **[Pricing](https://openrouter.ai/pricing/)** | **[FAQ](https://openrouter.ai/docs/faq)**
+**[Jarbird](https://jarbird.com)** | OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 
 ---
 

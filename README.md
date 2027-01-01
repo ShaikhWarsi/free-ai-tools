@@ -1247,6 +1247,7 @@ Verified official standard short-context API prices (December 2026). Sorted by i
 | [**RAGAS**](https://github.com/explodinggradients/ragas) | RAG evaluation | OSS (judge LLM calls separate) |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | LLM unit testing | OSS (Confident AI hosted separate) |
 | [**Arize Phoenix**](https://arize.com/docs/phoenix) | Observability | Self-hosted (**Elastic License 2.0**); cloud separate |
+| [**LangWatch**](https://github.com/langwatch/langwatch) | Tracing, evals & agent tests | Self-hosted (**Apache 2.0** core, enterprise parts licensed); cloud 50K events/month free |
 | [**Weights & Biases**](https://wandb.ai/site/pricing/) | Experiment tracking | Now part of **CoreWeave**; personal & academic plans available |
 
 ---

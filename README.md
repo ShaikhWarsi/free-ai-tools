@@ -499,6 +499,7 @@ Official free-tier rate-limit table (Dec 2026 — speeds and caps are model-spec
 | [Chutes AI](https://chutes.ai/pricing/) | **Paid** *(free ended)* | Free 200/day Early Access ended Mar 15, 2026 |
 | [OfoxAI](https://ofox.ai) | Active (1 free model) | Unified API gateway for 100+ LLMs; Hong Kong direct access (100–300ms latency). Free model: [GLM-4.7-Flash](https://ofox.ai/models/z-ai/glm-4.7-flash:free) (200K context, 128K output, $0/M input & output) |
 | [Cohere](https://cohere.com/pricing) | **Non-commercial trial** | Trial API keys are evaluation-only; production/commercial use prohibited |
+| [Veselo AI](https://veselo.ai) | **Paid** (pay-as-you-go) | Hosted OpenAI-, Anthropic-, and Gemini-compatible API gateway covering 304 live models across 40 providers (text, image, video, speech) with RUB (SBP) & USD billing, remote OAuth 2.1 MCP (`https://veselo.ai/mcp`), and [MIT SDKs/CLI](https://github.com/KOLAYDER69/veselo-ai). Catalog: `https://veselo.ai/v1/models`. |
 
 ---
 

@@ -914,6 +914,7 @@ free-coding-models
 | Tool | Function | Free Tier Detail | Key Notes |
 |------|----------|------------------|-----------|
 | [Grammarly](https://www.grammarly.com/plans) | Writing | 100 AI prompts/mo (standalone Free) | Parent product now **Superhuman suite** (separate pricing) |
+| [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) | Free MIT local-first MCP server sharing `AGENTS.md`, `SKILL.md` skills, files, and private notes across coding agents with no account or API key. | MCP | MIT |
 | [LanguageTool](https://languagetool.org/premium) | Grammar | Up to **10,000 chars/text** (Premium: 150K) | Cloud vs OSS core separate |
 | [Fathom](https://www.fathom.ai/pricing) | Meetings | Free individual unlimited recordings/storage | Advanced CRM/LLM/team features paid |
 | [NotebookLM](https://support.google.com/notebooklm/answer/16213268) | Research | Free plan (account/model-specific limits) | Paid Google plans raise source/audio caps |
